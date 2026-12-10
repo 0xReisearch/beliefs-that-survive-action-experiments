@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beliefs-that-survive-action-experiments"
+version = "1.0.0"
+description = "Experiment code, datasets, and scorecards for 'Acting and Learning on Corrupted and Misleading Evidence' (Rei Labs Research)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Rei Labs Research", email = "research@reilabs.org" },
+]
+dependencies = [
+  "numpy>=1.26,<3.0",
+  "scipy>=1.11",
+  "pandas>=2.0",
+  "scikit-learn>=1.4",
+]
+
+[project.optional-dependencies]
+gbdt = [
+  "catboost>=1.2",
+  "xgboost>=2.0",
+  "lightgbm>=4.0",
+]
+deep-rl = [
+  "torch>=2.1",
+  "gymnasium>=0.29",
+  "stable-baselines3>=2.3",
+]
+comparators = [
+  "causal-learn>=0.1.3",
+  "tabpfn>=2.0",
+]
+all = [
+  "catboost>=1.2",
+  "xgboost>=2.0",
+  "lightgbm>=4.0",
+  "torch>=2.1",
+  "gymnasium>=0.29",
+  "stable-baselines3>=2.3",
+  "causal-learn>=0.1.3",
+  "tabpfn>=2.0",
+]
+
+[tool.setuptools]
+packages = ["common"]

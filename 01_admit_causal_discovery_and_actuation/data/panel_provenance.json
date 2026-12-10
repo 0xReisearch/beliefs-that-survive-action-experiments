@@ -1,0 +1,120 @@
+{
+  "azure_llm_serving_1min": {
+    "bytes": 523552,
+    "embargo_hours_verified": 48.02,
+    "feature_cols": [
+      "code_rps_log",
+      "code_ctx_tail_log",
+      "code_gen_mean_log",
+      "code_kv_load_log",
+      "conv_rps_log",
+      "conv_ctx_tail_log",
+      "conv_gen_tail_log",
+      "conv_pd_ratio_log"
+    ],
+    "file": "./data/azure_llm_serving_1min_panel.csv.gz",
+    "n_rows_embargo_dropped": 2880,
+    "n_rows_test": 2880,
+    "n_rows_train": 1440,
+    "sha256": "sha256:0d7f4e62c9ee9a2ac6427509cbc6319b6e50d1ede5b7f9c81ffc1f37b005c9e5",
+    "source": "Microsoft Azure LLM Inference Trace 2024 (37.5M requests -> 1-min UTC bars)",
+    "split_rule": "chronological_block_disjoint_48h_embargo",
+    "test_window_utc": [
+      "2024-05-15T00:00:00Z",
+      "2024-05-16T23:59:00Z"
+    ],
+    "train_window_utc": [
+      "2024-05-12T00:00:00Z",
+      "2024-05-12T23:59:00Z"
+    ]
+  },
+  "binance_klines_1h": {
+    "bytes": 1576411,
+    "embargo_hours": 168,
+    "feature_cols": [
+      "btc_log_ret_1h",
+      "eth_log_ret_1h",
+      "btc_gk_vol_1h",
+      "btc_qvol_1h",
+      "sol_log_ret_1h",
+      "eth_gk_vol_1h",
+      "xrp_log_ret_1h",
+      "sol_gk_vol_1h"
+    ],
+    "file": "./data/binance_klines_1h.csv",
+    "n_rows_embargo_dropped": 168,
+    "n_rows_test": 4401,
+    "n_rows_total": 12569,
+    "n_rows_train": 8000,
+    "sha256": "sha256:fd2937ee93fda70ebb473581ef43b35b94d455503086770f5795a69271649946",
+    "source": "Binance 1h crypto klines (BTC/ETH/SOL/XRP 1h log returns, Garman-Klass volatility, quote volume)",
+    "split_rule": "chronological_block_disjoint_168h_embargo",
+    "test_window_utc": [
+      "2026-06-06T10:00:00Z",
+      "2026-12-06T18:00:00Z"
+    ],
+    "train_window_utc": [
+      "2025-07-01T02:00:00Z",
+      "2026-05-30T09:00:00Z"
+    ]
+  },
+  "cloud_autoscale_re1ob": {
+    "bytes": 1806662,
+    "feature_cols": [
+      "frontend_cpu",
+      "frontend_mem_log",
+      "frontend_load_log",
+      "frontend_lat_ms_log",
+      "checkout_cpu",
+      "cart_cpu",
+      "productcatalog_cpu",
+      "redis_mem_log"
+    ],
+    "file": "./data/cloud_autoscale_re1ob_panel.csv.gz",
+    "n_rows_test": 10443,
+    "n_rows_train": 15915,
+    "n_runs_test": 50,
+    "n_runs_train": 75,
+    "sha256": "sha256:a84fadab12c0fd0397a7edb98fff6dac550dbe2f4dea5af28de92e47283e1dc7",
+    "source": "RCAEval RE1-OB Online Boutique Kubernetes telemetry (125 fault runs, 10s bars)",
+    "split_rule": "strictly_run_disjoint_reps_1_2_3_train_vs_4_5_test"
+  },
+  "misspec_exogenous_pools": {
+    "arrays": {
+      "heavyconf_test": [
+        693,
+        8
+      ],
+      "heavyconf_train": [
+        1458,
+        8
+      ],
+      "nonpoly_test": [
+        1307,
+        8
+      ],
+      "nonpoly_train": [
+        12308,
+        8
+      ]
+    },
+    "bytes": 452997,
+    "file": "./data/misspec_exogenous_pools.npz",
+    "scenario_mapping": {
+      "s_heavyconf": [
+        "heavyconf_train",
+        "heavyconf_test"
+      ],
+      "s_nonpoly": [
+        "nonpoly_train",
+        "nonpoly_test"
+      ],
+      "s_purecross": [
+        "nonpoly_train",
+        "nonpoly_test"
+      ]
+    },
+    "sha256": "sha256:3e7df15d05eb26aa29009eff84f74f88a8309d65bbbab7baacf4fba89e903008",
+    "usage": "Two pre-extracted float64 8-column disjoint train/test exogenous background covariate pools: nonpoly_train (12,308 x 8) and nonpoly_test (1,307 x 8) for s_nonpoly and s_purecross; heavyconf_train (1,458 x 8) and heavyconf_test (693 x 8) for s_heavyconf (s_corrunfaith reads binance_klines_1h.csv)."
+  }
+}

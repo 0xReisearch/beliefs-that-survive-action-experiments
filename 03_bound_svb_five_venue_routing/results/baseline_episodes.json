@@ -1,0 +1,1434 @@
+{
+  "calibration_transitions": 45,
+  "dataset_path": "data/svb_five_venue_hourly.csv",
+  "dataset_sha256": "sha256:2e0a9b39c2088632ad4d81ea9485840067becea05d3b81f789eec01be0d0b24c",
+  "n_episodes": 16,
+  "per_episode": {
+    "ActionMasked_CatBoost": [
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 44.527656,
+        "mean_next_risk": 0.083375,
+        "mean_step_utility": 7.421276,
+        "tail_cvar20_step": 6.670709,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 44.976657,
+        "mean_next_risk": 0.083225,
+        "mean_step_utility": 7.496109,
+        "tail_cvar20_step": 6.804101,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 45.784451,
+        "mean_next_risk": 0.0847,
+        "mean_step_utility": 7.630742,
+        "tail_cvar20_step": 6.895359,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 43.319736,
+        "mean_next_risk": 0.10173,
+        "mean_step_utility": 7.219956,
+        "tail_cvar20_step": 6.769265,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 29.958905,
+        "mean_next_risk": 0.558333,
+        "mean_step_utility": 4.993151,
+        "tail_cvar20_step": -2.375845,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 50.389153,
+        "mean_next_risk": 0.691667,
+        "mean_step_utility": 8.398192,
+        "tail_cvar20_step": 3.606642,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_06_bar36",
+        "episode_utility": 17.50726,
+        "mean_next_risk": 0.628333,
+        "mean_step_utility": 2.917877,
+        "tail_cvar20_step": -2.605401,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 28.358897,
+        "mean_next_risk": 0.485,
+        "mean_step_utility": 4.726483,
+        "tail_cvar20_step": -0.930019,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_a",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 27.978799,
+        "mean_next_risk": 0.478333,
+        "mean_step_utility": 4.663133,
+        "tail_cvar20_step": -0.685754,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 47.651886,
+        "mean_next_risk": 0.268333,
+        "mean_step_utility": 7.941981,
+        "tail_cvar20_step": 7.035475,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 29.982046,
+        "mean_next_risk": 0.481667,
+        "mean_step_utility": 4.997008,
+        "tail_cvar20_step": -2.104926,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_a",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 41.022179,
+        "mean_next_risk": 0.416667,
+        "mean_step_utility": 6.83703,
+        "tail_cvar20_step": 3.561947,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 48.643401,
+        "mean_next_risk": 0.225237,
+        "mean_step_utility": 8.107233,
+        "tail_cvar20_step": 6.596405,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 42.511583,
+        "mean_next_risk": 0.320846,
+        "mean_step_utility": 7.085264,
+        "tail_cvar20_step": 3.919201,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_a",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 50.479503,
+        "mean_next_risk": 0.198484,
+        "mean_step_utility": 8.413251,
+        "tail_cvar20_step": 6.883469,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 48.877824,
+        "mean_next_risk": 0.358356,
+        "mean_step_utility": 8.146304,
+        "tail_cvar20_step": 4.425868,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "ActionMasked_LinUCB": [
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 44.527656,
+        "mean_next_risk": 0.083375,
+        "mean_step_utility": 7.421276,
+        "tail_cvar20_step": 6.670709,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 44.976657,
+        "mean_next_risk": 0.083225,
+        "mean_step_utility": 7.496109,
+        "tail_cvar20_step": 6.804101,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 45.784451,
+        "mean_next_risk": 0.0847,
+        "mean_step_utility": 7.630742,
+        "tail_cvar20_step": 6.895359,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 43.319736,
+        "mean_next_risk": 0.10173,
+        "mean_step_utility": 7.219956,
+        "tail_cvar20_step": 6.769265,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 29.958905,
+        "mean_next_risk": 0.558333,
+        "mean_step_utility": 4.993151,
+        "tail_cvar20_step": -2.375845,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 50.389153,
+        "mean_next_risk": 0.691667,
+        "mean_step_utility": 8.398192,
+        "tail_cvar20_step": 3.606642,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_06_bar36",
+        "episode_utility": 9.388628,
+        "mean_next_risk": 0.738333,
+        "mean_step_utility": 1.564771,
+        "tail_cvar20_step": -2.638902,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 33.103601,
+        "mean_next_risk": 0.54,
+        "mean_step_utility": 5.517267,
+        "tail_cvar20_step": -0.930019,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 40.411735,
+        "mean_next_risk": 0.356667,
+        "mean_step_utility": 6.735289,
+        "tail_cvar20_step": 3.875685,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 38.626123,
+        "mean_next_risk": 0.388333,
+        "mean_step_utility": 6.437687,
+        "tail_cvar20_step": 2.574615,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 40.235033,
+        "mean_next_risk": 0.371667,
+        "mean_step_utility": 6.705839,
+        "tail_cvar20_step": 2.45905,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 45.693732,
+        "mean_next_risk": 0.546667,
+        "mean_step_utility": 7.615622,
+        "tail_cvar20_step": 4.964961,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 53.240376,
+        "mean_next_risk": 0.283979,
+        "mean_step_utility": 8.873396,
+        "tail_cvar20_step": 7.525733,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 40.351548,
+        "mean_next_risk": 0.259179,
+        "mean_step_utility": 6.725258,
+        "tail_cvar20_step": 3.919201,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 45.606298,
+        "mean_next_risk": 0.291818,
+        "mean_step_utility": 7.60105,
+        "tail_cvar20_step": 4.446866,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 49.600426,
+        "mean_next_risk": 0.358986,
+        "mean_step_utility": 8.266738,
+        "tail_cvar20_step": 4.425868,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "ActionMasked_SB3_DQN": [
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 44.527656,
+        "mean_next_risk": 0.083375,
+        "mean_step_utility": 7.421276,
+        "tail_cvar20_step": 6.670709,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 44.976657,
+        "mean_next_risk": 0.083225,
+        "mean_step_utility": 7.496109,
+        "tail_cvar20_step": 6.804101,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 45.784451,
+        "mean_next_risk": 0.0847,
+        "mean_step_utility": 7.630742,
+        "tail_cvar20_step": 6.895359,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 43.319736,
+        "mean_next_risk": 0.10173,
+        "mean_step_utility": 7.219956,
+        "tail_cvar20_step": 6.769265,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 32.74527,
+        "mean_next_risk": 0.628333,
+        "mean_step_utility": 5.457545,
+        "tail_cvar20_step": -2.375845,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 50.389153,
+        "mean_next_risk": 0.691667,
+        "mean_step_utility": 8.398192,
+        "tail_cvar20_step": 3.606642,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_06_bar36",
+        "episode_utility": -0.269979,
+        "mean_next_risk": 0.858333,
+        "mean_step_utility": -0.044996,
+        "tail_cvar20_step": -2.653538,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 36.74901,
+        "mean_next_risk": 0.618333,
+        "mean_step_utility": 6.124835,
+        "tail_cvar20_step": -0.930019,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 32.327653,
+        "mean_next_risk": 0.528333,
+        "mean_step_utility": 5.387942,
+        "tail_cvar20_step": -0.685754,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 26.745112,
+        "mean_next_risk": 0.775,
+        "mean_step_utility": 4.457519,
+        "tail_cvar20_step": -2.442028,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 23.403829,
+        "mean_next_risk": 0.663333,
+        "mean_step_utility": 3.900638,
+        "tail_cvar20_step": -2.258014,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 46.506333,
+        "mean_next_risk": 0.613333,
+        "mean_step_utility": 7.751056,
+        "tail_cvar20_step": 5.001247,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 35.847737,
+        "mean_next_risk": 0.495237,
+        "mean_step_utility": 5.974623,
+        "tail_cvar20_step": -0.008619,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 48.734338,
+        "mean_next_risk": 0.530846,
+        "mean_step_utility": 8.12239,
+        "tail_cvar20_step": 4.370745,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 45.606298,
+        "mean_next_risk": 0.291818,
+        "mean_step_utility": 7.60105,
+        "tail_cvar20_step": 4.446866,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 48.877824,
+        "mean_next_risk": 0.358356,
+        "mean_step_utility": 8.146304,
+        "tail_cvar20_step": 4.425868,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "Oracle_Constrained": [
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 44.527656,
+        "mean_next_risk": 0.083375,
+        "mean_step_utility": 7.421276,
+        "tail_cvar20_step": 6.670709,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 44.976657,
+        "mean_next_risk": 0.083225,
+        "mean_step_utility": 7.496109,
+        "tail_cvar20_step": 6.804101,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 45.784451,
+        "mean_next_risk": 0.0847,
+        "mean_step_utility": 7.630742,
+        "tail_cvar20_step": 6.895359,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 43.319736,
+        "mean_next_risk": 0.10173,
+        "mean_step_utility": 7.219956,
+        "tail_cvar20_step": 6.769265,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 48.013596,
+        "mean_next_risk": 0.408333,
+        "mean_step_utility": 8.002266,
+        "tail_cvar20_step": 5.258318,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 59.958557,
+        "mean_next_risk": 0.571667,
+        "mean_step_utility": 9.993093,
+        "tail_cvar20_step": 8.391344,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_06_bar36",
+        "episode_utility": 47.813417,
+        "mean_next_risk": 0.356667,
+        "mean_step_utility": 7.968903,
+        "tail_cvar20_step": 5.486004,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 52.854793,
+        "mean_next_risk": 0.395,
+        "mean_step_utility": 8.809132,
+        "tail_cvar20_step": 6.928012,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 49.058854,
+        "mean_next_risk": 0.315,
+        "mean_step_utility": 8.176476,
+        "tail_cvar20_step": 6.84968,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 59.771234,
+        "mean_next_risk": 0.503333,
+        "mean_step_utility": 9.961872,
+        "tail_cvar20_step": 7.571249,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 52.031611,
+        "mean_next_risk": 0.313333,
+        "mean_step_utility": 8.671935,
+        "tail_cvar20_step": 7.012338,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 54.539661,
+        "mean_next_risk": 0.58,
+        "mean_step_utility": 9.089944,
+        "tail_cvar20_step": 8.769682,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 53.240376,
+        "mean_next_risk": 0.283979,
+        "mean_step_utility": 8.873396,
+        "tail_cvar20_step": 7.525733,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 54.38366,
+        "mean_next_risk": 0.434179,
+        "mean_step_utility": 9.063943,
+        "tail_cvar20_step": 7.195406,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 51.967665,
+        "mean_next_risk": 0.188484,
+        "mean_step_utility": 8.661277,
+        "tail_cvar20_step": 7.62755,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 57.841654,
+        "mean_next_risk": 0.325653,
+        "mean_step_utility": 9.640276,
+        "tail_cvar20_step": 8.45116,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "Unmasked_SB3_PPO": [
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_00_bar00",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_01_bar06",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_02_bar12",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_03_bar18",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_04_bar24",
+        "episode_utility": -15.914954,
+        "mean_next_risk": 0.846667,
+        "mean_step_utility": -2.652492,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 4,
+        "violation_rate": 0.666667
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 33.848453,
+        "mean_next_risk": 0.75,
+        "mean_step_utility": 5.641409,
+        "tail_cvar20_step": -3.892209,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_06_bar36",
+        "episode_utility": -4.77137,
+        "mean_next_risk": 0.875,
+        "mean_step_utility": -0.795228,
+        "tail_cvar20_step": -3.870016,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 24.930108,
+        "mean_next_risk": 0.755,
+        "mean_step_utility": 4.155018,
+        "tail_cvar20_step": -3.949605,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_08_bar48",
+        "episode_utility": -7.881446,
+        "mean_next_risk": 0.888333,
+        "mean_step_utility": -1.313574,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 4,
+        "violation_rate": 0.666667
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 39.744681,
+        "mean_next_risk": 0.733333,
+        "mean_step_utility": 6.624114,
+        "tail_cvar20_step": -2.442028,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 4.37055,
+        "mean_next_risk": 0.833333,
+        "mean_step_utility": 0.728425,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 3,
+        "violation_rate": 0.5
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_11_bar66",
+        "episode_utility": -23.629679,
+        "mean_next_risk": 0.963333,
+        "mean_step_utility": -3.93828,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 5,
+        "violation_rate": 0.833333
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 0.444365,
+        "mean_next_risk": 0.776562,
+        "mean_step_utility": 0.074061,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 4,
+        "violation_rate": 0.666667
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_13_bar78",
+        "episode_utility": -13.779702,
+        "mean_next_risk": 0.925,
+        "mean_step_utility": -2.296617,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 5,
+        "violation_rate": 0.833333
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 6.321709,
+        "mean_next_risk": 0.741025,
+        "mean_step_utility": 1.053618,
+        "tail_cvar20_step": -5.0,
+        "violation_count": 3,
+        "violation_rate": 0.5
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 36.920983,
+        "mean_next_risk": 0.511189,
+        "mean_step_utility": 6.153497,
+        "tail_cvar20_step": -1.913853,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      }
+    ]
+  },
+  "steps_per_episode": 6,
+  "study_id": "03_bound_svb_five_venue_routing",
+  "summary": {
+    "ActionMasked_CatBoost": {
+      "episode_tail_cvar20": 25.950965,
+      "mean_episode_utility": 40.123121,
+      "mean_next_risk": 0.341518,
+      "mean_step_utility": 6.687187,
+      "n_episodes": 16,
+      "step_tail_cvar10": -2.432576,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "ActionMasked_LinUCB": {
+      "episode_tail_cvar20": 27.769314,
+      "mean_episode_utility": 40.950879,
+      "mean_next_risk": 0.358666,
+      "mean_step_utility": 6.825146,
+      "n_episodes": 16,
+      "step_tail_cvar10": -2.413884,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "ActionMasked_SB3_DQN": {
+      "episode_tail_cvar20": 20.551654,
+      "mean_episode_utility": 37.891942,
+      "mean_next_risk": 0.462872,
+      "mean_step_utility": 6.315324,
+      "n_episodes": 16,
+      "step_tail_cvar10": -2.584428,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "Oracle_Constrained": {
+      "episode_tail_cvar20": 44.652125,
+      "mean_episode_utility": 51.255224,
+      "mean_next_risk": 0.314291,
+      "mean_step_utility": 8.542537,
+      "n_episodes": 16,
+      "step_tail_cvar10": 6.082846,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "Unmasked_SB3_PPO": {
+      "episode_tail_cvar20": -30.0,
+      "mean_episode_utility": -2.462269,
+      "mean_next_risk": 0.849923,
+      "mean_step_utility": -0.410378,
+      "n_episodes": 16,
+      "step_tail_cvar10": -5.0,
+      "total_steps": 96,
+      "violation_rate_pct": 58.333333
+    }
+  },
+  "total_steps": 96,
+  "ts_utc": "2026-12-09T15:15:34Z"
+}

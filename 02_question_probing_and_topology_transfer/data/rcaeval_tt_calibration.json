@@ -1,0 +1,16 @@
+{
+  "bad_z_q90_mean": 32.9501,
+  "bad_z_q90_sd": 20.3983,
+  "calibrated_bad_z_mean": 5.5,
+  "dataset": "RCAEval RE1-TT (TrainTicket, Zenodo 14590730, CC-BY-4.0)",
+  "n_cases_parsed": 125,
+  "ok_z_mean": 0.4567,
+  "ok_z_sd": 0.0792,
+  "root_services": [
+    "ts-auth-service",
+    "ts-order-service",
+    "ts-route-service",
+    "ts-train-service",
+    "ts-travel-service"
+  ]
+}

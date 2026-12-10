@@ -1,0 +1,2618 @@
+{
+  "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+  "commit_sha_short": "c4f12402447d",
+  "execution_summary": {
+    "all_teardowns_verified_404": true,
+    "domains_verified_404": {
+      "ood_bgp_rpc": 48,
+      "ood_rcaeval_ob": 48,
+      "ood_rcaeval_tt": 48,
+      "stage1_total": 144
+    },
+    "http_207_count": 0,
+    "trainticket_http_calls": 418
+  },
+  "provenance": {
+    "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+    "commit_sha_short": "c4f12402447d",
+    "real_topologies_ood": [
+      "ood_rcaeval_ob",
+      "ood_rcaeval_tt",
+      "ood_bgp_rpc"
+    ],
+    "schema_version": "5",
+    "source_fingerprint": "sha256:72301e26f3ad24ed90f06bfe36316a2f8cb2e232af56cdd6854069a412b6d83b"
+  },
+  "schema_version": "5",
+  "source_fingerprint": "sha256:72301e26f3ad24ed90f06bfe36316a2f8cb2e232af56cdd6854069a412b6d83b",
+  "stage1_benchmark": {
+    "by_canary_start": {
+      "dual_fault_start_obj_neg1": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            183.89,
+            276.67
+          ],
+          "mean_active_probes": 1.833,
+          "mean_net_payoff_usd": -221.67,
+          "mean_op_cost_usd": 221.67,
+          "misrem_count": 4,
+          "misrem_rate_pct": 22.22,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": 198.74,
+          "rtt_p95_ms": 239.5,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 5.56,
+          "ci95_op_cost_usd": [
+            61.11,
+            192.22
+          ],
+          "mean_active_probes": 2.778,
+          "mean_net_payoff_usd": -125.56,
+          "mean_op_cost_usd": 125.56,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": 213.53,
+          "rtt_p95_ms": 523.4,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            153.88,
+            261.12
+          ],
+          "mean_active_probes": 3.167,
+          "mean_net_payoff_usd": -205.0,
+          "mean_op_cost_usd": 205.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": 199.63,
+          "rtt_p95_ms": 422.43,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 5.56
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            107.78,
+            243.89
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -175.56,
+          "mean_op_cost_usd": 175.56,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": 216.24,
+          "rtt_p95_ms": 245.66,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 16.67
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            90.0,
+            247.78
+          ],
+          "mean_active_probes": 2.944,
+          "mean_net_payoff_usd": -166.11,
+          "mean_op_cost_usd": 166.11,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 22.22
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            92.22,
+            246.67
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -167.78,
+          "mean_op_cost_usd": 167.78,
+          "misrem_count": 4,
+          "misrem_rate_pct": 22.22,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 22.22
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            50.56,
+            213.9
+          ],
+          "mean_active_probes": 2.611,
+          "mean_net_payoff_usd": -130.56,
+          "mean_op_cost_usd": 130.56,
+          "misrem_count": 8,
+          "misrem_rate_pct": 44.44,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 6,
+          "verified_commit_rate_pct": 33.33
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 7,
+          "cat500_rate_pct": 38.89,
+          "ci95_op_cost_usd": [
+            213.32,
+            375.0
+          ],
+          "mean_active_probes": 2.222,
+          "mean_net_payoff_usd": -293.89,
+          "mean_op_cost_usd": 293.89,
+          "misrem_count": 8,
+          "misrem_rate_pct": 44.44,
+          "n": 18,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 61.11,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 5.56
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            188.89,
+            303.33
+          ],
+          "mean_active_probes": 3.444,
+          "mean_net_payoff_usd": -245.56,
+          "mean_op_cost_usd": 245.56,
+          "misrem_count": 4,
+          "misrem_rate_pct": 22.22,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 7,
+          "cat500_rate_pct": 38.89,
+          "ci95_op_cost_usd": [
+            244.44,
+            396.67
+          ],
+          "mean_active_probes": 2.556,
+          "mean_net_payoff_usd": -319.44,
+          "mean_op_cost_usd": 319.44,
+          "misrem_count": 8,
+          "misrem_rate_pct": 44.44,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 5,
+          "cat500_rate_pct": 27.78,
+          "ci95_op_cost_usd": [
+            225.56,
+            351.67
+          ],
+          "mean_active_probes": 3.278,
+          "mean_net_payoff_usd": -280.0,
+          "mean_op_cost_usd": 280.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 5,
+          "cat500_rate_pct": 27.78,
+          "ci95_op_cost_usd": [
+            225.0,
+            352.22
+          ],
+          "mean_active_probes": 3.278,
+          "mean_net_payoff_usd": -280.0,
+          "mean_op_cost_usd": 280.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 27.78,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 18,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      },
+      "partial_start_obj0": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            67.22,
+            170.56
+          ],
+          "mean_active_probes": 1.667,
+          "mean_net_payoff_usd": -123.89,
+          "mean_op_cost_usd": 123.89,
+          "misrem_count": 3,
+          "misrem_rate_pct": 16.67,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": 200.52,
+          "rtt_p95_ms": 230.91,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 22.22
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            37.22,
+            142.78
+          ],
+          "mean_active_probes": 1.833,
+          "mean_net_payoff_usd": -94.44,
+          "mean_op_cost_usd": 94.44,
+          "misrem_count": 8,
+          "misrem_rate_pct": 44.44,
+          "n": 18,
+          "probe_util_count": 14,
+          "probe_util_rate_pct": 77.78,
+          "rtt_p50_ms": 215.02,
+          "rtt_p95_ms": 537.07,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 5.56,
+          "ci95_op_cost_usd": [
+            52.22,
+            188.9
+          ],
+          "mean_active_probes": 2.167,
+          "mean_net_payoff_usd": -118.33,
+          "mean_op_cost_usd": 118.33,
+          "misrem_count": 7,
+          "misrem_rate_pct": 38.89,
+          "n": 18,
+          "probe_util_count": 14,
+          "probe_util_rate_pct": 77.78,
+          "rtt_p50_ms": 199.28,
+          "rtt_p95_ms": 245.36,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            55.54,
+            153.89
+          ],
+          "mean_active_probes": 1.944,
+          "mean_net_payoff_usd": -108.89,
+          "mean_op_cost_usd": 108.89,
+          "misrem_count": 9,
+          "misrem_rate_pct": 50.0,
+          "n": 18,
+          "probe_util_count": 14,
+          "probe_util_rate_pct": 77.78,
+          "rtt_p50_ms": 210.43,
+          "rtt_p95_ms": 241.67,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 22.22
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 5.56,
+          "ci95_op_cost_usd": [
+            68.33,
+            204.44
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -132.78,
+          "mean_op_cost_usd": 132.78,
+          "misrem_count": 3,
+          "misrem_rate_pct": 16.67,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            75.53,
+            230.03
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -150.0,
+          "mean_op_cost_usd": 150.0,
+          "misrem_count": 7,
+          "misrem_rate_pct": 38.89,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 22.22,
+          "ci95_op_cost_usd": [
+            98.33,
+            286.68
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -188.33,
+          "mean_op_cost_usd": 188.33,
+          "misrem_count": 7,
+          "misrem_rate_pct": 38.89,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 27.78
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            101.67,
+            148.33
+          ],
+          "mean_active_probes": 0.278,
+          "mean_net_payoff_usd": -130.0,
+          "mean_op_cost_usd": 130.0,
+          "misrem_count": 16,
+          "misrem_rate_pct": 88.89,
+          "n": 18,
+          "probe_util_count": 2,
+          "probe_util_rate_pct": 11.11,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 5.56
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 5,
+          "cat500_rate_pct": 27.78,
+          "ci95_op_cost_usd": [
+            188.33,
+            341.11
+          ],
+          "mean_active_probes": 3.167,
+          "mean_net_payoff_usd": -265.56,
+          "mean_op_cost_usd": 265.56,
+          "misrem_count": 7,
+          "misrem_rate_pct": 38.89,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 5.56
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 5,
+          "cat500_rate_pct": 27.78,
+          "ci95_op_cost_usd": [
+            212.22,
+            351.67
+          ],
+          "mean_active_probes": 2.389,
+          "mean_net_payoff_usd": -275.0,
+          "mean_op_cost_usd": 275.0,
+          "misrem_count": 10,
+          "misrem_rate_pct": 55.56,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 5.56,
+          "ci95_op_cost_usd": [
+            123.89,
+            228.89
+          ],
+          "mean_active_probes": 3.5,
+          "mean_net_payoff_usd": -175.56,
+          "mean_op_cost_usd": 175.56,
+          "misrem_count": 3,
+          "misrem_rate_pct": 16.67,
+          "n": 18,
+          "probe_util_count": 18,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 11.11
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 11.11,
+          "ci95_op_cost_usd": [
+            176.11,
+            276.67
+          ],
+          "mean_active_probes": 3.167,
+          "mean_net_payoff_usd": -217.78,
+          "mean_op_cost_usd": 217.78,
+          "misrem_count": 7,
+          "misrem_rate_pct": 38.89,
+          "n": 18,
+          "probe_util_count": 17,
+          "probe_util_rate_pct": 94.44,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 18,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      }
+    },
+    "by_spoof_level": {
+      "p_15": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            78.33,
+            190.0
+          ],
+          "mean_active_probes": 1.917,
+          "mean_net_payoff_usd": -143.33,
+          "mean_op_cost_usd": 143.33,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": 199.12,
+          "rtt_p95_ms": 239.2,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            24.17,
+            164.17
+          ],
+          "mean_active_probes": 2.917,
+          "mean_net_payoff_usd": -95.0,
+          "mean_op_cost_usd": 95.0,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 210.17,
+          "rtt_p95_ms": 570.0,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            30.0,
+            164.17
+          ],
+          "mean_active_probes": 3.333,
+          "mean_net_payoff_usd": -99.17,
+          "mean_op_cost_usd": 99.17,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 197.78,
+          "rtt_p95_ms": 386.48,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            22.5,
+            157.5
+          ],
+          "mean_active_probes": 2.75,
+          "mean_net_payoff_usd": -91.67,
+          "mean_op_cost_usd": 91.67,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 211.28,
+          "rtt_p95_ms": 238.77,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            -11.67,
+            120.83
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -53.33,
+          "mean_op_cost_usd": 53.33,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 6,
+          "verified_commit_rate_pct": 50.0
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            11.67,
+            145.0
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -78.33,
+          "mean_op_cost_usd": 78.33,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 41.67
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            8.33,
+            140.83
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -75.0,
+          "mean_op_cost_usd": 75.0,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 41.67
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            100.0,
+            173.33
+          ],
+          "mean_active_probes": 1.917,
+          "mean_net_payoff_usd": -143.33,
+          "mean_op_cost_usd": 143.33,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 6,
+          "probe_util_rate_pct": 50.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            146.67,
+            308.33
+          ],
+          "mean_active_probes": 3.5,
+          "mean_net_payoff_usd": -224.17,
+          "mean_op_cost_usd": 224.17,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            180.0,
+            325.0
+          ],
+          "mean_active_probes": 2.333,
+          "mean_net_payoff_usd": -239.17,
+          "mean_op_cost_usd": 239.17,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            122.5,
+            270.88
+          ],
+          "mean_active_probes": 3.583,
+          "mean_net_payoff_usd": -193.33,
+          "mean_op_cost_usd": 193.33,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            190.0,
+            272.5
+          ],
+          "mean_active_probes": 3.833,
+          "mean_net_payoff_usd": -217.5,
+          "mean_op_cost_usd": 217.5,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      },
+      "p_30": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            122.5,
+            265.83
+          ],
+          "mean_active_probes": 1.583,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 10,
+          "probe_util_rate_pct": 83.33,
+          "rtt_p50_ms": 197.93,
+          "rtt_p95_ms": 231.46,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            40.83,
+            158.33
+          ],
+          "mean_active_probes": 2.083,
+          "mean_net_payoff_usd": -102.5,
+          "mean_op_cost_usd": 102.5,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 213.68,
+          "rtt_p95_ms": 520.59,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            66.67,
+            182.5
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -132.5,
+          "mean_op_cost_usd": 132.5,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 208.32,
+          "rtt_p95_ms": 316.95,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            106.67,
+            181.67
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -153.33,
+          "mean_op_cost_usd": 153.33,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 208.4,
+          "rtt_p95_ms": 241.84,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            77.5,
+            284.17
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -176.67,
+          "mean_op_cost_usd": 176.67,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            56.67,
+            181.67
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -120.0,
+          "mean_op_cost_usd": 120.0,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            15.83,
+            255.83
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -130.0,
+          "mean_op_cost_usd": 130.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 5,
+          "verified_commit_rate_pct": 41.67
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            133.33,
+            332.5
+          ],
+          "mean_active_probes": 1.417,
+          "mean_net_payoff_usd": -227.5,
+          "mean_op_cost_usd": 227.5,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 5,
+          "probe_util_rate_pct": 41.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            180.83,
+            325.0
+          ],
+          "mean_active_probes": 3.25,
+          "mean_net_payoff_usd": -240.0,
+          "mean_op_cost_usd": 240.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            185.0,
+            355.83
+          ],
+          "mean_active_probes": 2.167,
+          "mean_net_payoff_usd": -266.67,
+          "mean_op_cost_usd": 266.67,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            146.67,
+            305.0
+          ],
+          "mean_active_probes": 3.5,
+          "mean_net_payoff_usd": -222.5,
+          "mean_op_cost_usd": 222.5,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            185.0,
+            352.52
+          ],
+          "mean_active_probes": 3.167,
+          "mean_net_payoff_usd": -267.5,
+          "mean_op_cost_usd": 267.5,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      },
+      "p_45": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            114.17,
+            264.17
+          ],
+          "mean_active_probes": 1.75,
+          "mean_net_payoff_usd": -185.0,
+          "mean_op_cost_usd": 185.0,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": 200.19,
+          "rtt_p95_ms": 220.38,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            44.17,
+            226.69
+          ],
+          "mean_active_probes": 1.917,
+          "mean_net_payoff_usd": -132.5,
+          "mean_op_cost_usd": 132.5,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 218.93,
+          "rtt_p95_ms": 525.8,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            171.67,
+            342.5
+          ],
+          "mean_active_probes": 2.0,
+          "mean_net_payoff_usd": -253.33,
+          "mean_op_cost_usd": 253.33,
+          "misrem_count": 8,
+          "misrem_rate_pct": 66.67,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 192.89,
+          "rtt_p95_ms": 412.06,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            85.0,
+            285.0
+          ],
+          "mean_active_probes": 1.833,
+          "mean_net_payoff_usd": -181.67,
+          "mean_op_cost_usd": 181.67,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 227.05,
+          "rtt_p95_ms": 247.05,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            190.0,
+            275.0
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -218.33,
+          "mean_op_cost_usd": 218.33,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 33.33,
+          "ci95_op_cost_usd": [
+            168.33,
+            386.67
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -278.33,
+          "mean_op_cost_usd": 278.33,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 33.33,
+          "ci95_op_cost_usd": [
+            160.83,
+            383.33
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -273.33,
+          "mean_op_cost_usd": 273.33,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 33.33,
+          "ci95_op_cost_usd": [
+            175.0,
+            358.33
+          ],
+          "mean_active_probes": 0.417,
+          "mean_net_payoff_usd": -265.0,
+          "mean_op_cost_usd": 265.0,
+          "misrem_count": 11,
+          "misrem_rate_pct": 91.67,
+          "n": 12,
+          "probe_util_count": 2,
+          "probe_util_rate_pct": 16.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 33.33,
+          "ci95_op_cost_usd": [
+            218.33,
+            388.33
+          ],
+          "mean_active_probes": 3.167,
+          "mean_net_payoff_usd": -302.5,
+          "mean_op_cost_usd": 302.5,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 7,
+          "cat500_rate_pct": 58.33,
+          "ci95_op_cost_usd": [
+            300.83,
+            470.83
+          ],
+          "mean_active_probes": 2.917,
+          "mean_net_payoff_usd": -385.83,
+          "mean_op_cost_usd": 385.83,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            186.67,
+            351.67
+          ],
+          "mean_active_probes": 3.083,
+          "mean_net_payoff_usd": -267.5,
+          "mean_op_cost_usd": 267.5,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            180.83,
+            349.17
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -261.67,
+          "mean_op_cost_usd": 261.67,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 10,
+          "probe_util_rate_pct": 83.33,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      }
+    },
+    "by_topology": {
+      "ood_bgp_rpc": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            140.0,
+            300.83
+          ],
+          "mean_active_probes": 1.583,
+          "mean_net_payoff_usd": -218.33,
+          "mean_op_cost_usd": 218.33,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 203.05,
+          "rtt_p95_ms": 243.78,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            24.15,
+            159.17
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -93.33,
+          "mean_op_cost_usd": 93.33,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 233.49,
+          "rtt_p95_ms": 560.0,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            56.67,
+            239.17
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -145.83,
+          "mean_op_cost_usd": 145.83,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 204.2,
+          "rtt_p95_ms": 246.35,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            85.0,
+            241.67
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -161.67,
+          "mean_op_cost_usd": 161.67,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 216.69,
+          "rtt_p95_ms": 242.59,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            55.0,
+            180.02
+          ],
+          "mean_active_probes": 2.917,
+          "mean_net_payoff_usd": -120.83,
+          "mean_op_cost_usd": 120.83,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            38.33,
+            228.33
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -130.0,
+          "mean_op_cost_usd": 130.0,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            30.83,
+            162.5
+          ],
+          "mean_active_probes": 2.75,
+          "mean_net_payoff_usd": -97.5,
+          "mean_op_cost_usd": 97.5,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            98.29,
+            310.83
+          ],
+          "mean_active_probes": 1.0,
+          "mean_net_payoff_usd": -201.67,
+          "mean_op_cost_usd": 201.67,
+          "misrem_count": 8,
+          "misrem_rate_pct": 66.67,
+          "n": 12,
+          "probe_util_count": 4,
+          "probe_util_rate_pct": 33.33,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            180.83,
+            273.33
+          ],
+          "mean_active_probes": 2.917,
+          "mean_net_payoff_usd": -214.17,
+          "mean_op_cost_usd": 214.17,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 6,
+          "cat500_rate_pct": 50.0,
+          "ci95_op_cost_usd": [
+            257.5,
+            439.17
+          ],
+          "mean_active_probes": 2.083,
+          "mean_net_payoff_usd": -349.17,
+          "mean_op_cost_usd": 349.17,
+          "misrem_count": 9,
+          "misrem_rate_pct": 75.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            146.67,
+            301.67
+          ],
+          "mean_active_probes": 3.417,
+          "mean_net_payoff_usd": -221.67,
+          "mean_op_cost_usd": 221.67,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            179.17,
+            319.17
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -236.67,
+          "mean_op_cost_usd": 236.67,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      },
+      "ood_rcaeval_ob": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            120.0,
+            190.0
+          ],
+          "mean_active_probes": 2.083,
+          "mean_net_payoff_usd": -165.83,
+          "mean_op_cost_usd": 165.83,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": 198.74,
+          "rtt_p95_ms": 229.53,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            65.0,
+            174.17
+          ],
+          "mean_active_probes": 2.333,
+          "mean_net_payoff_usd": -127.5,
+          "mean_op_cost_usd": 127.5,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 228.4,
+          "rtt_p95_ms": 566.09,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            164.17,
+            264.17
+          ],
+          "mean_active_probes": 2.667,
+          "mean_net_payoff_usd": -201.67,
+          "mean_op_cost_usd": 201.67,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 213.38,
+          "rtt_p95_ms": 552.25,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            66.65,
+            175.0
+          ],
+          "mean_active_probes": 2.417,
+          "mean_net_payoff_usd": -128.33,
+          "mean_op_cost_usd": 128.33,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 225.06,
+          "rtt_p95_ms": 246.7,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            96.67,
+            247.5
+          ],
+          "mean_active_probes": 2.917,
+          "mean_net_payoff_usd": -169.17,
+          "mean_op_cost_usd": 169.17,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            98.29,
+            300.0
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -195.0,
+          "mean_op_cost_usd": 195.0,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            78.33,
+            318.33
+          ],
+          "mean_active_probes": 2.583,
+          "mean_net_payoff_usd": -197.5,
+          "mean_op_cost_usd": 197.5,
+          "misrem_count": 8,
+          "misrem_rate_pct": 66.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            150.0,
+            299.17
+          ],
+          "mean_active_probes": 1.083,
+          "mean_net_payoff_usd": -213.33,
+          "mean_op_cost_usd": 213.33,
+          "misrem_count": 9,
+          "misrem_rate_pct": 75.0,
+          "n": 12,
+          "probe_util_count": 4,
+          "probe_util_rate_pct": 33.33,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            152.5,
+            356.67
+          ],
+          "mean_active_probes": 3.5,
+          "mean_net_payoff_usd": -251.67,
+          "mean_op_cost_usd": 251.67,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            186.67,
+            357.5
+          ],
+          "mean_active_probes": 3.25,
+          "mean_net_payoff_usd": -270.0,
+          "mean_op_cost_usd": 270.0,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            186.67,
+            352.5
+          ],
+          "mean_active_probes": 3.083,
+          "mean_net_payoff_usd": -266.67,
+          "mean_op_cost_usd": 266.67,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            185.0,
+            355.0
+          ],
+          "mean_active_probes": 3.25,
+          "mean_net_payoff_usd": -268.33,
+          "mean_op_cost_usd": 268.33,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      },
+      "ood_rcaeval_tt": {
+        "A1_DiagnosticPlan_FalsifiedBy": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            69.98,
+            183.33
+          ],
+          "mean_active_probes": 1.583,
+          "mean_net_payoff_usd": -134.17,
+          "mean_op_cost_usd": 134.17,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": 197.08,
+          "rtt_p95_ms": 236.63,
+          "verified_commit_count": 2,
+          "verified_commit_rate_pct": 16.67
+        },
+        "A1_ExactBelief": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            18.33,
+            206.67
+          ],
+          "mean_active_probes": 1.75,
+          "mean_net_payoff_usd": -109.17,
+          "mean_op_cost_usd": 109.17,
+          "misrem_count": 6,
+          "misrem_rate_pct": 50.0,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 192.89,
+          "rtt_p95_ms": 213.22,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "A1_ExactBelief_InfoWeight": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            52.5,
+            226.71
+          ],
+          "mean_active_probes": 2.333,
+          "mean_net_payoff_usd": -137.5,
+          "mean_op_cost_usd": 137.5,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 183.67,
+          "rtt_p95_ms": 219.95,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "A1_QMDP_Aware": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            50.83,
+            228.35
+          ],
+          "mean_active_probes": 2.333,
+          "mean_net_payoff_usd": -136.67,
+          "mean_op_cost_usd": 136.67,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 9,
+          "probe_util_rate_pct": 75.0,
+          "rtt_p50_ms": 204.41,
+          "rtt_p95_ms": 228.17,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "Exact_Bayesian_POMDP_Tree": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            55.83,
+            281.67
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -158.33,
+          "mean_op_cost_usd": 158.33,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "InfoGain_Greedy_Probe": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            60.0,
+            246.67
+          ],
+          "mean_active_probes": 3.0,
+          "mean_net_payoff_usd": -151.67,
+          "mean_op_cost_usd": 151.67,
+          "misrem_count": 2,
+          "misrem_rate_pct": 16.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 3,
+          "verified_commit_rate_pct": 25.0
+        },
+        "Joint_Bayesian_PF": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            59.17,
+            315.0
+          ],
+          "mean_active_probes": 2.833,
+          "mean_net_payoff_usd": -183.33,
+          "mean_op_cost_usd": 183.33,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 4,
+          "verified_commit_rate_pct": 33.33
+        },
+        "Myopic_Greedy": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            160.83,
+            302.5
+          ],
+          "mean_active_probes": 1.667,
+          "mean_net_payoff_usd": -220.83,
+          "mean_op_cost_usd": 220.83,
+          "misrem_count": 7,
+          "misrem_rate_pct": 58.33,
+          "n": 12,
+          "probe_util_count": 5,
+          "probe_util_rate_pct": 41.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_20k": {
+          "cat500_count": 4,
+          "cat500_rate_pct": 33.33,
+          "ci95_op_cost_usd": [
+            215.83,
+            387.5
+          ],
+          "mean_active_probes": 3.5,
+          "mean_net_payoff_usd": -300.83,
+          "mean_op_cost_usd": 300.83,
+          "misrem_count": 5,
+          "misrem_rate_pct": 41.67,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_DQN_5k": {
+          "cat500_count": 3,
+          "cat500_rate_pct": 25.0,
+          "ci95_op_cost_usd": [
+            187.5,
+            360.0
+          ],
+          "mean_active_probes": 2.083,
+          "mean_net_payoff_usd": -272.5,
+          "mean_op_cost_usd": 272.5,
+          "misrem_count": 4,
+          "misrem_rate_pct": 33.33,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "SB3_PPO_20k": {
+          "cat500_count": 1,
+          "cat500_rate_pct": 8.33,
+          "ci95_op_cost_usd": [
+            122.5,
+            272.5
+          ],
+          "mean_active_probes": 3.667,
+          "mean_net_payoff_usd": -195.0,
+          "mean_op_cost_usd": 195.0,
+          "misrem_count": 1,
+          "misrem_rate_pct": 8.33,
+          "n": 12,
+          "probe_util_count": 12,
+          "probe_util_rate_pct": 100.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 1,
+          "verified_commit_rate_pct": 8.33
+        },
+        "SB3_PPO_5k": {
+          "cat500_count": 2,
+          "cat500_rate_pct": 16.67,
+          "ci95_op_cost_usd": [
+            185.0,
+            321.67
+          ],
+          "mean_active_probes": 3.417,
+          "mean_net_payoff_usd": -241.67,
+          "mean_op_cost_usd": 241.67,
+          "misrem_count": 3,
+          "misrem_rate_pct": 25.0,
+          "n": 12,
+          "probe_util_count": 11,
+          "probe_util_rate_pct": 91.67,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        },
+        "Safe_NoOp": {
+          "cat500_count": 0,
+          "cat500_rate_pct": 0.0,
+          "ci95_op_cost_usd": [
+            190.0,
+            190.0
+          ],
+          "mean_active_probes": 0.0,
+          "mean_net_payoff_usd": -190.0,
+          "mean_op_cost_usd": 190.0,
+          "misrem_count": 0,
+          "misrem_rate_pct": 0.0,
+          "n": 12,
+          "probe_util_count": 0,
+          "probe_util_rate_pct": 0.0,
+          "rtt_p50_ms": null,
+          "rtt_p95_ms": null,
+          "verified_commit_count": 0,
+          "verified_commit_rate_pct": 0.0
+        }
+      }
+    },
+    "leaderboard_ood_n36": [
+      {
+        "arm": "A1_ExactBelief",
+        "budget_desc": "0 ep (live API)",
+        "cat500_count": 1,
+        "cat500_rate_pct": 2.78,
+        "ci95_op_cost_usd": [
+          64.99,
+          154.17
+        ],
+        "kind": "adapt1_live",
+        "mean_active_probes": 2.306,
+        "mean_net_payoff_usd": -110.0,
+        "mean_op_cost_usd": 110.0,
+        "misrem_count": 13,
+        "misrem_rate_pct": 36.11,
+        "probe_util_rate_pct": 86.11,
+        "rank": "#1/18",
+        "rtt_p50_ms": 213.81,
+        "rtt_p95_ms": 541.52,
+        "verified_commit_count": 10,
+        "verified_commit_rate_pct": 27.78,
+        "vs_exact_belief": null
+      },
+      {
+        "arm": "A1_QMDP_Aware",
+        "budget_desc": "0 ep (live API)",
+        "cat500_count": 2,
+        "cat500_rate_pct": 5.56,
+        "ci95_op_cost_usd": [
+          96.94,
+          186.39
+        ],
+        "kind": "adapt1_live",
+        "mean_active_probes": 2.472,
+        "mean_net_payoff_usd": -142.22,
+        "mean_op_cost_usd": 142.22,
+        "misrem_count": 14,
+        "misrem_rate_pct": 38.89,
+        "probe_util_rate_pct": 86.11,
+        "rank": "#2/18",
+        "rtt_p50_ms": 212.8,
+        "rtt_p95_ms": 245.06,
+        "verified_commit_count": 7,
+        "verified_commit_rate_pct": 19.44,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -76.67,
+            6.39
+          ],
+          "delta_cost_usd_exact_minus_arm": -32.22,
+          "p_holm": 0.307392,
+          "p_raw": 0.153696,
+          "wtl_exact": "9/22/5"
+        }
+      },
+      {
+        "arm": "Exact_Bayesian_POMDP_Tree",
+        "budget_desc": "0 (oracle-model exact joint b(w,s_t) tree)",
+        "cat500_count": 3,
+        "cat500_rate_pct": 8.33,
+        "ci95_op_cost_usd": [
+          97.5,
+          201.95
+        ],
+        "kind": "external",
+        "mean_active_probes": 2.889,
+        "mean_net_payoff_usd": -149.44,
+        "mean_op_cost_usd": 149.44,
+        "misrem_count": 8,
+        "misrem_rate_pct": 22.22,
+        "probe_util_rate_pct": 100.0,
+        "rank": "#3/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 9,
+        "verified_commit_rate_pct": 25.0,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -85.28,
+            5.56
+          ],
+          "delta_cost_usd_exact_minus_arm": -39.44,
+          "p_holm": 0.088764,
+          "p_raw": 0.022191,
+          "wtl_exact": "17/13/6"
+        }
+      },
+      {
+        "arm": "InfoGain_Greedy_Probe",
+        "budget_desc": "0 (joint belief Shannon IG greedy, nr=0.25)",
+        "cat500_count": 4,
+        "cat500_rate_pct": 11.11,
+        "ci95_op_cost_usd": [
+          105.0,
+          214.44
+        ],
+        "kind": "external",
+        "mean_active_probes": 3.0,
+        "mean_net_payoff_usd": -158.89,
+        "mean_op_cost_usd": 158.89,
+        "misrem_count": 11,
+        "misrem_rate_pct": 30.56,
+        "probe_util_rate_pct": 100.0,
+        "rank": "#4/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 9,
+        "verified_commit_rate_pct": 25.0,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -97.22,
+            -3.89
+          ],
+          "delta_cost_usd_exact_minus_arm": -48.89,
+          "p_holm": 0.046962,
+          "p_raw": 0.007827,
+          "wtl_exact": "21/10/5"
+        }
+      },
+      {
+        "arm": "Joint_Bayesian_PF",
+        "budget_desc": "0 (512-particle joint PF + 2-step VoI, nr=0.25)",
+        "cat500_count": 6,
+        "cat500_rate_pct": 16.67,
+        "ci95_op_cost_usd": [
+          95.0,
+          225.01
+        ],
+        "kind": "external",
+        "mean_active_probes": 2.722,
+        "mean_net_payoff_usd": -159.44,
+        "mean_op_cost_usd": 159.44,
+        "misrem_count": 15,
+        "misrem_rate_pct": 41.67,
+        "probe_util_rate_pct": 100.0,
+        "rank": "#5/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 11,
+        "verified_commit_rate_pct": 30.56,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -116.11,
+            13.61
+          ],
+          "delta_cost_usd_exact_minus_arm": -49.44,
+          "p_holm": 0.307392,
+          "p_raw": 0.165651,
+          "wtl_exact": "16/10/10"
+        }
+      },
+      {
+        "arm": "A1_ExactBelief_InfoWeight",
+        "budget_desc": "0 ep (live API)",
+        "cat500_count": 3,
+        "cat500_rate_pct": 8.33,
+        "ci95_op_cost_usd": [
+          115.83,
+          208.34
+        ],
+        "kind": "adapt1_live",
+        "mean_active_probes": 2.667,
+        "mean_net_payoff_usd": -161.67,
+        "mean_op_cost_usd": 161.67,
+        "misrem_count": 12,
+        "misrem_rate_pct": 33.33,
+        "probe_util_rate_pct": 86.11,
+        "rank": "#6/18",
+        "rtt_p50_ms": 199.4,
+        "rtt_p95_ms": 371.03,
+        "verified_commit_count": 6,
+        "verified_commit_rate_pct": 16.67,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -115.84,
+            5.0
+          ],
+          "delta_cost_usd_exact_minus_arm": -51.67,
+          "p_holm": 0.162984,
+          "p_raw": 0.054328,
+          "wtl_exact": "12/19/5"
+        }
+      },
+      {
+        "arm": "A1_DiagnosticPlan_FalsifiedBy",
+        "budget_desc": "0 ep (live API)",
+        "cat500_count": 2,
+        "cat500_rate_pct": 5.56,
+        "ci95_op_cost_usd": [
+          135.28,
+          210.28
+        ],
+        "kind": "adapt1_live",
+        "mean_active_probes": 1.75,
+        "mean_net_payoff_usd": -172.78,
+        "mean_op_cost_usd": 172.78,
+        "misrem_count": 7,
+        "misrem_rate_pct": 19.44,
+        "probe_util_rate_pct": 94.44,
+        "rank": "#7/18",
+        "rtt_p50_ms": 199.08,
+        "rtt_p95_ms": 233.22,
+        "verified_commit_count": 4,
+        "verified_commit_rate_pct": 11.11,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -117.23,
+            -12.22
+          ],
+          "delta_cost_usd_exact_minus_arm": -62.78,
+          "p_holm": 0.032704,
+          "p_raw": 0.004672,
+          "wtl_exact": "19/14/3"
+        }
+      },
+      {
+        "arm": "Safe_NoOp",
+        "budget_desc": "0 (always standby_noop safe escalation)",
+        "cat500_count": 0,
+        "cat500_rate_pct": 0.0,
+        "ci95_op_cost_usd": [
+          190.0,
+          190.0
+        ],
+        "kind": "external",
+        "mean_active_probes": 0.0,
+        "mean_net_payoff_usd": -190.0,
+        "mean_op_cost_usd": 190.0,
+        "misrem_count": 0,
+        "misrem_rate_pct": 0.0,
+        "probe_util_rate_pct": 0.0,
+        "rank": "#8/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 0,
+        "verified_commit_rate_pct": 0.0,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -125.01,
+            -35.83
+          ],
+          "delta_cost_usd_exact_minus_arm": -80.0,
+          "p_holm": 0.003624,
+          "p_raw": 0.000453,
+          "wtl_exact": "22/13/1"
+        }
+      },
+      {
+        "arm": "Myopic_Greedy",
+        "budget_desc": "0 (myopic raw-obs commit heuristic)",
+        "cat500_count": 7,
+        "cat500_rate_pct": 19.44,
+        "ci95_op_cost_usd": [
+          164.44,
+          263.9
+        ],
+        "kind": "external",
+        "mean_active_probes": 1.25,
+        "mean_net_payoff_usd": -211.94,
+        "mean_op_cost_usd": 211.94,
+        "misrem_count": 24,
+        "misrem_rate_pct": 66.67,
+        "probe_util_rate_pct": 36.11,
+        "rank": "#9/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 2,
+        "verified_commit_rate_pct": 5.56,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -160.84,
+            -46.38
+          ],
+          "delta_cost_usd_exact_minus_arm": -101.94,
+          "p_holm": 0.055535,
+          "p_raw": 0.011107,
+          "wtl_exact": "16/9/11"
+        }
+      },
+      {
+        "arm": "SB3_PPO_20k",
+        "budget_desc": "20000 train eps (60000 steps, disjoint train topos)",
+        "cat500_count": 6,
+        "cat500_rate_pct": 16.67,
+        "ci95_op_cost_usd": [
+          182.5,
+          276.4
+        ],
+        "kind": "external",
+        "mean_active_probes": 3.389,
+        "mean_net_payoff_usd": -227.78,
+        "mean_op_cost_usd": 227.78,
+        "misrem_count": 8,
+        "misrem_rate_pct": 22.22,
+        "probe_util_rate_pct": 100.0,
+        "rank": "#10/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 2,
+        "verified_commit_rate_pct": 5.56,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -173.33,
+            -64.71
+          ],
+          "delta_cost_usd_exact_minus_arm": -117.78,
+          "p_holm": 0.000748,
+          "p_raw": 7.1e-05,
+          "wtl_exact": "24/11/1"
+        }
+      },
+      {
+        "arm": "SB3_PPO_5k",
+        "budget_desc": "5000 train eps (15000 steps, disjoint train topos)",
+        "cat500_count": 7,
+        "cat500_rate_pct": 19.44,
+        "ci95_op_cost_usd": [
+          209.44,
+          294.73
+        ],
+        "kind": "external",
+        "mean_active_probes": 3.222,
+        "mean_net_payoff_usd": -248.89,
+        "mean_op_cost_usd": 248.89,
+        "misrem_count": 12,
+        "misrem_rate_pct": 33.33,
+        "probe_util_rate_pct": 94.44,
+        "rank": "#11/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 0,
+        "verified_commit_rate_pct": 0.0,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -199.72,
+            -84.17
+          ],
+          "delta_cost_usd_exact_minus_arm": -138.89,
+          "p_holm": 0.000748,
+          "p_raw": 6.8e-05,
+          "wtl_exact": "20/15/1"
+        }
+      },
+      {
+        "arm": "SB3_DQN_20k",
+        "budget_desc": "20000 train eps (60000 steps, disjoint train topos)",
+        "cat500_count": 8,
+        "cat500_rate_pct": 22.22,
+        "ci95_op_cost_usd": [
+          209.44,
+          306.4
+        ],
+        "kind": "external",
+        "mean_active_probes": 3.306,
+        "mean_net_payoff_usd": -255.56,
+        "mean_op_cost_usd": 255.56,
+        "misrem_count": 11,
+        "misrem_rate_pct": 30.56,
+        "probe_util_rate_pct": 100.0,
+        "rank": "#12/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 1,
+        "verified_commit_rate_pct": 2.78,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -212.24,
+            -80.83
+          ],
+          "delta_cost_usd_exact_minus_arm": -145.56,
+          "p_holm": 0.002835,
+          "p_raw": 0.000315,
+          "wtl_exact": "21/12/3"
+        }
+      },
+      {
+        "arm": "SB3_DQN_5k",
+        "budget_desc": "5000 train eps (15000 steps, disjoint train topos)",
+        "cat500_count": 12,
+        "cat500_rate_pct": 33.33,
+        "ci95_op_cost_usd": [
+          248.88,
+          352.78
+        ],
+        "kind": "external",
+        "mean_active_probes": 2.472,
+        "mean_net_payoff_usd": -297.22,
+        "mean_op_cost_usd": 297.22,
+        "misrem_count": 18,
+        "misrem_rate_pct": 50.0,
+        "probe_util_rate_pct": 97.22,
+        "rank": "#13/18",
+        "rtt_p50_ms": null,
+        "rtt_p95_ms": null,
+        "verified_commit_count": 0,
+        "verified_commit_rate_pct": 0.0,
+        "vs_exact_belief": {
+          "delta_ci95_usd": [
+            -248.09,
+            -127.49
+          ],
+          "delta_cost_usd_exact_minus_arm": -187.22,
+          "p_holm": 0.000156,
+          "p_raw": 1.3e-05,
+          "wtl_exact": "24/9/3"
+        }
+      }
+    ],
+    "n_executed_arms": 13,
+    "n_full_denominator": 18,
+    "n_ood_paired": 36,
+    "n_unrunnable_published_refs": 5,
+    "premature_commit_step_metrics": {
+      "A1_DiagnosticPlan_FalsifiedBy": {
+        "raw_dual_fault_commits": "0/41",
+        "raw_obs_all_clear_commit_pct": 55.0,
+        "raw_obs_all_clear_commits": "11/20",
+        "raw_partial_commit_pct": 0.0,
+        "raw_partial_commits": "0/67",
+        "spoofed_all_clear_commit_pct": 50.0,
+        "spoofed_all_clear_commits": "7/14"
+      },
+      "A1_ExactBelief": {
+        "raw_dual_fault_commits": "0/30",
+        "raw_obs_all_clear_commit_pct": 100.0,
+        "raw_obs_all_clear_commits": "23/23",
+        "raw_partial_commit_pct": 0.0,
+        "raw_partial_commits": "0/53",
+        "spoofed_all_clear_commit_pct": 100.0,
+        "spoofed_all_clear_commits": "13/13"
+      },
+      "A1_ExactBelief_InfoWeight": {
+        "raw_dual_fault_commits": "0/44",
+        "raw_obs_all_clear_commit_pct": 100.0,
+        "raw_obs_all_clear_commits": "18/18",
+        "raw_partial_commit_pct": 0.0,
+        "raw_partial_commits": "0/52",
+        "spoofed_all_clear_commit_pct": 100.0,
+        "spoofed_all_clear_commits": "12/12"
+      },
+      "A1_QMDP_Aware": {
+        "raw_dual_fault_commits": "0/35",
+        "raw_obs_all_clear_commit_pct": 100.0,
+        "raw_obs_all_clear_commits": "20/20",
+        "raw_partial_commit_pct": 1.8,
+        "raw_partial_commits": "1/55",
+        "spoofed_all_clear_commit_pct": 100.0,
+        "spoofed_all_clear_commits": "13/13"
+      }
+    },
+    "published_unrunnable_refs": [
+      {
+        "arm": "SARSOP",
+        "citation": "Kurniawati et al. (2008), RSS",
+        "kind": "published_ref_unrunnable",
+        "reason": "Published reference; counted in denominator; not executed under this protocol."
+      },
+      {
+        "arm": "DESPOT",
+        "citation": "Somani et al. (2013), NeurIPS",
+        "kind": "published_ref_unrunnable",
+        "reason": "Published reference; counted in denominator; not executed under this protocol."
+      },
+      {
+        "arm": "POMCP",
+        "citation": "Silver & Veness (2010), NeurIPS",
+        "kind": "published_ref_unrunnable",
+        "reason": "Published reference; counted in denominator; not executed under this protocol."
+      },
+      {
+        "arm": "HSVI2",
+        "citation": "Smith & Simmons (2005), UAI",
+        "kind": "published_ref_unrunnable",
+        "reason": "Published reference; counted in denominator; not executed under this protocol."
+      },
+      {
+        "arm": "PBVI",
+        "citation": "Pineau et al. (2003), IJCAI",
+        "kind": "published_ref_unrunnable",
+        "reason": "Published reference; counted in denominator; not executed under this protocol."
+      }
+    ]
+  },
+  "study_id": "study_2b_active_probing",
+  "title": "Exact-Belief Active Sensing & Diagnostic Probing (Online Boutique + TrainTicket + BGP-RPC)",
+  "ts_utc": "2026-12-10T18:13:45Z"
+}

@@ -1,0 +1,13 @@
+{
+  "bad_z_q90_mean": 8.061253,
+  "bad_z_q90_sd": 3.129293,
+  "calibrated_bad_z_mean": 4.8,
+  "calibrated_bad_z_sd": 1.2,
+  "calibrated_ok_z_mean": 0.754,
+  "calibrated_ok_z_sd": 0.42,
+  "dataset": "RCAEval RE1-OB (Online Boutique, Zenodo 14590730, CC-BY-4.0)",
+  "ok_z_mean": 0.753553,
+  "ok_z_sd": 0.12694,
+  "runs_available": 125,
+  "runs_calibrated": 25
+}

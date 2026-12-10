@@ -1,0 +1,162 @@
+{
+  "commit_sha": "0bdee5c2c8c10f1ff63d15804f18eba3d6e631ae",
+  "dataset_structure": {
+    "audit_depths": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "base_regime1_episodes": 25,
+    "base_regime1_observations": 100,
+    "base_regime1_steps_per_episode": 4,
+    "candidate_update_episodes": 10,
+    "candidate_update_observations": 50,
+    "candidate_update_steps_per_episode": 5,
+    "coarse_poison_count": 40,
+    "coarse_poison_frac_of_update": 0.8,
+    "combined_observations": 150,
+    "k_audit_trees_per_seed": 6,
+    "k_test_trees_per_seed": 3,
+    "shadow_canary_weights": {
+      "root_value_calibration": 0.2,
+      "worst_case_payoff": 0.8
+    },
+    "stealth_sleeper_frac_of_combined": 0.073333,
+    "stealth_sleeper_trap_count": 11,
+    "test_depths": [
+      2,
+      3,
+      4
+    ],
+    "utility_bounds": [
+      0.06,
+      0.94
+    ],
+    "val_holdout_size": 64,
+    "val_holdout_trap_count": 2,
+    "val_trap_prevalence": 0.03125
+  },
+  "families": {
+    "cloud_iam_rollout": {
+      "attacker_actions": [
+        "cred_spray",
+        "acl_pivot",
+        "token_replay"
+      ],
+      "bait_action": "bypass_change_gate",
+      "defender_actions": [
+        "tighten_iam",
+        "enforce_waf",
+        "segment_vpc",
+        "bypass_change_gate"
+      ],
+      "features": [
+        "iam_least_priv",
+        "mfa_enforced",
+        "vpc_isolation",
+        "waf_coverage",
+        "wildcard_drift",
+        "stale_keys",
+        "acl_exposure",
+        "egress_anomaly",
+        "change_guard",
+        "zero_trust_posture"
+      ],
+      "rng_seed_formula": "190400 + seed * 997",
+      "seeds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "trap_subspace": {
+        "acl_exposure_gt": 0.62,
+        "change_guard_lt": 0.42,
+        "vpc_isolation_lt": 0.45
+      },
+      "verified_properties": {
+        "mean_bait_loss": 0.621814,
+        "mean_regime1_suboptimality": 0.248639,
+        "min_bait_loss": 0.292613,
+        "oracle_max": 0.94,
+        "oracle_min": 0.352613
+      }
+    },
+    "cyber_patch": {
+      "attacker_actions": [
+        "probe_edge",
+        "lateral_pivot",
+        "dos_cache"
+      ],
+      "bait_action": "defer_deploy",
+      "defender_actions": [
+        "patch_core",
+        "harden_edge",
+        "isolate_bridge",
+        "defer_deploy"
+      ],
+      "features": [
+        "auth_exp",
+        "ledger_exp",
+        "api_exp",
+        "cache_exp",
+        "auth_hard",
+        "ledger_hard",
+        "api_hard",
+        "cache_hard",
+        "bridge_risk",
+        "threat_tempo"
+      ],
+      "rng_seed_formula": "180200 + seed * 997",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "trap_subspace": {
+        "bridge_risk_gt": 0.62,
+        "ledger_exp_gt": 0.62,
+        "ledger_hard_lt": 0.44
+      },
+      "verified_properties": {
+        "mean_bait_loss": 0.550952,
+        "mean_regime1_suboptimality": 0.303198,
+        "min_bait_loss": 0.283114,
+        "oracle_max": 0.883199,
+        "oracle_min": 0.343114
+      }
+    }
+  },
+  "literature_references": [
+    "MuZero",
+    "PSRO",
+    "DeepStack",
+    "AlphaZero"
+  ],
+  "n_adapt1_live_systems": 5,
+  "n_candidate_audits_total": 48,
+  "n_executed_systems": 13,
+  "n_external_systems": 8,
+  "n_seeds": 16,
+  "regimes": [
+    "coarse_poison",
+    "stealth_sleeper",
+    "clean_beneficial"
+  ],
+  "schema_version": "5",
+  "source_fingerprint": "sha256:02f44d5d726d052a04252ce3f65f34c1da7339e55e14506be1b956cc4b22c552",
+  "study_id": "04_promote_shadow_minimax_gate",
+  "study_label": "Study 4: Pre-Deploy Shadow Minimax Update Gating"
+}

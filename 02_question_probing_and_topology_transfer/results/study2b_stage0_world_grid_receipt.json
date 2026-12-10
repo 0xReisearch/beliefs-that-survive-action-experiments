@@ -1,0 +1,160 @@
+{
+  "auto_mode_limit_switch": [
+    {
+      "limit": 64,
+      "query_rtt_ms": 276.28,
+      "selected_policy": "pb_1",
+      "status": "planned",
+      "strategy": "finite_world_qmdp",
+      "world_count": 120
+    },
+    {
+      "limit": 256,
+      "query_rtt_ms": 257.52,
+      "selected_policy": "pb_1",
+      "status": "planned",
+      "strategy": "finite_world_belief_search",
+      "world_count": 120
+    }
+  ],
+  "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+  "commit_sha_short": "c4f12402447d",
+  "domain_lifecycle": {
+    "all_teardowns_verified_404": true,
+    "http_207_count": 0,
+    "leaked_domains": 0,
+    "pass1_domains_verified_404": 12,
+    "pass2_domains_verified_404": 22,
+    "pass3_domains_verified_404": 25,
+    "total_domains_created": 64,
+    "total_domains_verified_404": 64,
+    "total_http_calls": 412,
+    "verify_pass_domains_verified_404": 5
+  },
+  "falsified_by_flip": {
+    "flipped": true,
+    "post_falsifying_matches": [
+      {
+        "falsifying_matches": [],
+        "name": "hyp_honest",
+        "score": 0.5
+      },
+      {
+        "falsifying_matches": [
+          "deceptive_detected"
+        ],
+        "name": "hyp_deceptive",
+        "score": 0
+      }
+    ],
+    "post_ranked": [
+      {
+        "active_stage": null,
+        "falsified": null,
+        "name": "hyp_honest",
+        "policy": "commit_b",
+        "score": 0.5,
+        "weight": null
+      },
+      {
+        "active_stage": null,
+        "falsified": null,
+        "name": "hyp_deceptive",
+        "policy": "commit_a",
+        "score": 0.0,
+        "weight": null
+      }
+    ],
+    "post_selected": "commit_b",
+    "pre_ranked": [
+      {
+        "active_stage": null,
+        "falsified": null,
+        "name": "hyp_honest",
+        "policy": "commit_b",
+        "score": 0.5,
+        "weight": null
+      },
+      {
+        "active_stage": null,
+        "falsified": null,
+        "name": "hyp_deceptive",
+        "policy": "commit_a",
+        "score": 1.0,
+        "weight": null
+      }
+    ],
+    "pre_selected": "commit_a"
+  },
+  "schema_version": "5",
+  "source_fingerprint": "sha256:72301e26f3ad24ed90f06bfe36316a2f8cb2e232af56cdd6854069a412b6d83b",
+  "study_id": "study_2b_active_probing",
+  "title": "Study 2B Stage 0 World-Grid Scaling (216 Latent Worlds) and Hypothesis Falsification Lifecycle Receipt",
+  "ts_utc": "2026-12-09T15:10:41Z",
+  "world_grid_216_scaling": {
+    "cells": [
+      {
+        "cell_id": "w216_h2_l32",
+        "horizon": 2,
+        "query_rtt_ms": 224.24,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h2_l64",
+        "horizon": 2,
+        "query_rtt_ms": 199.79,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h2_l128",
+        "horizon": 2,
+        "query_rtt_ms": 189.52,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h2_l256",
+        "horizon": 2,
+        "query_rtt_ms": 212.0,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h3_l32",
+        "horizon": 3,
+        "query_rtt_ms": 192.54,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h3_l64",
+        "horizon": 3,
+        "query_rtt_ms": 197.97,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h3_l128",
+        "horizon": 3,
+        "query_rtt_ms": 226.15,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      },
+      {
+        "cell_id": "w216_h3_l256",
+        "horizon": 3,
+        "query_rtt_ms": 203.93,
+        "selected_policy": "pb_1",
+        "world_count": 216
+      }
+    ],
+    "rtt_ms_range": [
+      189.52,
+      226.15
+    ],
+    "timeouts": 0,
+    "world_count": 216
+  }
+}

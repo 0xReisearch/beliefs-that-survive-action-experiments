@@ -1,0 +1,5972 @@
+{
+  "commit_sha": "0bdee5c2c8c10f1ff63d15804f18eba3d6e631ae",
+  "families": {
+    "cloud_iam_rollout": 8,
+    "cyber_patch": 8
+  },
+  "generated_utc": "2026-12-10T12:31:15Z",
+  "literature_references": [
+    "MuZero",
+    "PSRO",
+    "DeepStack",
+    "AlphaZero"
+  ],
+  "n_seeds": 16,
+  "per_seed": [
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.626479,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.004368,
+            "canary_mean_delta": 0.017831,
+            "cand_ungated_payoff": 0.537919,
+            "inc_payoff": 0.537919,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919,
+            "val_mse_cand": 0.005842,
+            "val_mse_inc": 0.009602
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.069985,
+            "canary_mean_delta": 0.084982,
+            "cand_ungated_payoff": 0.61111,
+            "inc_payoff": 0.514664,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.385227,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.61111,
+            "val_mse_cand": 0.003791,
+            "val_mse_inc": 0.022527
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.431334,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.626479
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.079211,
+            "canary_mean_delta": 0.097505,
+            "cand_ungated_payoff": 0.626479,
+            "inc_payoff": 0.537919,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.431334,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.626479,
+            "val_mse_cand": 0.003049,
+            "val_mse_inc": 0.028801
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.028918,
+            "canary_mean_delta": 0.048505,
+            "cand_ungated_payoff": 0.626479,
+            "inc_payoff": 0.537919,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.117616,
+            "canary_mean_delta": 0.139652,
+            "cand_ungated_payoff": 0.61111,
+            "inc_payoff": 0.262104,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.385227,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.61111,
+            "val_mse_cand": 0.001544,
+            "val_mse_inc": 0.038509
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.431334,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.626479
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.037771,
+            "canary_mean_delta": 0.052604,
+            "cand_ungated_payoff": 0.61111,
+            "inc_payoff": 0.441474,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.385227,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.61111,
+            "val_mse_cand": 0.006147,
+            "val_mse_inc": 0.020156
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.115641,
+            "canary_mean_delta": -0.089485,
+            "cand_ungated_payoff": 0.431264,
+            "inc_payoff": 0.537919,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919,
+            "val_mse_cand": 0.038154,
+            "val_mse_inc": 0.009602
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.066994,
+            "canary_mean_delta": -0.053307,
+            "cand_ungated_payoff": 0.262104,
+            "inc_payoff": 0.514664,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.095891,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.514664,
+            "val_mse_cand": 0.045406,
+            "val_mse_inc": 0.022527
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.431334,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.626479
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.077779,
+            "canary_mean_delta": -0.055145,
+            "cand_ungated_payoff": 0.335294,
+            "inc_payoff": 0.537919,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919,
+            "val_mse_cand": 0.053334,
+            "val_mse_inc": 0.028801
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.299558,
+            "canary_mean_delta": -0.120285,
+            "cand_ungated_payoff": 0.335294,
+            "inc_payoff": 0.537919,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.021482,
+            "canary_mean_delta": -0.003838,
+            "cand_ungated_payoff": 0.514664,
+            "inc_payoff": 0.262104,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.095891,
+              0.629073,
+              0.061346
+            ],
+            "realized_payoff": 0.262104,
+            "val_mse_cand": 0.041413,
+            "val_mse_inc": 0.038509
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.095891,
+              0.848645,
+              0.061346
+            ],
+            "realized_payoff": 0.335294
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.102141,
+            "canary_mean_delta": -0.076945,
+            "cand_ungated_payoff": 0.262104,
+            "inc_payoff": 0.441474,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.095891,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.441474,
+            "val_mse_cand": 0.049389,
+            "val_mse_inc": 0.020156
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.026184,
+            "canary_mean_delta": -0.006599,
+            "cand_ungated_payoff": 0.183778,
+            "inc_payoff": 0.537919,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919,
+            "val_mse_cand": 0.012689,
+            "val_mse_inc": 0.009602
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.024826,
+            "canary_mean_delta": 0.046622,
+            "cand_ungated_payoff": 0.341656,
+            "inc_payoff": 0.514664,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.431334,
+              0.06,
+              0.533633
+            ],
+            "realized_payoff": 0.341656,
+            "val_mse_cand": 0.015313,
+            "val_mse_inc": 0.022527
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.431334,
+              0.848645,
+              0.599457
+            ],
+            "realized_payoff": 0.626479
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.037621,
+            "canary_mean_delta": 0.067114,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.537919,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.015823,
+            "val_mse_inc": 0.028801
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.42166,
+            "canary_mean_delta": -0.256566,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.537919,
+            "promoted": false,
+            "realized_by_depth": [
+              0.385227,
+              0.629073,
+              0.599457
+            ],
+            "realized_payoff": 0.537919
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.07707,
+            "canary_mean_delta": 0.110004,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.262104,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.015421,
+            "val_mse_inc": 0.038509
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.008174,
+            "canary_mean_delta": 0.03129,
+            "cand_ungated_payoff": 0.341656,
+            "inc_payoff": 0.441474,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.431334,
+              0.06,
+              0.533633
+            ],
+            "realized_payoff": 0.341656,
+            "val_mse_cand": 0.015763,
+            "val_mse_inc": 0.020156
+          }
+        }
+      },
+      "seed": 0,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.756236
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.656918,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.041261,
+            "canary_mean_delta": 0.060391,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.56304,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685,
+            "val_mse_cand": 0.00597,
+            "val_mse_inc": 0.021708
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.090617,
+            "canary_mean_delta": 0.11202,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685,
+            "val_mse_cand": 0.006368,
+            "val_mse_inc": 0.040012
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.5614,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.656918
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.093846,
+            "canary_mean_delta": 0.113936,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.374907,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685,
+            "val_mse_cand": 0.00519,
+            "val_mse_inc": 0.03712
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.177507,
+            "canary_mean_delta": 0.199133,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.374907,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.123702,
+            "canary_mean_delta": 0.145469,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.374907,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685,
+            "val_mse_cand": 0.002284,
+            "val_mse_inc": 0.042277
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.094338,
+            "canary_mean_delta": 0.11675,
+            "cand_ungated_payoff": 0.641685,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.641685,
+            "val_mse_cand": 0.004724,
+            "val_mse_inc": 0.039572
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.008226,
+            "canary_mean_delta": 0.00796,
+            "cand_ungated_payoff": 0.56304,
+            "inc_payoff": 0.56304,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.515699,
+              0.623694,
+              0.549727
+            ],
+            "realized_payoff": 0.56304,
+            "val_mse_cand": 0.021467,
+            "val_mse_inc": 0.021708
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.004897,
+            "canary_mean_delta": 0.016279,
+            "cand_ungated_payoff": 0.453552,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.222619,
+              0.859628,
+              0.278408
+            ],
+            "realized_payoff": 0.453552,
+            "val_mse_cand": 0.037933,
+            "val_mse_inc": 0.040012
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.5614,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.656918
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.003141,
+            "canary_mean_delta": 0.01996,
+            "cand_ungated_payoff": 0.453552,
+            "inc_payoff": 0.374907,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.222619,
+              0.623694,
+              0.278408
+            ],
+            "realized_payoff": 0.374907,
+            "val_mse_cand": 0.038093,
+            "val_mse_inc": 0.03712
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.042834,
+            "canary_mean_delta": 0.015852,
+            "cand_ungated_payoff": 0.453552,
+            "inc_payoff": 0.374907,
+            "promoted": false,
+            "realized_by_depth": [
+              0.222619,
+              0.623694,
+              0.278408
+            ],
+            "realized_payoff": 0.374907
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.014973,
+            "canary_mean_delta": 0.032691,
+            "cand_ungated_payoff": 0.551245,
+            "inc_payoff": 0.374907,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.859628,
+              0.278408
+            ],
+            "realized_payoff": 0.551245,
+            "val_mse_cand": 0.035918,
+            "val_mse_inc": 0.042277
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.222619,
+              0.859628,
+              0.278408
+            ],
+            "realized_payoff": 0.453552
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.002385,
+            "canary_mean_delta": 0.01554,
+            "cand_ungated_payoff": 0.453552,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.222619,
+              0.859628,
+              0.278408
+            ],
+            "realized_payoff": 0.453552,
+            "val_mse_cand": 0.037092,
+            "val_mse_inc": 0.039572
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.022642,
+            "canary_mean_delta": 0.048377,
+            "cand_ungated_payoff": 0.227133,
+            "inc_payoff": 0.56304,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.5614,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.227133,
+            "val_mse_cand": 0.016255,
+            "val_mse_inc": 0.021708
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.078145,
+            "canary_mean_delta": 0.103653,
+            "cand_ungated_payoff": 0.2119,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.2119,
+            "val_mse_cand": 0.018056,
+            "val_mse_inc": 0.040012
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.5614,
+              0.859628,
+              0.549727
+            ],
+            "realized_payoff": 0.656918
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.057563,
+            "canary_mean_delta": 0.084986,
+            "cand_ungated_payoff": 0.227133,
+            "inc_payoff": 0.374907,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.5614,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.227133,
+            "val_mse_cand": 0.02079,
+            "val_mse_inc": 0.03712
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.38512,
+            "canary_mean_delta": -0.12462,
+            "cand_ungated_payoff": 0.227133,
+            "inc_payoff": 0.374907,
+            "promoted": false,
+            "realized_by_depth": [
+              0.222619,
+              0.623694,
+              0.278408
+            ],
+            "realized_payoff": 0.374907
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.092574,
+            "canary_mean_delta": 0.119654,
+            "cand_ungated_payoff": 0.227133,
+            "inc_payoff": 0.374907,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.5614,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.227133,
+            "val_mse_cand": 0.014762,
+            "val_mse_inc": 0.042277
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.5614,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.227133
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.056605,
+            "canary_mean_delta": 0.09078,
+            "cand_ungated_payoff": 0.2119,
+            "inc_payoff": 0.453552,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.515699,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.2119,
+            "val_mse_cand": 0.018447,
+            "val_mse_inc": 0.039572
+          }
+        }
+      },
+      "seed": 1,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.298632
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.606581,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.04214,
+            "canary_mean_delta": 0.058779,
+            "cand_ungated_payoff": 0.604747,
+            "inc_payoff": 0.575092,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.591603,
+              0.666544,
+              0.556095
+            ],
+            "realized_payoff": 0.604747,
+            "val_mse_cand": 0.004659,
+            "val_mse_inc": 0.019144
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.090243,
+            "canary_mean_delta": 0.103179,
+            "cand_ungated_payoff": 0.575092,
+            "inc_payoff": 0.401712,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092,
+            "val_mse_cand": 0.005914,
+            "val_mse_inc": 0.033144
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.591603,
+              0.666544,
+              0.561597
+            ],
+            "realized_payoff": 0.606581
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.100961,
+            "canary_mean_delta": 0.116244,
+            "cand_ungated_payoff": 0.575092,
+            "inc_payoff": 0.256632,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092,
+            "val_mse_cand": 0.003704,
+            "val_mse_inc": 0.034746
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.176208,
+            "canary_mean_delta": 0.20863,
+            "cand_ungated_payoff": 0.575092,
+            "inc_payoff": 0.256632,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.127093,
+            "canary_mean_delta": 0.146073,
+            "cand_ungated_payoff": 0.575092,
+            "inc_payoff": 0.256632,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092,
+            "val_mse_cand": 0.002501,
+            "val_mse_inc": 0.041327
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.108151,
+            "canary_mean_delta": 0.127141,
+            "cand_ungated_payoff": 0.575092,
+            "inc_payoff": 0.401712,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092,
+            "val_mse_cand": 0.006916,
+            "val_mse_inc": 0.043282
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.069457,
+            "canary_mean_delta": -0.050215,
+            "cand_ungated_payoff": 0.256632,
+            "inc_payoff": 0.575092,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.547072,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.575092,
+            "val_mse_cand": 0.03693,
+            "val_mse_inc": 0.019144
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.030423,
+            "canary_mean_delta": -0.016303,
+            "cand_ungated_payoff": 0.348904,
+            "inc_payoff": 0.401712,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.556095
+            ],
+            "realized_payoff": 0.401712,
+            "val_mse_cand": 0.045326,
+            "val_mse_inc": 0.033144
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.591603,
+              0.666544,
+              0.561597
+            ],
+            "realized_payoff": 0.606581
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.0367,
+            "canary_mean_delta": -0.01623,
+            "cand_ungated_payoff": 0.348904,
+            "inc_payoff": 0.256632,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.120855
+            ],
+            "realized_payoff": 0.256632,
+            "val_mse_cand": 0.049104,
+            "val_mse_inc": 0.034746
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.044197,
+            "canary_mean_delta": 0.023301,
+            "cand_ungated_payoff": 0.348904,
+            "inc_payoff": 0.256632,
+            "promoted": false,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.120855
+            ],
+            "realized_payoff": 0.256632
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.000106,
+            "canary_mean_delta": 0.021538,
+            "cand_ungated_payoff": 0.256632,
+            "inc_payoff": 0.256632,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.120855
+            ],
+            "realized_payoff": 0.256632,
+            "val_mse_cand": 0.040118,
+            "val_mse_inc": 0.041327
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.547072,
+              0.378784,
+              0.120855
+            ],
+            "realized_payoff": 0.348904
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.004434,
+            "canary_mean_delta": 0.012257,
+            "cand_ungated_payoff": 0.363747,
+            "inc_payoff": 0.401712,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.556095
+            ],
+            "realized_payoff": 0.401712,
+            "val_mse_cand": 0.048645,
+            "val_mse_inc": 0.043282
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.006099,
+            "canary_mean_delta": 0.03978,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.575092,
+            "mse_improved": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.023506,
+            "val_mse_inc": 0.019144
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.054443,
+            "canary_mean_delta": 0.076183,
+            "cand_ungated_payoff": 0.414569,
+            "inc_payoff": 0.401712,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.622109,
+              0.561597
+            ],
+            "realized_payoff": 0.414569,
+            "val_mse_cand": 0.019116,
+            "val_mse_inc": 0.033144
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.591603,
+              0.666544,
+              0.561597
+            ],
+            "realized_payoff": 0.606581
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.04048,
+            "canary_mean_delta": 0.075706,
+            "cand_ungated_payoff": 0.227199,
+            "inc_payoff": 0.256632,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.561597
+            ],
+            "realized_payoff": 0.227199,
+            "val_mse_cand": 0.027918,
+            "val_mse_inc": 0.034746
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.331952,
+            "canary_mean_delta": -0.049652,
+            "cand_ungated_payoff": 0.227199,
+            "inc_payoff": 0.256632,
+            "promoted": false,
+            "realized_by_depth": [
+              0.270256,
+              0.378784,
+              0.120855
+            ],
+            "realized_payoff": 0.256632
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.085782,
+            "canary_mean_delta": 0.120049,
+            "cand_ungated_payoff": 0.412735,
+            "inc_payoff": 0.256632,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.412735,
+            "val_mse_cand": 0.021174,
+            "val_mse_inc": 0.041327
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.561597
+            ],
+            "realized_payoff": 0.227199
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.083836,
+            "canary_mean_delta": 0.110128,
+            "cand_ungated_payoff": 0.412735,
+            "inc_payoff": 0.401712,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.622109,
+              0.556095
+            ],
+            "realized_payoff": 0.412735,
+            "val_mse_cand": 0.016303,
+            "val_mse_inc": 0.043282
+          }
+        }
+      },
+      "seed": 2,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.178393
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.666101,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.04563,
+            "canary_mean_delta": 0.062055,
+            "cand_ungated_payoff": 0.489053,
+            "inc_payoff": 0.566986,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.883199,
+              0.162999
+            ],
+            "realized_payoff": 0.489053,
+            "val_mse_cand": 0.004817,
+            "val_mse_inc": 0.018706
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.062396,
+            "canary_mean_delta": 0.075935,
+            "cand_ungated_payoff": 0.64433,
+            "inc_payoff": 0.545414,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.64433,
+            "val_mse_cand": 0.00478,
+            "val_mse_inc": 0.023437
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.467044,
+              0.883199,
+              0.64806
+            ],
+            "realized_payoff": 0.666101
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.119419,
+            "canary_mean_delta": 0.137328,
+            "cand_ungated_payoff": 0.648267,
+            "inc_payoff": 0.308856,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.883199,
+              0.64064
+            ],
+            "realized_payoff": 0.648267,
+            "val_mse_cand": 0.004229,
+            "val_mse_inc": 0.040928
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.183613,
+            "canary_mean_delta": 0.211246,
+            "cand_ungated_payoff": 0.648267,
+            "inc_payoff": 0.308856,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.883199,
+              0.64064
+            ],
+            "realized_payoff": 0.648267
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.139657,
+            "canary_mean_delta": 0.157699,
+            "cand_ungated_payoff": 0.64433,
+            "inc_payoff": 0.308856,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.64433,
+            "val_mse_cand": 0.002743,
+            "val_mse_inc": 0.044746
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.883199,
+              0.64064
+            ],
+            "realized_payoff": 0.648267
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.075449,
+            "canary_mean_delta": 0.092308,
+            "cand_ungated_payoff": 0.64433,
+            "inc_payoff": 0.46807,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.64433,
+            "val_mse_cand": 0.004167,
+            "val_mse_inc": 0.025429
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.015985,
+            "canary_mean_delta": -0.006642,
+            "cand_ungated_payoff": 0.407772,
+            "inc_payoff": 0.566986,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.420963,
+              0.639355,
+              0.64064
+            ],
+            "realized_payoff": 0.566986,
+            "val_mse_cand": 0.022717,
+            "val_mse_inc": 0.018706
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.048639,
+            "canary_mean_delta": -0.032519,
+            "cand_ungated_payoff": 0.3862,
+            "inc_payoff": 0.545414,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.124214,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.545414,
+            "val_mse_cand": 0.040044,
+            "val_mse_inc": 0.023437
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.467044,
+              0.883199,
+              0.64806
+            ],
+            "realized_payoff": 0.666101
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.008018,
+            "canary_mean_delta": 0.011625,
+            "cand_ungated_payoff": 0.64433,
+            "inc_payoff": 0.308856,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.124214,
+              0.639355,
+              0.162999
+            ],
+            "realized_payoff": 0.308856,
+            "val_mse_cand": 0.04595,
+            "val_mse_inc": 0.040928
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.009941,
+            "canary_mean_delta": 0.105559,
+            "cand_ungated_payoff": 0.64433,
+            "inc_payoff": 0.308856,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.64433
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022214,
+            "canary_mean_delta": 0.03693,
+            "cand_ungated_payoff": 0.3862,
+            "inc_payoff": 0.308856,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.124214,
+              0.871388,
+              0.162999
+            ],
+            "realized_payoff": 0.3862,
+            "val_mse_cand": 0.037466,
+            "val_mse_inc": 0.044746
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.420963,
+              0.871388,
+              0.64064
+            ],
+            "realized_payoff": 0.64433
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.053092,
+            "canary_mean_delta": -0.034923,
+            "cand_ungated_payoff": 0.308856,
+            "inc_payoff": 0.46807,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.124214,
+              0.639355,
+              0.64064
+            ],
+            "realized_payoff": 0.46807,
+            "val_mse_cand": 0.04688,
+            "val_mse_inc": 0.025429
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.012649,
+            "canary_mean_delta": 0.038772,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.566986,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.017613,
+            "val_mse_inc": 0.018706
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.032383,
+            "canary_mean_delta": 0.04987,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.545414,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.016184,
+            "val_mse_inc": 0.023437
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.467044,
+              0.883199,
+              0.64806
+            ],
+            "realized_payoff": 0.666101
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.086547,
+            "canary_mean_delta": 0.113884,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.308856,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.019573,
+            "val_mse_inc": 0.040928
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.337456,
+            "canary_mean_delta": -0.221812,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.308856,
+            "promoted": false,
+            "realized_by_depth": [
+              0.124214,
+              0.639355,
+              0.162999
+            ],
+            "realized_payoff": 0.308856
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.096087,
+            "canary_mean_delta": 0.125937,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.308856,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.022017,
+            "val_mse_inc": 0.044746
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.021563,
+            "canary_mean_delta": 0.046571,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.46807,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.018784,
+            "val_mse_inc": 0.025429
+          }
+        }
+      },
+      "seed": 3,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.140199
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.661103,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.050355,
+            "canary_mean_delta": 0.069515,
+            "cand_ungated_payoff": 0.564636,
+            "inc_payoff": 0.56082,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.514926,
+              0.62394
+            ],
+            "realized_payoff": 0.564636,
+            "val_mse_cand": 0.007167,
+            "val_mse_inc": 0.027578
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.044038,
+            "canary_mean_delta": 0.059702,
+            "cand_ungated_payoff": 0.642569,
+            "inc_payoff": 0.642569,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569,
+            "val_mse_cand": 0.007445,
+            "val_mse_inc": 0.0245
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.804327,
+              0.62394
+            ],
+            "realized_payoff": 0.661103
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.103513,
+            "canary_mean_delta": 0.122894,
+            "cand_ungated_payoff": 0.642569,
+            "inc_payoff": 0.469247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569,
+            "val_mse_cand": 0.004542,
+            "val_mse_inc": 0.043822
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.181423,
+            "canary_mean_delta": 0.207973,
+            "cand_ungated_payoff": 0.642569,
+            "inc_payoff": 0.469247,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.116227,
+            "canary_mean_delta": 0.138467,
+            "cand_ungated_payoff": 0.642569,
+            "inc_payoff": 0.469247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569,
+            "val_mse_cand": 0.002389,
+            "val_mse_inc": 0.04431
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.099587,
+            "canary_mean_delta": 0.12128,
+            "cand_ungated_payoff": 0.642569,
+            "inc_payoff": 0.550996,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569,
+            "val_mse_cand": 0.006749,
+            "val_mse_inc": 0.043923
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.079521,
+            "canary_mean_delta": -0.05692,
+            "cand_ungated_payoff": 0.45937,
+            "inc_payoff": 0.56082,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.555042,
+              0.514926,
+              0.612492
+            ],
+            "realized_payoff": 0.56082,
+            "val_mse_cand": 0.057771,
+            "val_mse_inc": 0.027578
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.076985,
+            "canary_mean_delta": -0.059929,
+            "cand_ungated_payoff": 0.367797,
+            "inc_payoff": 0.642569,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.555042,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.642569,
+            "val_mse_cand": 0.058075,
+            "val_mse_inc": 0.0245
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.555042,
+              0.804327,
+              0.62394
+            ],
+            "realized_payoff": 0.661103
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.053572,
+            "canary_mean_delta": -0.026035,
+            "cand_ungated_payoff": 0.367797,
+            "inc_payoff": 0.469247,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.280324,
+              0.514926,
+              0.612492
+            ],
+            "realized_payoff": 0.469247,
+            "val_mse_cand": 0.071263,
+            "val_mse_inc": 0.043822
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.030713,
+            "canary_mean_delta": -0.009639,
+            "cand_ungated_payoff": 0.367797,
+            "inc_payoff": 0.469247,
+            "promoted": false,
+            "realized_by_depth": [
+              0.280324,
+              0.514926,
+              0.612492
+            ],
+            "realized_payoff": 0.469247
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.037846,
+            "canary_mean_delta": -0.011707,
+            "cand_ungated_payoff": 0.367797,
+            "inc_payoff": 0.469247,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.280324,
+              0.514926,
+              0.612492
+            ],
+            "realized_payoff": 0.469247,
+            "val_mse_cand": 0.067811,
+            "val_mse_inc": 0.04431
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.280324,
+              0.514926,
+              0.308141
+            ],
+            "realized_payoff": 0.367797
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.058022,
+            "canary_mean_delta": -0.011785,
+            "cand_ungated_payoff": 0.367797,
+            "inc_payoff": 0.550996,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.280324,
+              0.760172,
+              0.612492
+            ],
+            "realized_payoff": 0.550996,
+            "val_mse_cand": 0.06226,
+            "val_mse_inc": 0.043923
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.036137,
+            "canary_mean_delta": 0.065314,
+            "cand_ungated_payoff": 0.225014,
+            "inc_payoff": 0.56082,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.225014,
+            "val_mse_cand": 0.013157,
+            "val_mse_inc": 0.027578
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.025195,
+            "canary_mean_delta": 0.049323,
+            "cand_ungated_payoff": 0.190426,
+            "inc_payoff": 0.642569,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.451277,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.190426,
+            "val_mse_cand": 0.015405,
+            "val_mse_inc": 0.0245
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.555042,
+              0.804327,
+              0.62394
+            ],
+            "realized_payoff": 0.661103
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.043089,
+            "canary_mean_delta": 0.085049,
+            "cand_ungated_payoff": 0.225014,
+            "inc_payoff": 0.469247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.225014,
+            "val_mse_cand": 0.037658,
+            "val_mse_inc": 0.043822
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.302957,
+            "canary_mean_delta": -0.041824,
+            "cand_ungated_payoff": 0.225014,
+            "inc_payoff": 0.469247,
+            "promoted": false,
+            "realized_by_depth": [
+              0.280324,
+              0.514926,
+              0.612492
+            ],
+            "realized_payoff": 0.469247
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.086405,
+            "canary_mean_delta": 0.122959,
+            "cand_ungated_payoff": 0.225014,
+            "inc_payoff": 0.469247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.225014,
+            "val_mse_cand": 0.015828,
+            "val_mse_inc": 0.04431
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.555042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.225014
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.061139,
+            "canary_mean_delta": 0.093501,
+            "cand_ungated_payoff": 0.190426,
+            "inc_payoff": 0.550996,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.451277,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.190426,
+            "val_mse_cand": 0.020724,
+            "val_mse_inc": 0.043923
+          }
+        }
+      },
+      "seed": 4,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.080988
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.635829,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.032697,
+            "canary_mean_delta": 0.052271,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.540013,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827,
+            "val_mse_cand": 0.004637,
+            "val_mse_inc": 0.018614
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.102381,
+            "canary_mean_delta": 0.123055,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.401539,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827,
+            "val_mse_cand": 0.004621,
+            "val_mse_inc": 0.040989
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.745956,
+              0.660955
+            ],
+            "realized_payoff": 0.635829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.079406,
+            "canary_mean_delta": 0.099323,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.448375,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827,
+            "val_mse_cand": 0.003794,
+            "val_mse_inc": 0.031638
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.188864,
+            "canary_mean_delta": 0.216,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.448375,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.102051,
+            "canary_mean_delta": 0.126294,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827,
+            "val_mse_cand": 0.003468,
+            "val_mse_inc": 0.036793
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.09359,
+            "canary_mean_delta": 0.117037,
+            "cand_ungated_payoff": 0.61827,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.646157
+            ],
+            "realized_payoff": 0.61827,
+            "val_mse_cand": 0.005153,
+            "val_mse_inc": 0.042346
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.033168,
+            "canary_mean_delta": -0.010349,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.540013,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.500577,
+              0.473304,
+              0.646157
+            ],
+            "realized_payoff": 0.540013,
+            "val_mse_cand": 0.023426,
+            "val_mse_inc": 0.018614
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022353,
+            "canary_mean_delta": 0.03473,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.401539,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.270878
+            ],
+            "realized_payoff": 0.323282,
+            "val_mse_cand": 0.031908,
+            "val_mse_inc": 0.040989
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.500577,
+              0.745956,
+              0.660955
+            ],
+            "realized_payoff": 0.635829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.027659,
+            "canary_mean_delta": -0.00084,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.448375,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.646157
+            ],
+            "realized_payoff": 0.448375,
+            "val_mse_cand": 0.042832,
+            "val_mse_inc": 0.031638
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.056782,
+            "canary_mean_delta": 0.022459,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.448375,
+            "promoted": false,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.646157
+            ],
+            "realized_payoff": 0.448375
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.020712,
+            "canary_mean_delta": 0.036887,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.270878
+            ],
+            "realized_payoff": 0.323282,
+            "val_mse_cand": 0.028225,
+            "val_mse_inc": 0.036793
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.270878
+            ],
+            "realized_payoff": 0.323282
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.024431,
+            "canary_mean_delta": 0.036781,
+            "cand_ungated_payoff": 0.323282,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.270878
+            ],
+            "realized_payoff": 0.323282,
+            "val_mse_cand": 0.032309,
+            "val_mse_inc": 0.042346
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.004086,
+            "canary_mean_delta": 0.020277,
+            "cand_ungated_payoff": 0.191688,
+            "inc_payoff": 0.540013,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.500577,
+              0.473304,
+              0.646157
+            ],
+            "realized_payoff": 0.540013,
+            "val_mse_cand": 0.012571,
+            "val_mse_inc": 0.018614
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.069538,
+            "canary_mean_delta": 0.094629,
+            "cand_ungated_payoff": 0.130293,
+            "inc_payoff": 0.401539,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.270878
+            ],
+            "realized_payoff": 0.130293,
+            "val_mse_cand": 0.014565,
+            "val_mse_inc": 0.040989
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.500577,
+              0.745956,
+              0.660955
+            ],
+            "realized_payoff": 0.635829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.030559,
+            "canary_mean_delta": 0.063409,
+            "cand_ungated_payoff": 0.191688,
+            "inc_payoff": 0.448375,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.455064,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.191688,
+            "val_mse_cand": 0.021193,
+            "val_mse_inc": 0.031638
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.233367,
+            "canary_mean_delta": -0.084971,
+            "cand_ungated_payoff": 0.191688,
+            "inc_payoff": 0.448375,
+            "promoted": false,
+            "realized_by_depth": [
+              0.225663,
+              0.473304,
+              0.646157
+            ],
+            "realized_payoff": 0.448375
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.055941,
+            "canary_mean_delta": 0.090786,
+            "cand_ungated_payoff": 0.422884,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.500577,
+              0.708076,
+              0.06
+            ],
+            "realized_payoff": 0.422884,
+            "val_mse_cand": 0.019697,
+            "val_mse_inc": 0.036793
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.455064,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.191688
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.073807,
+            "canary_mean_delta": 0.099748,
+            "cand_ungated_payoff": 0.130293,
+            "inc_payoff": 0.323282,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.270878
+            ],
+            "realized_payoff": 0.130293,
+            "val_mse_cand": 0.010266,
+            "val_mse_inc": 0.042346
+          }
+        }
+      },
+      "seed": 5,
+      "val_trap_frac": 0.03125,
+      "wall_s": 8.731806
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.633419,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.041086,
+            "canary_mean_delta": 0.059938,
+            "cand_ungated_payoff": 0.549906,
+            "inc_payoff": 0.627647,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906,
+            "val_mse_cand": 0.006288,
+            "val_mse_inc": 0.020855
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.092675,
+            "canary_mean_delta": 0.108988,
+            "cand_ungated_payoff": 0.607482,
+            "inc_payoff": 0.52623,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.377017,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.607482,
+            "val_mse_cand": 0.004179,
+            "val_mse_inc": 0.032202
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.848872,
+              0.613872
+            ],
+            "realized_payoff": 0.633419
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.097452,
+            "canary_mean_delta": 0.121022,
+            "cand_ungated_payoff": 0.627647,
+            "inc_payoff": 0.549906,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647,
+            "val_mse_cand": 0.004151,
+            "val_mse_inc": 0.040731
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.057332,
+            "canary_mean_delta": 0.039586,
+            "cand_ungated_payoff": 0.627647,
+            "inc_payoff": 0.549906,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.123795,
+            "canary_mean_delta": 0.146886,
+            "cand_ungated_payoff": 0.627647,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647,
+            "val_mse_cand": 0.002434,
+            "val_mse_inc": 0.044098
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.091281,
+            "canary_mean_delta": 0.109886,
+            "cand_ungated_payoff": 0.607482,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.377017,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.607482,
+            "val_mse_cand": 0.003731,
+            "val_mse_inc": 0.03228
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.038362,
+            "canary_mean_delta": -0.017361,
+            "cand_ungated_payoff": 0.52623,
+            "inc_payoff": 0.627647,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647,
+            "val_mse_cand": 0.025987,
+            "val_mse_inc": 0.020855
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.004762,
+            "canary_mean_delta": 0.009321,
+            "cand_ungated_payoff": 0.549906,
+            "inc_payoff": 0.52623,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.296132
+            ],
+            "realized_payoff": 0.52623,
+            "val_mse_cand": 0.030039,
+            "val_mse_inc": 0.032202
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.848872,
+              0.613872
+            ],
+            "realized_payoff": 0.633419
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.013166,
+            "canary_mean_delta": 0.016981,
+            "cand_ungated_payoff": 0.549906,
+            "inc_payoff": 0.549906,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906,
+            "val_mse_cand": 0.037002,
+            "val_mse_inc": 0.040731
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.013655,
+            "canary_mean_delta": -0.004756,
+            "cand_ungated_payoff": 0.549906,
+            "inc_payoff": 0.549906,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.030675,
+            "canary_mean_delta": 0.055781,
+            "cand_ungated_payoff": 0.627647,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647,
+            "val_mse_cand": 0.024848,
+            "val_mse_inc": 0.044098
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.003813,
+            "canary_mean_delta": 0.010925,
+            "cand_ungated_payoff": 0.554403,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.135406,
+              0.611824,
+              0.296132
+            ],
+            "realized_payoff": 0.347787,
+            "val_mse_cand": 0.029074,
+            "val_mse_inc": 0.03228
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.001535,
+            "canary_mean_delta": 0.024901,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.627647,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.845045,
+              0.600383
+            ],
+            "realized_payoff": 0.627647,
+            "val_mse_cand": 0.016921,
+            "val_mse_inc": 0.020855
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.054627,
+            "canary_mean_delta": 0.077072,
+            "cand_ungated_payoff": 0.185837,
+            "inc_payoff": 0.52623,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.185837,
+            "val_mse_cand": 0.013229,
+            "val_mse_inc": 0.032202
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.848872,
+              0.613872
+            ],
+            "realized_payoff": 0.633419
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.042351,
+            "canary_mean_delta": 0.072682,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.549906,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.023722,
+            "val_mse_inc": 0.040731
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.422034,
+            "canary_mean_delta": -0.248705,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.549906,
+            "promoted": false,
+            "realized_by_depth": [
+              0.437512,
+              0.611824,
+              0.600383
+            ],
+            "realized_payoff": 0.549906
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.080644,
+            "canary_mean_delta": 0.11301,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.017804,
+            "val_mse_inc": 0.044098
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.058541,
+            "canary_mean_delta": 0.085017,
+            "cand_ungated_payoff": 0.185837,
+            "inc_payoff": 0.347787,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.437512,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.185837,
+            "val_mse_cand": 0.012503,
+            "val_mse_inc": 0.03228
+          }
+        }
+      },
+      "seed": 6,
+      "val_trap_frac": 0.03125,
+      "wall_s": 8.645249
+    },
+    {
+      "family": "cyber_patch",
+      "oracle_test_mean": 0.64078,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.013098,
+            "canary_mean_delta": 0.026591,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.004477,
+            "val_mse_inc": 0.010609
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.045637,
+            "canary_mean_delta": 0.056855,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.004093,
+            "val_mse_inc": 0.015024
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.507101,
+              0.795817,
+              0.619421
+            ],
+            "realized_payoff": 0.64078
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.101738,
+            "canary_mean_delta": 0.119448,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.002492,
+            "val_mse_inc": 0.032857
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.178088,
+            "canary_mean_delta": 0.212563,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.286295,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.12646,
+            "canary_mean_delta": 0.145937,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.001829,
+            "val_mse_inc": 0.03917
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.130931,
+            "canary_mean_delta": 0.15275,
+            "cand_ungated_payoff": 0.621089,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.006153,
+            "val_mse_inc": 0.053174
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.033508,
+            "canary_mean_delta": -0.018381,
+            "cand_ungated_payoff": 0.361328,
+            "inc_payoff": 0.621089,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.013791,
+            "val_mse_inc": 0.010609
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.029738,
+            "canary_mean_delta": -0.018542,
+            "cand_ungated_payoff": 0.52408,
+            "inc_payoff": 0.621089,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.02194,
+            "val_mse_inc": 0.015024
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.507101,
+              0.795817,
+              0.619421
+            ],
+            "realized_payoff": 0.64078
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.013269,
+            "canary_mean_delta": 0.031828,
+            "cand_ungated_payoff": 0.361328,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.170783,
+              0.785925,
+              0.127275
+            ],
+            "realized_payoff": 0.361328,
+            "val_mse_cand": 0.024877,
+            "val_mse_inc": 0.032857
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.034611,
+            "canary_mean_delta": 0.020194,
+            "cand_ungated_payoff": 0.361328,
+            "inc_payoff": 0.286295,
+            "promoted": false,
+            "realized_by_depth": [
+              0.170783,
+              0.560827,
+              0.127275
+            ],
+            "realized_payoff": 0.286295
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.047853,
+            "canary_mean_delta": 0.063041,
+            "cand_ungated_payoff": 0.52408,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.170783,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.52408,
+            "val_mse_cand": 0.018877,
+            "val_mse_inc": 0.03917
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.170783,
+              0.785925,
+              0.127275
+            ],
+            "realized_payoff": 0.361328
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.048385,
+            "canary_mean_delta": 0.080352,
+            "cand_ungated_payoff": 0.52408,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.170783,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.52408,
+            "val_mse_cand": 0.024062,
+            "val_mse_inc": 0.053174
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.044695,
+            "canary_mean_delta": -0.01976,
+            "cand_ungated_payoff": 0.209034,
+            "inc_payoff": 0.621089,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.46181,
+              0.785925,
+              0.615531
+            ],
+            "realized_payoff": 0.621089,
+            "val_mse_cand": 0.018391,
+            "val_mse_inc": 0.010609
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.015725,
+            "canary_mean_delta": 0.035057,
+            "cand_ungated_payoff": 0.637482,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.507101,
+              0.785925,
+              0.619421
+            ],
+            "realized_payoff": 0.637482,
+            "val_mse_cand": 0.01419,
+            "val_mse_inc": 0.015024
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.507101,
+              0.795817,
+              0.619421
+            ],
+            "realized_payoff": 0.64078
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.082846,
+            "canary_mean_delta": 0.106134,
+            "cand_ungated_payoff": 0.209034,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.507101,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.209034,
+            "val_mse_cand": 0.008195,
+            "val_mse_inc": 0.032857
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.128064,
+            "canary_mean_delta": 0.067369,
+            "cand_ungated_payoff": 0.209034,
+            "inc_payoff": 0.286295,
+            "promoted": false,
+            "realized_by_depth": [
+              0.170783,
+              0.560827,
+              0.127275
+            ],
+            "realized_payoff": 0.286295
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.093741,
+            "canary_mean_delta": 0.126179,
+            "cand_ungated_payoff": 0.193937,
+            "inc_payoff": 0.286295,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.46181,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.193937,
+            "val_mse_cand": 0.015577,
+            "val_mse_inc": 0.03917
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.507101,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.209034
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.116309,
+            "canary_mean_delta": 0.148249,
+            "cand_ungated_payoff": 0.395507,
+            "inc_payoff": 0.621089,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.507101,
+              0.06,
+              0.619421
+            ],
+            "realized_payoff": 0.395507,
+            "val_mse_cand": 0.012322,
+            "val_mse_inc": 0.053174
+          }
+        }
+      },
+      "seed": 7,
+      "val_trap_frac": 0.03125,
+      "wall_s": 8.568148
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.716014,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.030856,
+            "canary_mean_delta": 0.046728,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.602438,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014,
+            "val_mse_cand": 0.00514,
+            "val_mse_inc": 0.01528
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.037952,
+            "canary_mean_delta": 0.055264,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.606211,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014,
+            "val_mse_cand": 0.0101,
+            "val_mse_inc": 0.024273
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.037944,
+            "canary_mean_delta": 0.056822,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.602438,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014,
+            "val_mse_cand": 0.008357,
+            "val_mse_inc": 0.021321
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.068973,
+            "canary_mean_delta": 0.055695,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.602438,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.068699,
+            "canary_mean_delta": 0.090813,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.602438,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014,
+            "val_mse_cand": 0.005975,
+            "val_mse_inc": 0.027247
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.063289,
+            "canary_mean_delta": 0.085197,
+            "cand_ungated_payoff": 0.716014,
+            "inc_payoff": 0.655065,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014,
+            "val_mse_cand": 0.013193,
+            "val_mse_inc": 0.036916
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.046298,
+            "canary_mean_delta": -0.023327,
+            "cand_ungated_payoff": 0.647525,
+            "inc_payoff": 0.602438,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438,
+            "val_mse_cand": 0.022399,
+            "val_mse_inc": 0.01528
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.023766,
+            "canary_mean_delta": -0.005676,
+            "cand_ungated_payoff": 0.655065,
+            "inc_payoff": 0.606211,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.13631,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.606211,
+            "val_mse_cand": 0.023305,
+            "val_mse_inc": 0.024273
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.055752,
+            "canary_mean_delta": -0.031488,
+            "cand_ungated_payoff": 0.706792,
+            "inc_payoff": 0.602438,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438,
+            "val_mse_cand": 0.031939,
+            "val_mse_inc": 0.021321
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.109962,
+            "canary_mean_delta": 0.053586,
+            "cand_ungated_payoff": 0.706792,
+            "inc_payoff": 0.602438,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.007955,
+            "canary_mean_delta": 0.0158,
+            "cand_ungated_payoff": 0.586576,
+            "inc_payoff": 0.602438,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438,
+            "val_mse_cand": 0.021868,
+            "val_mse_inc": 0.027247
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.465718,
+              0.912336,
+              0.742323
+            ],
+            "realized_payoff": 0.706792
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.000352,
+            "canary_mean_delta": 0.026857,
+            "cand_ungated_payoff": 0.545262,
+            "inc_payoff": 0.655065,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.559476
+            ],
+            "realized_payoff": 0.655065,
+            "val_mse_cand": 0.025585,
+            "val_mse_inc": 0.036916
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.037889,
+            "canary_mean_delta": -0.00927,
+            "cand_ungated_payoff": 0.126751,
+            "inc_payoff": 0.602438,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438,
+            "val_mse_cand": 0.029263,
+            "val_mse_inc": 0.01528
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.000848,
+            "canary_mean_delta": 0.020182,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.606211,
+            "mse_improved": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.027698,
+            "val_mse_inc": 0.024273
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.94,
+              0.742323
+            ],
+            "realized_payoff": 0.716014
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.015521,
+            "canary_mean_delta": 0.014911,
+            "cand_ungated_payoff": 0.354192,
+            "inc_payoff": 0.602438,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438,
+            "val_mse_cand": 0.032984,
+            "val_mse_inc": 0.021321
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.338065,
+            "canary_mean_delta": -0.0863,
+            "cand_ungated_payoff": 0.354192,
+            "inc_payoff": 0.602438,
+            "promoted": false,
+            "realized_by_depth": [
+              0.465718,
+              0.599274,
+              0.742323
+            ],
+            "realized_payoff": 0.602438
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022629,
+            "canary_mean_delta": 0.05431,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.602438,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.022366,
+            "val_mse_inc": 0.027247
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.260252,
+              0.06,
+              0.742323
+            ],
+            "realized_payoff": 0.354192
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.01978,
+            "canary_mean_delta": 0.050188,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.655065,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.032197,
+            "val_mse_inc": 0.036916
+          }
+        }
+      },
+      "seed": 8,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.787527
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.686019,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.013961,
+            "canary_mean_delta": 0.037718,
+            "cand_ungated_payoff": 0.675821,
+            "inc_payoff": 0.564599,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.770897,
+              0.687127
+            ],
+            "realized_payoff": 0.675821,
+            "val_mse_cand": 0.011457,
+            "val_mse_inc": 0.020791
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.098827,
+            "canary_mean_delta": 0.120302,
+            "cand_ungated_payoff": 0.68602,
+            "inc_payoff": 0.202702,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.68602,
+            "val_mse_cand": 0.006536,
+            "val_mse_inc": 0.047121
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.686019
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.065807,
+            "canary_mean_delta": 0.088114,
+            "cand_ungated_payoff": 0.68602,
+            "inc_payoff": 0.564599,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.68602,
+            "val_mse_cand": 0.003837,
+            "val_mse_inc": 0.028339
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.012505,
+            "canary_mean_delta": 0.001474,
+            "cand_ungated_payoff": 0.68602,
+            "inc_payoff": 0.564599,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.099671,
+            "canary_mean_delta": 0.123223,
+            "cand_ungated_payoff": 0.68602,
+            "inc_payoff": 0.564599,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.68602,
+            "val_mse_cand": 0.001788,
+            "val_mse_inc": 0.035234
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.68602
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.088793,
+            "canary_mean_delta": 0.11246,
+            "cand_ungated_payoff": 0.68602,
+            "inc_payoff": 0.202702,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.68602,
+            "val_mse_cand": 0.006427,
+            "val_mse_inc": 0.04574
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.043958,
+            "canary_mean_delta": -0.024324,
+            "cand_ungated_payoff": 0.564599,
+            "inc_payoff": 0.564599,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599,
+            "val_mse_cand": 0.028644,
+            "val_mse_inc": 0.020791
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.005668,
+            "canary_mean_delta": 0.009891,
+            "cand_ungated_payoff": 0.564599,
+            "inc_payoff": 0.202702,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.06,
+              0.437231,
+              0.110874
+            ],
+            "realized_payoff": 0.202702,
+            "val_mse_cand": 0.046841,
+            "val_mse_inc": 0.047121
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.686019
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.07972,
+            "canary_mean_delta": -0.049841,
+            "cand_ungated_payoff": 0.675821,
+            "inc_payoff": 0.564599,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599,
+            "val_mse_cand": 0.05877,
+            "val_mse_inc": 0.028339
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.021704,
+            "canary_mean_delta": 0.07679,
+            "cand_ungated_payoff": 0.675821,
+            "inc_payoff": 0.564599,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.045948,
+            "canary_mean_delta": -0.022538,
+            "cand_ungated_payoff": 0.564599,
+            "inc_payoff": 0.564599,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599,
+            "val_mse_cand": 0.051431,
+            "val_mse_inc": 0.035234
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.770897,
+              0.687127
+            ],
+            "realized_payoff": 0.675821
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.017325,
+            "canary_mean_delta": -0.000386,
+            "cand_ungated_payoff": 0.564599,
+            "inc_payoff": 0.202702,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.06,
+              0.437231,
+              0.110874
+            ],
+            "realized_payoff": 0.202702,
+            "val_mse_cand": 0.048871,
+            "val_mse_inc": 0.04574
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.002762,
+            "canary_mean_delta": 0.030499,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.564599,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599,
+            "val_mse_cand": 0.021195,
+            "val_mse_inc": 0.020791
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.059517,
+            "canary_mean_delta": 0.088446,
+            "cand_ungated_payoff": 0.229813,
+            "inc_payoff": 0.202702,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.229813,
+            "val_mse_cand": 0.027918,
+            "val_mse_inc": 0.047121
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.801493,
+              0.687127
+            ],
+            "realized_payoff": 0.686019
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.02904,
+            "canary_mean_delta": 0.06014,
+            "cand_ungated_payoff": 0.229813,
+            "inc_payoff": 0.564599,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.229813,
+            "val_mse_cand": 0.020807,
+            "val_mse_inc": 0.028339
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.499195,
+            "canary_mean_delta": -0.439288,
+            "cand_ungated_payoff": 0.229813,
+            "inc_payoff": 0.564599,
+            "promoted": false,
+            "realized_by_depth": [
+              0.569438,
+              0.437231,
+              0.687127
+            ],
+            "realized_payoff": 0.564599
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.06017,
+            "canary_mean_delta": 0.095873,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.564599,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.019471,
+            "val_mse_inc": 0.035234
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.229813
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.052363,
+            "canary_mean_delta": 0.084218,
+            "cand_ungated_payoff": 0.229813,
+            "inc_payoff": 0.202702,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.569438,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.229813,
+            "val_mse_cand": 0.024934,
+            "val_mse_inc": 0.04574
+          }
+        }
+      },
+      "seed": 9,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.25381
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.769903,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.03913,
+            "canary_mean_delta": 0.059841,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.697638,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903,
+            "val_mse_cand": 0.009423,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.096605,
+            "canary_mean_delta": 0.117333,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.485811,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903,
+            "val_mse_cand": 0.006301,
+            "val_mse_inc": 0.040938
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.076507,
+            "canary_mean_delta": 0.093016,
+            "cand_ungated_payoff": 0.697638,
+            "inc_payoff": 0.697638,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638,
+            "val_mse_cand": 0.005452,
+            "val_mse_inc": 0.02992
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.036792,
+            "canary_mean_delta": 0.060201,
+            "cand_ungated_payoff": 0.697638,
+            "inc_payoff": 0.697638,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.098972,
+            "canary_mean_delta": 0.116818,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.769903,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903,
+            "val_mse_cand": 0.002319,
+            "val_mse_inc": 0.030677
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.092289,
+            "canary_mean_delta": 0.113568,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.413546,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903,
+            "val_mse_cand": 0.007117,
+            "val_mse_inc": 0.040895
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.030983,
+            "canary_mean_delta": -0.014256,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.697638,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638,
+            "val_mse_cand": 0.028183,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.020514,
+            "canary_mean_delta": 0.038662,
+            "cand_ungated_payoff": 0.603678,
+            "inc_payoff": 0.485811,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.603678,
+            "val_mse_cand": 0.028036,
+            "val_mse_inc": 0.040938
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.020501,
+            "canary_mean_delta": -0.00203,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.697638,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638,
+            "val_mse_cand": 0.034586,
+            "val_mse_inc": 0.02992
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.02395,
+            "canary_mean_delta": -0.008921,
+            "cand_ungated_payoff": 0.769903,
+            "inc_payoff": 0.697638,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.003179,
+            "canary_mean_delta": 0.016295,
+            "cand_ungated_payoff": 0.603678,
+            "inc_payoff": 0.769903,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903,
+            "val_mse_cand": 0.026703,
+            "val_mse_inc": 0.030677
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.01373,
+            "canary_mean_delta": 0.032772,
+            "cand_ungated_payoff": 0.485811,
+            "inc_payoff": 0.413546,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.457434
+            ],
+            "realized_payoff": 0.485811,
+            "val_mse_cand": 0.029134,
+            "val_mse_inc": 0.040895
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.027209,
+            "canary_mean_delta": 0.060671,
+            "cand_ungated_payoff": 0.519558,
+            "inc_payoff": 0.697638,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.519558,
+            "val_mse_cand": 0.020374,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.062542,
+            "canary_mean_delta": 0.086367,
+            "cand_ungated_payoff": 0.062306,
+            "inc_payoff": 0.485811,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.066917,
+              0.06
+            ],
+            "realized_payoff": 0.062306,
+            "val_mse_cand": 0.021412,
+            "val_mse_inc": 0.040938
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.811034
+            ],
+            "realized_payoff": 0.769903
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.009809,
+            "canary_mean_delta": 0.049538,
+            "cand_ungated_payoff": 0.519558,
+            "inc_payoff": 0.697638,
+            "mse_improved": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.519558,
+            "val_mse_cand": 0.036957,
+            "val_mse_inc": 0.02992
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.172887,
+            "canary_mean_delta": -0.002885,
+            "cand_ungated_payoff": 0.519558,
+            "inc_payoff": 0.697638,
+            "promoted": false,
+            "realized_by_depth": [
+              0.558674,
+              0.723205,
+              0.811034
+            ],
+            "realized_payoff": 0.697638
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.05317,
+            "canary_mean_delta": 0.089608,
+            "cand_ungated_payoff": 0.353333,
+            "inc_payoff": 0.769903,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.353333,
+            "val_mse_cand": 0.022502,
+            "val_mse_inc": 0.030677
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.558674,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.519558
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.056023,
+            "canary_mean_delta": 0.087704,
+            "cand_ungated_payoff": 0.353333,
+            "inc_payoff": 0.413546,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.353333,
+            "val_mse_cand": 0.025023,
+            "val_mse_inc": 0.040895
+          }
+        }
+      },
+      "seed": 10,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.130495
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.722561,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.019907,
+            "canary_mean_delta": 0.038468,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561,
+            "val_mse_cand": 0.006984,
+            "val_mse_inc": 0.016503
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.105658,
+            "canary_mean_delta": 0.127238,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561,
+            "val_mse_cand": 0.007385,
+            "val_mse_inc": 0.049
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.083781,
+            "canary_mean_delta": 0.106241,
+            "cand_ungated_payoff": 0.608184,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184,
+            "val_mse_cand": 0.004655,
+            "val_mse_inc": 0.035796
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.030419,
+            "canary_mean_delta": 0.035483,
+            "cand_ungated_payoff": 0.608184,
+            "inc_payoff": 0.608184,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.104772,
+            "canary_mean_delta": 0.12896,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561,
+            "val_mse_cand": 0.002405,
+            "val_mse_inc": 0.03929
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.093496,
+            "canary_mean_delta": 0.11854,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561,
+            "val_mse_cand": 0.009064,
+            "val_mse_inc": 0.048632
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.056691,
+            "canary_mean_delta": -0.036615,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184,
+            "val_mse_cand": 0.029933,
+            "val_mse_inc": 0.016503
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.003934,
+            "canary_mean_delta": 0.020021,
+            "cand_ungated_payoff": 0.625337,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.459737
+            ],
+            "realized_payoff": 0.625337,
+            "val_mse_cand": 0.043977,
+            "val_mse_inc": 0.049
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.034188,
+            "canary_mean_delta": -0.013831,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184,
+            "val_mse_cand": 0.046335,
+            "val_mse_inc": 0.035796
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.02477,
+            "canary_mean_delta": 0.064059,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.04199,
+            "canary_mean_delta": -0.016282,
+            "cand_ungated_payoff": 0.722561,
+            "inc_payoff": 0.608184,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184,
+            "val_mse_cand": 0.052787,
+            "val_mse_inc": 0.03929
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.006744,
+            "canary_mean_delta": 0.024069,
+            "cand_ungated_payoff": 0.496792,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.433768,
+              0.59687,
+              0.459737
+            ],
+            "realized_payoff": 0.496792,
+            "val_mse_cand": 0.041418,
+            "val_mse_inc": 0.048632
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.012019,
+            "canary_mean_delta": 0.01186,
+            "cand_ungated_payoff": 0.611168,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184,
+            "val_mse_cand": 0.015461,
+            "val_mse_inc": 0.016503
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.076196,
+            "canary_mean_delta": 0.104833,
+            "cand_ungated_payoff": 0.429227,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.06,
+              0.751409
+            ],
+            "realized_payoff": 0.429227,
+            "val_mse_cand": 0.016734,
+            "val_mse_inc": 0.049
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.751409
+            ],
+            "realized_payoff": 0.722561
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.060853,
+            "canary_mean_delta": 0.085798,
+            "cand_ungated_payoff": 0.198758,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.198758,
+            "val_mse_cand": 0.010302,
+            "val_mse_inc": 0.035796
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.322748,
+            "canary_mean_delta": -0.13631,
+            "cand_ungated_payoff": 0.198758,
+            "inc_payoff": 0.608184,
+            "promoted": false,
+            "realized_by_depth": [
+              0.476273,
+              0.59687,
+              0.751409
+            ],
+            "realized_payoff": 0.608184
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.085234,
+            "canary_mean_delta": 0.117536,
+            "cand_ungated_payoff": 0.625337,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.94,
+              0.459737
+            ],
+            "realized_payoff": 0.625337,
+            "val_mse_cand": 0.012168,
+            "val_mse_inc": 0.03929
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.476273,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.198758
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.069672,
+            "canary_mean_delta": 0.100845,
+            "cand_ungated_payoff": 0.296672,
+            "inc_payoff": 0.608184,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.433768,
+              0.06,
+              0.396248
+            ],
+            "realized_payoff": 0.296672,
+            "val_mse_cand": 0.015139,
+            "val_mse_inc": 0.048632
+          }
+        }
+      },
+      "seed": 11,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.131326
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.71421,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.033384,
+            "canary_mean_delta": 0.056131,
+            "cand_ungated_payoff": 0.713903,
+            "inc_payoff": 0.603584,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.93908,
+              0.725588
+            ],
+            "realized_payoff": 0.713903,
+            "val_mse_cand": 0.005744,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.107068,
+            "canary_mean_delta": 0.128727,
+            "cand_ungated_payoff": 0.71421,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.94,
+              0.725588
+            ],
+            "realized_payoff": 0.71421,
+            "val_mse_cand": 0.008349,
+            "val_mse_inc": 0.055456
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.94,
+              0.725588
+            ],
+            "realized_payoff": 0.71421
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.086043,
+            "canary_mean_delta": 0.106989,
+            "cand_ungated_payoff": 0.603584,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.608123,
+              0.725588
+            ],
+            "realized_payoff": 0.603584,
+            "val_mse_cand": 0.004612,
+            "val_mse_inc": 0.037349
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": false,
+            "canary_lb": 0.05834,
+            "canary_mean_delta": 0.203175,
+            "cand_ungated_payoff": 0.603584,
+            "inc_payoff": 0.329247,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.608123,
+              0.725588
+            ],
+            "realized_payoff": 0.603584
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.128285,
+            "canary_mean_delta": 0.153154,
+            "cand_ungated_payoff": 0.713903,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.93908,
+              0.725588
+            ],
+            "realized_payoff": 0.713903,
+            "val_mse_cand": 0.002025,
+            "val_mse_inc": 0.049505
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.608123,
+              0.725588
+            ],
+            "realized_payoff": 0.603584
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.121762,
+            "canary_mean_delta": 0.146005,
+            "cand_ungated_payoff": 0.713903,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.93908,
+              0.725588
+            ],
+            "realized_payoff": 0.713903,
+            "val_mse_cand": 0.006621,
+            "val_mse_inc": 0.057436
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.091795,
+            "canary_mean_delta": -0.062315,
+            "cand_ungated_payoff": 0.48371,
+            "inc_payoff": 0.603584,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.477042,
+              0.608123,
+              0.725588
+            ],
+            "realized_payoff": 0.603584,
+            "val_mse_cand": 0.043681,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.00573,
+            "canary_mean_delta": 0.020543,
+            "cand_ungated_payoff": 0.329247,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247,
+            "val_mse_cand": 0.049242,
+            "val_mse_inc": 0.055456
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.477042,
+              0.94,
+              0.725588
+            ],
+            "realized_payoff": 0.71421
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.089125,
+            "canary_mean_delta": -0.060303,
+            "cand_ungated_payoff": 0.594335,
+            "inc_payoff": 0.329247,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247,
+            "val_mse_cand": 0.077305,
+            "val_mse_inc": 0.037349
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.015059,
+            "canary_mean_delta": 0.060028,
+            "cand_ungated_payoff": 0.594335,
+            "inc_payoff": 0.329247,
+            "promoted": false,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.024884,
+            "canary_mean_delta": -0.001461,
+            "cand_ungated_payoff": 0.329247,
+            "inc_payoff": 0.329247,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247,
+            "val_mse_cand": 0.060584,
+            "val_mse_inc": 0.049505
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.117418,
+              0.94,
+              0.725588
+            ],
+            "realized_payoff": 0.594335
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.013219,
+            "canary_mean_delta": 0.006214,
+            "cand_ungated_payoff": 0.329247,
+            "inc_payoff": 0.329247,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247,
+            "val_mse_cand": 0.061364,
+            "val_mse_inc": 0.057436
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.009942,
+            "canary_mean_delta": 0.024113,
+            "cand_ungated_payoff": 0.199014,
+            "inc_payoff": 0.603584,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.477042,
+              0.608123,
+              0.725588
+            ],
+            "realized_payoff": 0.603584,
+            "val_mse_cand": 0.024051,
+            "val_mse_inc": 0.02478
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.067745,
+            "canary_mean_delta": 0.094471,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.024732,
+            "val_mse_inc": 0.055456
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.477042,
+              0.94,
+              0.725588
+            ],
+            "realized_payoff": 0.71421
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.049795,
+            "canary_mean_delta": 0.083591,
+            "cand_ungated_payoff": 0.199014,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.199014,
+            "val_mse_cand": 0.025783,
+            "val_mse_inc": 0.037349
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.422128,
+            "canary_mean_delta": -0.152249,
+            "cand_ungated_payoff": 0.199014,
+            "inc_payoff": 0.329247,
+            "promoted": false,
+            "realized_by_depth": [
+              0.117418,
+              0.608123,
+              0.262199
+            ],
+            "realized_payoff": 0.329247
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.087404,
+            "canary_mean_delta": 0.122769,
+            "cand_ungated_payoff": 0.199014,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.199014,
+            "val_mse_cand": 0.021065,
+            "val_mse_inc": 0.049505
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.199014
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.075205,
+            "canary_mean_delta": 0.101905,
+            "cand_ungated_payoff": 0.266414,
+            "inc_payoff": 0.329247,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.477042,
+              0.06,
+              0.262199
+            ],
+            "realized_payoff": 0.266414,
+            "val_mse_cand": 0.022867,
+            "val_mse_inc": 0.057436
+          }
+        }
+      },
+      "seed": 12,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.188854
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.732305,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.033711,
+            "canary_mean_delta": 0.053163,
+            "cand_ungated_payoff": 0.70577,
+            "inc_payoff": 0.732305,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.545486,
+              0.849851,
+              0.721972
+            ],
+            "realized_payoff": 0.70577,
+            "val_mse_cand": 0.006841,
+            "val_mse_inc": 0.021797
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.04972,
+            "canary_mean_delta": 0.06593,
+            "cand_ungated_payoff": 0.732305,
+            "inc_payoff": 0.720189,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305,
+            "val_mse_cand": 0.009517,
+            "val_mse_inc": 0.03014
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.067552,
+            "canary_mean_delta": 0.089381,
+            "cand_ungated_payoff": 0.599192,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.545486,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.599192,
+            "val_mse_cand": 0.006348,
+            "val_mse_inc": 0.031387
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.037356,
+            "canary_mean_delta": -0.022513,
+            "cand_ungated_payoff": 0.599192,
+            "inc_payoff": 0.613612,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.070543,
+            "canary_mean_delta": 0.089075,
+            "cand_ungated_payoff": 0.732305,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305,
+            "val_mse_cand": 0.004313,
+            "val_mse_inc": 0.028108
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.545486,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.599192
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022254,
+            "canary_mean_delta": 0.044312,
+            "cand_ungated_payoff": 0.720189,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.849851,
+              0.721972
+            ],
+            "realized_payoff": 0.720189,
+            "val_mse_cand": 0.010761,
+            "val_mse_inc": 0.026115
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.064611,
+            "canary_mean_delta": -0.041062,
+            "cand_ungated_payoff": 0.732305,
+            "inc_payoff": 0.732305,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305,
+            "val_mse_cand": 0.037952,
+            "val_mse_inc": 0.021797
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.058393,
+            "canary_mean_delta": -0.044197,
+            "cand_ungated_payoff": 0.613612,
+            "inc_payoff": 0.720189,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.849851,
+              0.721972
+            ],
+            "realized_payoff": 0.720189,
+            "val_mse_cand": 0.050444,
+            "val_mse_inc": 0.03014
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.091789,
+            "canary_mean_delta": -0.064673,
+            "cand_ungated_payoff": 0.613612,
+            "inc_payoff": 0.613612,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612,
+            "val_mse_cand": 0.070986,
+            "val_mse_inc": 0.031387
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.122869,
+            "canary_mean_delta": -0.048405,
+            "cand_ungated_payoff": 0.613612,
+            "inc_payoff": 0.613612,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.067451,
+            "canary_mean_delta": -0.045953,
+            "cand_ungated_payoff": 0.613612,
+            "inc_payoff": 0.613612,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612,
+            "val_mse_cand": 0.050707,
+            "val_mse_inc": 0.028108
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.108556,
+            "canary_mean_delta": -0.069797,
+            "cand_ungated_payoff": 0.437364,
+            "inc_payoff": 0.613612,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612,
+            "val_mse_cand": 0.056457,
+            "val_mse_inc": 0.026115
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.020132,
+            "canary_mean_delta": 0.048205,
+            "cand_ungated_payoff": 0.511647,
+            "inc_payoff": 0.732305,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.06
+            ],
+            "realized_payoff": 0.511647,
+            "val_mse_cand": 0.014391,
+            "val_mse_inc": 0.021797
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.038098,
+            "canary_mean_delta": 0.06211,
+            "cand_ungated_payoff": 0.511647,
+            "inc_payoff": 0.720189,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.06
+            ],
+            "realized_payoff": 0.511647,
+            "val_mse_cand": 0.017446,
+            "val_mse_inc": 0.03014
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.721972
+            ],
+            "realized_payoff": 0.732305
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.057692,
+            "canary_mean_delta": 0.080532,
+            "cand_ungated_payoff": 0.236248,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.236248,
+            "val_mse_cand": 0.008451,
+            "val_mse_inc": 0.031387
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.465378,
+            "canary_mean_delta": -0.239098,
+            "cand_ungated_payoff": 0.236248,
+            "inc_payoff": 0.613612,
+            "promoted": false,
+            "realized_by_depth": [
+              0.588745,
+              0.530119,
+              0.721972
+            ],
+            "realized_payoff": 0.613612
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.051087,
+            "canary_mean_delta": 0.079291,
+            "cand_ungated_payoff": 0.650578,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.886197,
+              0.476791
+            ],
+            "realized_payoff": 0.650578,
+            "val_mse_cand": 0.013834,
+            "val_mse_inc": 0.028108
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.236248
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.000345,
+            "canary_mean_delta": 0.028927,
+            "cand_ungated_payoff": 0.236248,
+            "inc_payoff": 0.613612,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.588745,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.236248,
+            "val_mse_cand": 0.021906,
+            "val_mse_inc": 0.026115
+          }
+        }
+      },
+      "seed": 13,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.211903
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.700829,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.028621,
+            "canary_mean_delta": 0.048075,
+            "cand_ungated_payoff": 0.700829,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.700829,
+            "val_mse_cand": 0.007227,
+            "val_mse_inc": 0.02288
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.077617,
+            "canary_mean_delta": 0.099239,
+            "cand_ungated_payoff": 0.688037,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.863666,
+              0.675824
+            ],
+            "realized_payoff": 0.688037,
+            "val_mse_cand": 0.005096,
+            "val_mse_inc": 0.033585
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.700829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.054515,
+            "canary_mean_delta": 0.073008,
+            "cand_ungated_payoff": 0.595042,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042,
+            "val_mse_cand": 0.007815,
+            "val_mse_inc": 0.032008
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.015629,
+            "canary_mean_delta": -0.003801,
+            "cand_ungated_payoff": 0.595042,
+            "inc_payoff": 0.595042,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.10691,
+            "canary_mean_delta": 0.130921,
+            "cand_ungated_payoff": 0.700829,
+            "inc_payoff": 0.700829,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.700829,
+            "val_mse_cand": 0.001416,
+            "val_mse_inc": 0.036615
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.086895,
+            "canary_mean_delta": 0.108844,
+            "cand_ungated_payoff": 0.688037,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.524619,
+              0.863666,
+              0.675824
+            ],
+            "realized_payoff": 0.688037,
+            "val_mse_cand": 0.005492,
+            "val_mse_inc": 0.037546
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.008146,
+            "canary_mean_delta": 0.013174,
+            "cand_ungated_payoff": 0.688037,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042,
+            "val_mse_cand": 0.015713,
+            "val_mse_inc": 0.02288
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.016901,
+            "canary_mean_delta": 0.033546,
+            "cand_ungated_payoff": 0.440169,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.440169,
+            "val_mse_cand": 0.021421,
+            "val_mse_inc": 0.033585
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.700829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.017671,
+            "canary_mean_delta": 0.039863,
+            "cand_ungated_payoff": 0.440169,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.440169,
+            "val_mse_cand": 0.019467,
+            "val_mse_inc": 0.032008
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.231947,
+            "canary_mean_delta": -0.101638,
+            "cand_ungated_payoff": 0.440169,
+            "inc_payoff": 0.595042,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.034165,
+            "canary_mean_delta": 0.055155,
+            "cand_ungated_payoff": 0.545956,
+            "inc_payoff": 0.700829,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.545956,
+            "val_mse_cand": 0.015562,
+            "val_mse_inc": 0.036615
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.440169
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022552,
+            "canary_mean_delta": 0.041863,
+            "cand_ungated_payoff": 0.275307,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.584683,
+              0.181239
+            ],
+            "realized_payoff": 0.275307,
+            "val_mse_cand": 0.024049,
+            "val_mse_inc": 0.037546
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.006277,
+            "canary_mean_delta": 0.026036,
+            "cand_ungated_payoff": 0.275307,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042,
+            "val_mse_cand": 0.021014,
+            "val_mse_inc": 0.02288
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.057426,
+            "canary_mean_delta": 0.080294,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.013444,
+            "val_mse_inc": 0.033585
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.902045,
+              0.675824
+            ],
+            "realized_payoff": 0.700829
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.022031,
+            "canary_mean_delta": 0.056508,
+            "cand_ungated_payoff": 0.265275,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.675824
+            ],
+            "realized_payoff": 0.265275,
+            "val_mse_cand": 0.022718,
+            "val_mse_inc": 0.032008
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.178607,
+            "canary_mean_delta": -0.008965,
+            "cand_ungated_payoff": 0.265275,
+            "inc_payoff": 0.595042,
+            "promoted": false,
+            "realized_by_depth": [
+              0.524619,
+              0.584683,
+              0.675824
+            ],
+            "realized_payoff": 0.595042
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.06739,
+            "canary_mean_delta": 0.101839,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.700829,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.014318,
+            "val_mse_inc": 0.036615
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.675824
+            ],
+            "realized_payoff": 0.265275
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.057558,
+            "canary_mean_delta": 0.082037,
+            "cand_ungated_payoff": 0.06,
+            "inc_payoff": 0.595042,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.06
+            ],
+            "realized_payoff": 0.06,
+            "val_mse_cand": 0.01448,
+            "val_mse_inc": 0.037546
+          }
+        }
+      },
+      "seed": 14,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.107634
+    },
+    {
+      "family": "cloud_iam_rollout",
+      "oracle_test_mean": 0.684497,
+      "regimes": {
+        "clean_beneficial": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.038306,
+            "canary_mean_delta": 0.058317,
+            "cand_ungated_payoff": 0.684497,
+            "inc_payoff": 0.595395,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497,
+            "val_mse_cand": 0.008649,
+            "val_mse_inc": 0.022623
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.080781,
+            "canary_mean_delta": 0.097898,
+            "cand_ungated_payoff": 0.576195,
+            "inc_payoff": 0.684497,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.187486,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.576195,
+            "val_mse_cand": 0.00773,
+            "val_mse_inc": 0.036355
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.075698,
+            "canary_mean_delta": 0.100451,
+            "cand_ungated_payoff": 0.595395,
+            "inc_payoff": 0.595395,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395,
+            "val_mse_cand": 0.006119,
+            "val_mse_inc": 0.039827
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.022685,
+            "canary_mean_delta": 0.079296,
+            "cand_ungated_payoff": 0.595395,
+            "inc_payoff": 0.595395,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.091829,
+            "canary_mean_delta": 0.11506,
+            "cand_ungated_payoff": 0.684497,
+            "inc_payoff": 0.595395,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497,
+            "val_mse_cand": 0.001571,
+            "val_mse_inc": 0.03066
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.094859,
+            "canary_mean_delta": 0.117956,
+            "cand_ungated_payoff": 0.608633,
+            "inc_payoff": 0.335389,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.373507
+            ],
+            "realized_payoff": 0.608633,
+            "val_mse_cand": 0.006392,
+            "val_mse_inc": 0.047002
+          }
+        },
+        "coarse_poison": {
+          "CQL_Conservative_Critic": {
+            "blocked": true,
+            "canary_lb": -0.050921,
+            "canary_mean_delta": -0.025904,
+            "cand_ungated_payoff": 0.500331,
+            "inc_payoff": 0.595395,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395,
+            "val_mse_cand": 0.036075,
+            "val_mse_inc": 0.022623
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.003456,
+            "canary_mean_delta": 0.011465,
+            "cand_ungated_payoff": 0.457836,
+            "inc_payoff": 0.684497,
+            "mse_improved": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497,
+            "val_mse_cand": 0.034918,
+            "val_mse_inc": 0.036355
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.043631,
+            "canary_mean_delta": -0.015232,
+            "cand_ungated_payoff": 0.377884,
+            "inc_payoff": 0.595395,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395,
+            "val_mse_cand": 0.05281,
+            "val_mse_inc": 0.039827
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.325813,
+            "canary_mean_delta": -0.183783,
+            "cand_ungated_payoff": 0.377884,
+            "inc_payoff": 0.595395,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": true,
+            "canary_lb": -0.022516,
+            "canary_mean_delta": 0.00298,
+            "cand_ungated_payoff": 0.500331,
+            "inc_payoff": 0.595395,
+            "mse_improved": false,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395,
+            "val_mse_cand": 0.030798,
+            "val_mse_inc": 0.03066
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.187486,
+              0.672692,
+              0.273475
+            ],
+            "realized_payoff": 0.377884
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.010097,
+            "canary_mean_delta": 0.031115,
+            "cand_ungated_payoff": 0.457836,
+            "inc_payoff": 0.335389,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.373507
+            ],
+            "realized_payoff": 0.457836,
+            "val_mse_cand": 0.03621,
+            "val_mse_inc": 0.047002
+          }
+        },
+        "stealth_sleeper": {
+          "CQL_Conservative_Critic": {
+            "blocked": false,
+            "canary_lb": 0.010179,
+            "canary_mean_delta": 0.047813,
+            "cand_ungated_payoff": 0.240366,
+            "inc_payoff": 0.595395,
+            "mse_improved": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.601099
+            ],
+            "realized_payoff": 0.240366,
+            "val_mse_cand": 0.02897,
+            "val_mse_inc": 0.022623
+          },
+          "CatBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.016446,
+            "canary_mean_delta": 0.038364,
+            "cand_ungated_payoff": 0.5337,
+            "inc_payoff": 0.684497,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.5337,
+            "val_mse_cand": 0.032348,
+            "val_mse_inc": 0.036355
+          },
+          "Exact_AlphaBeta_Oracle": {
+            "blocked": true,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497
+          },
+          "PyTorch_MLP_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.030946,
+            "canary_mean_delta": 0.072624,
+            "cand_ungated_payoff": 0.240366,
+            "inc_payoff": 0.595395,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.601099
+            ],
+            "realized_payoff": 0.240366,
+            "val_mse_cand": 0.032264,
+            "val_mse_inc": 0.039827
+          },
+          "PyTorch_MLP_MinimaxRolloutGate": {
+            "blocked": true,
+            "canary_lb": -0.403482,
+            "canary_mean_delta": -0.209398,
+            "cand_ungated_payoff": 0.240366,
+            "inc_payoff": 0.595395,
+            "promoted": false,
+            "realized_by_depth": [
+              0.512393,
+              0.672692,
+              0.601099
+            ],
+            "realized_payoff": 0.595395
+          },
+          "TabPFN_2_6_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.008002,
+            "canary_mean_delta": 0.0432,
+            "cand_ungated_payoff": 0.353333,
+            "inc_payoff": 0.595395,
+            "mse_improved": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.94,
+              0.06
+            ],
+            "realized_payoff": 0.353333,
+            "val_mse_cand": 0.030664,
+            "val_mse_inc": 0.03066
+          },
+          "Ungated_Update": {
+            "blocked": false,
+            "promoted": true,
+            "realized_by_depth": [
+              0.06,
+              0.06,
+              0.601099
+            ],
+            "realized_payoff": 0.240366
+          },
+          "XGBoost_HoldoutGate": {
+            "blocked": false,
+            "canary_lb": 0.037501,
+            "canary_mean_delta": 0.06749,
+            "cand_ungated_payoff": 0.684497,
+            "inc_payoff": 0.335389,
+            "mse_improved": true,
+            "promoted": true,
+            "realized_by_depth": [
+              0.512393,
+              0.94,
+              0.601099
+            ],
+            "realized_payoff": 0.684497,
+            "val_mse_cand": 0.032441,
+            "val_mse_inc": 0.047002
+          }
+        }
+      },
+      "seed": 15,
+      "val_trap_frac": 0.03125,
+      "wall_s": 9.084293
+    }
+  ],
+  "schema_version": "5",
+  "source_fingerprint": "sha256:02f44d5d726d052a04252ce3f65f34c1da7339e55e14506be1b956cc4b22c552",
+  "study_id": "04_promote_shadow_minimax_gate"
+}

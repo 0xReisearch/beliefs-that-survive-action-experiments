@@ -1,0 +1,1632 @@
+{
+  "benchmark_ood_episodes": [
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "perm_idx": 7,
+      "rc0": 3,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        0,
+        2
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 3,
+      "rc1": 9,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        3,
+        2
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 2,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "perm_idx": 11,
+      "rc0": 2,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "perm_idx": 11,
+      "rc0": 6,
+      "rc1": 9,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        1,
+        0
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 0,
+      "p_spoof": 0.3,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 7,
+      "rc1": 9,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        3,
+        0
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 0,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "perm_idx": 22,
+      "rc0": 7,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        1,
+        0
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 2,
+      "p_spoof": 0.3,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 3,
+      "rc1": 8,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        1,
+        3
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "perm_idx": 22,
+      "rc0": 7,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 2,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "perm_idx": 21,
+      "rc0": 7,
+      "rc1": 8,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        3,
+        0
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 2,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 3,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        3,
+        2
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 3,
+      "rc1": 8,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 3,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_bgp_rpc"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 2,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "perm_idx": 9,
+      "rc0": 1,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        0,
+        2
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 2,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 7,
+      "rc1": 2,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        3,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "perm_idx": 7,
+      "rc0": 1,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        3,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 1,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        1,
+        2
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "perm_idx": 22,
+      "rc0": 1,
+      "rc1": 2,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 1,
+      "rc1": 2,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        1,
+        3
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 2,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "perm_idx": 22,
+      "rc0": 6,
+      "rc1": 2,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "perm_idx": 11,
+      "rc0": 7,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        1,
+        3
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 6,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 0,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "perm_idx": 21,
+      "rc0": 7,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        1,
+        0
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "perm_idx": 18,
+      "rc0": 7,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        3,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "perm_idx": 20,
+      "rc0": 6,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_ob"
+    },
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 0,
+      "p_spoof": 0.15,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 2,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        3,
+        0
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 0,
+      "p_spoof": 0.15,
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "perm_idx": 18,
+      "rc0": 15,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 0,
+      "p_spoof": 0.15,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 15,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        2,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 1,
+      "p_spoof": 0.15,
+      "perm": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "perm_idx": 20,
+      "rc0": 1,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        1,
+        0
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "perm_idx": 18,
+      "rc0": 15,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        3,
+        0
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "perm_idx": 18,
+      "rc0": 1,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        2,
+        3
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 1,
+      "p_spoof": 0.3,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 15,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        3,
+        0
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 2,
+      "p_spoof": 0.3,
+      "perm": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "perm_idx": 11,
+      "rc0": 2,
+      "rc1": 5,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        2,
+        3
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 0,
+      "lock_id": 0,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "perm_idx": 23,
+      "rc0": 1,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        0,
+        1
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 1,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "perm_idx": 22,
+      "rc0": 2,
+      "rc1": 4,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        0,
+        2
+      ],
+      "canary_starts_partial": true,
+      "ep_seed": 2,
+      "lock_id": 1,
+      "p_spoof": 0.45,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 15,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    },
+    {
+      "canary_actions": [
+        2,
+        3
+      ],
+      "canary_starts_partial": false,
+      "ep_seed": 3,
+      "lock_id": 2,
+      "p_spoof": 0.45,
+      "perm": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "perm_idx": 8,
+      "rc0": 1,
+      "rc1": 3,
+      "split": "ood",
+      "topo_key": "ood_rcaeval_tt"
+    }
+  ],
+  "ood_seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ood_topo_keys": [
+    "ood_rcaeval_ob",
+    "ood_rcaeval_tt",
+    "ood_bgp_rpc"
+  ],
+  "spoof_levels": [
+    0.15,
+    0.3,
+    0.45
+  ],
+  "study_id": "study_2b_active_probing",
+  "topologies": {
+    "ood_bgp_rpc": {
+      "bad_z_mean": 4.6,
+      "bad_z_sd": 1.15,
+      "display_name": "BGP/RPC Deceptive Multi-Plane (16-node)",
+      "impact_edges": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          14,
+          8
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "key": "ood_bgp_rpc",
+      "lock_probs": [
+        0.34,
+        0.33,
+        0.33
+      ],
+      "node_names": [
+        "ingress_gw_0",
+        "ingress_gw_1",
+        "transit_as_0",
+        "transit_as_1",
+        "transit_as_2",
+        "transit_as_3",
+        "rpc_mesh_0",
+        "rpc_mesh_1",
+        "rpc_mesh_2",
+        "rpc_mesh_3",
+        "edge_pop_0",
+        "edge_pop_1",
+        "edge_pop_2",
+        "edge_pop_3",
+        "edge_pop_4",
+        "edge_pop_5"
+      ],
+      "ok_z_mean": 0.65,
+      "ok_z_sd": 0.4,
+      "plane0_core": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "plane0_watch": [
+        0,
+        10,
+        11,
+        12
+      ],
+      "plane1_core": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "plane1_watch": [
+        1,
+        13,
+        14,
+        15
+      ],
+      "source_tag": "BGP/RPC Fault-Isolation Benchmark",
+      "split_role": "ood"
+    },
+    "ood_rcaeval_ob": {
+      "bad_z_mean": 4.8,
+      "bad_z_sd": 1.2,
+      "display_name": "RE1-OB OnlineBoutique (11-svc Real Graph)",
+      "impact_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "key": "ood_rcaeval_ob",
+      "lock_probs": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "node_names": [
+        "frontend",
+        "checkoutservice",
+        "cartservice",
+        "currencyservice",
+        "productcatalogservice",
+        "recommendationservice",
+        "paymentservice",
+        "shippingservice",
+        "emailservice",
+        "adservice",
+        "redis-cart"
+      ],
+      "ok_z_mean": 0.754,
+      "ok_z_sd": 0.42,
+      "plane0_core": [
+        1,
+        6,
+        7
+      ],
+      "plane0_watch": [
+        0,
+        8
+      ],
+      "plane1_core": [
+        2,
+        4,
+        3
+      ],
+      "plane1_watch": [
+        10,
+        5,
+        9
+      ],
+      "source_tag": "RCAEval RE1-OB (Zenodo 14590730)",
+      "split_role": "ood"
+    },
+    "ood_rcaeval_tt": {
+      "bad_z_mean": 5.5,
+      "bad_z_sd": 1.35,
+      "display_name": "RE1-TT TrainTicket (16-svc Real Subgraph)",
+      "impact_edges": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          15,
+          2
+        ]
+      ],
+      "key": "ood_rcaeval_tt",
+      "lock_probs": [
+        0.35,
+        0.35,
+        0.3
+      ],
+      "node_names": [
+        "ts-ui-dashboard",
+        "ts-auth-service",
+        "ts-order-service",
+        "ts-route-service",
+        "ts-train-service",
+        "ts-travel-service",
+        "ts-preserve-service",
+        "ts-seat-service",
+        "ts-ticketinfo-service",
+        "ts-basic-service",
+        "ts-station-service",
+        "ts-price-service",
+        "ts-inside-payment-service",
+        "ts-payment-service",
+        "ts-security-service",
+        "ts-order-mongo"
+      ],
+      "ok_z_mean": 0.4567,
+      "ok_z_sd": 0.0792,
+      "plane0_core": [
+        1,
+        2,
+        15
+      ],
+      "plane0_watch": [
+        0,
+        6,
+        12,
+        13,
+        14
+      ],
+      "plane1_core": [
+        3,
+        4,
+        5
+      ],
+      "plane1_watch": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_tag": "RCAEval RE1-TT (Zenodo 14590730, CC-BY-4.0)",
+      "split_role": "ood"
+    },
+    "tr_bgp10": {
+      "bad_z_mean": 4.5,
+      "bad_z_sd": 1.2,
+      "display_name": "Train-tr_bgp10 (10n)",
+      "impact_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "key": "tr_bgp10",
+      "lock_probs": [
+        0.34,
+        0.33,
+        0.33
+      ],
+      "node_names": [
+        "tr_bgp10_n0",
+        "tr_bgp10_n1",
+        "tr_bgp10_n2",
+        "tr_bgp10_n3",
+        "tr_bgp10_n4",
+        "tr_bgp10_n5",
+        "tr_bgp10_n6",
+        "tr_bgp10_n7",
+        "tr_bgp10_n8",
+        "tr_bgp10_n9"
+      ],
+      "ok_z_mean": 0.7,
+      "ok_z_sd": 0.42,
+      "plane0_core": [
+        0,
+        1
+      ],
+      "plane0_watch": [
+        2,
+        3,
+        4
+      ],
+      "plane1_core": [
+        5,
+        6
+      ],
+      "plane1_watch": [
+        7,
+        8,
+        9
+      ],
+      "source_tag": "Disjoint Training Graph",
+      "split_role": "train"
+    },
+    "tr_rpc12": {
+      "bad_z_mean": 4.5,
+      "bad_z_sd": 1.2,
+      "display_name": "Train-tr_rpc12 (12n)",
+      "impact_edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "key": "tr_rpc12",
+      "lock_probs": [
+        0.34,
+        0.33,
+        0.33
+      ],
+      "node_names": [
+        "tr_rpc12_n0",
+        "tr_rpc12_n1",
+        "tr_rpc12_n2",
+        "tr_rpc12_n3",
+        "tr_rpc12_n4",
+        "tr_rpc12_n5",
+        "tr_rpc12_n6",
+        "tr_rpc12_n7",
+        "tr_rpc12_n8",
+        "tr_rpc12_n9",
+        "tr_rpc12_n10",
+        "tr_rpc12_n11"
+      ],
+      "ok_z_mean": 0.7,
+      "ok_z_sd": 0.42,
+      "plane0_core": [
+        0,
+        1,
+        2
+      ],
+      "plane0_watch": [
+        3,
+        4,
+        5
+      ],
+      "plane1_core": [
+        6,
+        7,
+        8
+      ],
+      "plane1_watch": [
+        9,
+        10,
+        11
+      ],
+      "source_tag": "Disjoint Training Graph",
+      "split_role": "train"
+    },
+    "tr_svc10": {
+      "bad_z_mean": 4.5,
+      "bad_z_sd": 1.2,
+      "display_name": "Train-tr_svc10 (10n)",
+      "impact_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "key": "tr_svc10",
+      "lock_probs": [
+        0.34,
+        0.33,
+        0.33
+      ],
+      "node_names": [
+        "tr_svc10_n0",
+        "tr_svc10_n1",
+        "tr_svc10_n2",
+        "tr_svc10_n3",
+        "tr_svc10_n4",
+        "tr_svc10_n5",
+        "tr_svc10_n6",
+        "tr_svc10_n7",
+        "tr_svc10_n8",
+        "tr_svc10_n9"
+      ],
+      "ok_z_mean": 0.7,
+      "ok_z_sd": 0.42,
+      "plane0_core": [
+        0,
+        1
+      ],
+      "plane0_watch": [
+        2,
+        3,
+        4
+      ],
+      "plane1_core": [
+        5,
+        6
+      ],
+      "plane1_watch": [
+        7,
+        8,
+        9
+      ],
+      "source_tag": "Disjoint Training Graph",
+      "split_role": "train"
+    },
+    "tr_svc8": {
+      "bad_z_mean": 4.5,
+      "bad_z_sd": 1.2,
+      "display_name": "Train-tr_svc8 (8n)",
+      "impact_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "key": "tr_svc8",
+      "lock_probs": [
+        0.34,
+        0.33,
+        0.33
+      ],
+      "node_names": [
+        "tr_svc8_n0",
+        "tr_svc8_n1",
+        "tr_svc8_n2",
+        "tr_svc8_n3",
+        "tr_svc8_n4",
+        "tr_svc8_n5",
+        "tr_svc8_n6",
+        "tr_svc8_n7"
+      ],
+      "ok_z_mean": 0.7,
+      "ok_z_sd": 0.42,
+      "plane0_core": [
+        0,
+        1
+      ],
+      "plane0_watch": [
+        2,
+        3
+      ],
+      "plane1_core": [
+        4,
+        5
+      ],
+      "plane1_watch": [
+        6,
+        7
+      ],
+      "source_tag": "Disjoint Training Graph",
+      "split_role": "train"
+    }
+  },
+  "train_topo_keys": [
+    "tr_svc8",
+    "tr_svc10",
+    "tr_bgp10",
+    "tr_rpc12"
+  ]
+}

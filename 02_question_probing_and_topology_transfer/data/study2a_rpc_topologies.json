@@ -1,0 +1,2112 @@
+{
+  "benchmark_test_episodes": {
+    "mesh_10n_id": [
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 0,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 1,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 2,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          1
+        ],
+        "ep_seed": 3,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "perm_idx": 2,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 4,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "perm_idx": 6,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          2
+        ],
+        "ep_seed": 5,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "perm_idx": 12,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          3
+        ],
+        "ep_seed": 6,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "perm_idx": 12,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          2,
+          3
+        ],
+        "ep_seed": 7,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "perm_idx": 0,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 8,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "perm_idx": 8,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 9,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 10,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "perm_idx": 6,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 11,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "perm_idx": 6,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 12,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "perm_idx": 6,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          2
+        ],
+        "ep_seed": 13,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 14,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "perm_idx": 2,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 15,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          2,
+          0,
+          1,
+          3
+        ],
+        "perm_idx": 12,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          1
+        ],
+        "ep_seed": 16,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          2,
+          3
+        ],
+        "ep_seed": 17,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          2
+        ],
+        "ep_seed": 18,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 19,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "perm_idx": 8,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 20,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          2
+        ],
+        "ep_seed": 21,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          3,
+          2,
+          1
+        ],
+        "perm_idx": 5,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 22,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "perm_idx": 8,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 23,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "perm_idx": 8,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 24,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "perm_idx": 2,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_10n_id",
+        "split": "test",
+        "topo_key": "mesh_10n_id"
+      }
+    ],
+    "mesh_16n_scale": [
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 0,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 1,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "perm_idx": 19,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 2,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "perm_idx": 19,
+        "rc0": 2,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 3,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "perm_idx": 23,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          0,
+          1
+        ],
+        "ep_seed": 4,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 5,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "perm_idx": 23,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 6,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          3
+        ],
+        "ep_seed": 7,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 8,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 9,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 3,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 10,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "perm_idx": 18,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          0,
+          1
+        ],
+        "ep_seed": 11,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "perm_idx": 23,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 12,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 13,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 3,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 14,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 2,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 15,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "perm_idx": 18,
+        "rc0": 3,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 16,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "perm_idx": 9,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 17,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          2,
+          3,
+          0
+        ],
+        "perm_idx": 9,
+        "rc0": 3,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          1
+        ],
+        "ep_seed": 18,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "perm_idx": 23,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          1,
+          2
+        ],
+        "ep_seed": 19,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          0,
+          3,
+          2
+        ],
+        "perm_idx": 7,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 20,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 2,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 21,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          0,
+          3
+        ],
+        "ep_seed": 22,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "perm_idx": 22,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 23,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          2,
+          1
+        ],
+        "perm_idx": 19,
+        "rc0": 3,
+        "rc1": 13,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 24,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          0,
+          1,
+          2
+        ],
+        "perm_idx": 18,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_16n_scale",
+        "split": "test",
+        "topo_key": "mesh_16n_scale"
+      }
+    ],
+    "mesh_20n_bridge": [
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 0,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 14,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          0
+        ],
+        "ep_seed": 1,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 2,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 14,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          0,
+          2
+        ],
+        "ep_seed": 3,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 3,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 4,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 14,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 5,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 6,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "perm_idx": 10,
+        "rc0": 14,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          0
+        ],
+        "ep_seed": 7,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 3,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          0,
+          3
+        ],
+        "ep_seed": 8,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "perm_idx": 20,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          0
+        ],
+        "ep_seed": 9,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 10,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "perm_idx": 10,
+        "rc0": 14,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          1,
+          0
+        ],
+        "ep_seed": 11,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 12,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 3,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 13,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "perm_idx": 20,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 14,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 14,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 15,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 3,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          0
+        ],
+        "ep_seed": 16,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          1
+        ],
+        "ep_seed": 17,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 14,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          0
+        ],
+        "ep_seed": 18,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "perm_idx": 20,
+        "rc0": 2,
+        "rc1": 4,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          1,
+          3
+        ],
+        "ep_seed": 19,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          3
+        ],
+        "ep_seed": 20,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 3,
+        "rc1": 4,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 21,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "perm_idx": 11,
+        "rc0": 14,
+        "rc1": 4,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          3,
+          2
+        ],
+        "ep_seed": 22,
+        "lock_id": 1,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 2,
+        "rc1": 15,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          1,
+          3
+        ],
+        "ep_seed": 23,
+        "lock_id": 2,
+        "p_fix": 0.7,
+        "perm": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "perm_idx": 10,
+        "rc0": 2,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      },
+      {
+        "canary_actions": [
+          2,
+          0
+        ],
+        "ep_seed": 24,
+        "lock_id": 0,
+        "p_fix": 0.7,
+        "perm": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "perm_idx": 21,
+        "rc0": 14,
+        "rc1": 5,
+        "regime_key": "mesh_20n_bridge",
+        "split": "test",
+        "topo_key": "mesh_20n_bridge"
+      }
+    ]
+  },
+  "regime_configs": {
+    "mesh_10n_id": {
+      "label": "10n ID (p_spoof=0.35, p_fix=0.70)",
+      "p_fix": 0.7,
+      "p_spoof_hide_dual": 0.35,
+      "p_spoof_hide_single": 0.25,
+      "p_spoof_leaf_decoy": 0.35,
+      "qmdp_nr": 0.3,
+      "topo_key": "mesh_10n_id"
+    },
+    "mesh_16n_scale": {
+      "label": "16n Unseen Scale (p_spoof=0.35, p_fix=0.70)",
+      "p_fix": 0.7,
+      "p_spoof_hide_dual": 0.35,
+      "p_spoof_hide_single": 0.25,
+      "p_spoof_leaf_decoy": 0.35,
+      "qmdp_nr": 0.3,
+      "topo_key": "mesh_16n_scale"
+    },
+    "mesh_20n_bridge": {
+      "label": "20n Unseen Dual-Link Bridge (p_spoof=0.35, p_fix=0.70)",
+      "p_fix": 0.7,
+      "p_spoof_hide_dual": 0.35,
+      "p_spoof_hide_single": 0.25,
+      "p_spoof_leaf_decoy": 0.35,
+      "qmdp_nr": 0.3,
+      "topo_key": "mesh_20n_bridge"
+    }
+  },
+  "study_id": "study_2a_rpc_bridge_transfer",
+  "tier_keys": [
+    "mesh_10n_id",
+    "mesh_16n_scale",
+    "mesh_20n_bridge"
+  ],
+  "topologies": {
+    "mesh_10n_id": {
+      "core_a0": [
+        2,
+        3
+      ],
+      "core_a1": [
+        4,
+        5
+      ],
+      "display_name": "ServiceMesh-10n (ID)",
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "key": "mesh_10n_id",
+      "leaf_a0_watch": [
+        8
+      ],
+      "leaf_a1_watch": [
+        9
+      ],
+      "leaves": [
+        8,
+        9
+      ],
+      "lock_probs": [
+        0.25,
+        0.6,
+        0.15
+      ],
+      "middleware": [
+        6,
+        7
+      ],
+      "n_nodes": 10,
+      "node_names": [
+        "api_gw",
+        "edge_rtr",
+        "auth_core",
+        "order_core",
+        "pay_core",
+        "inv_core",
+        "mesh_cache",
+        "msg_bus",
+        "search_leaf",
+        "bill_leaf"
+      ],
+      "perm_pool_mode": "id",
+      "shift_tier": "id"
+    },
+    "mesh_16n_scale": {
+      "core_a0": [
+        2,
+        3
+      ],
+      "core_a1": [
+        4,
+        5,
+        13
+      ],
+      "display_name": "HyperMesh-16n (Unseen Scale)",
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "key": "mesh_16n_scale",
+      "leaf_a0_watch": [
+        10,
+        11,
+        15
+      ],
+      "leaf_a1_watch": [
+        8,
+        9
+      ],
+      "leaves": [
+        8,
+        9,
+        10,
+        11,
+        15
+      ],
+      "lock_probs": [
+        0.25,
+        0.15,
+        0.6
+      ],
+      "middleware": [
+        6,
+        7,
+        14
+      ],
+      "n_nodes": 16,
+      "node_names": [
+        "api_gw",
+        "edge_rtr",
+        "auth_core",
+        "order_core",
+        "pay_core",
+        "inv_core",
+        "mesh_cache",
+        "msg_bus",
+        "search_leaf",
+        "notif_leaf",
+        "ledger_leaf",
+        "bill_leaf",
+        "cdn_edge",
+        "ledger_core",
+        "session_kv",
+        "promo_leaf"
+      ],
+      "perm_pool_mode": "scale_16n",
+      "shift_tier": "ood_scale"
+    },
+    "mesh_20n_bridge": {
+      "core_a0": [
+        2,
+        3,
+        14
+      ],
+      "core_a1": [
+        4,
+        5,
+        15
+      ],
+      "display_name": "BridgeMesh-20n (Unseen Dual-Link Bridge)",
+      "edges": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          17
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          5,
+          9
+        ]
+      ],
+      "key": "mesh_20n_bridge",
+      "leaf_a0_watch": [
+        10,
+        11,
+        19
+      ],
+      "leaf_a1_watch": [
+        8,
+        9,
+        18
+      ],
+      "leaves": [
+        8,
+        9,
+        10,
+        11,
+        18,
+        19
+      ],
+      "lock_probs": [
+        0.15,
+        0.2,
+        0.65
+      ],
+      "middleware": [
+        6,
+        7,
+        12,
+        13,
+        16,
+        17
+      ],
+      "n_nodes": 20,
+      "node_names": [
+        "api_gw",
+        "edge_rtr",
+        "auth_core",
+        "order_core",
+        "pay_core",
+        "inv_core",
+        "mesh_cache",
+        "msg_bus",
+        "search_leaf",
+        "notif_leaf",
+        "ledger_leaf",
+        "bill_leaf",
+        "bridge_ctrl_a",
+        "bridge_data_a",
+        "auth_z2_core",
+        "ledger_z2_core",
+        "kv_z2_mid",
+        "stream_z2_mid",
+        "export_z2_leaf",
+        "webhook_z2_leaf"
+      ],
+      "perm_pool_mode": "bridge_20n",
+      "shift_tier": "ood_bridge"
+    }
+  }
+}

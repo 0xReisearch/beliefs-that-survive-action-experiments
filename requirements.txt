@@ -1,0 +1,19 @@
+# Core scientific stack
+numpy>=1.26,<3.0
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.4
+
+# Gradient-boosted decision trees
+catboost>=1.2
+xgboost>=2.0
+lightgbm>=4.0
+
+# Deep RL and neural comparators
+torch>=2.1
+gymnasium>=0.29
+stable-baselines3>=2.3
+
+# Causal and tabular comparators
+causal-learn>=0.1.3
+tabpfn>=2.0

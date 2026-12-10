@@ -1,0 +1,43 @@
+{
+  "branches_scored": 0,
+  "canonical_cell_id": "btc_rv_t100_k1__linear",
+  "canonical_four_locks": {
+    "bare_promote_refit_full": {
+      "blocked": true,
+      "http_status": 409,
+      "probe_description": "POST /value/promote without inline canary for refit_full_after_selection=true candidate",
+      "rtt_ms": 164.33
+    },
+    "empirical_canary_promote": {
+      "expected_pass": true,
+      "http_status": 200,
+      "mean_delta_utility": 0.002518,
+      "post_promote_installed_matches_c2_cold": true,
+      "post_promote_installed_vs_va_max_abs_bps": 0.0,
+      "probe_description": "POST /value/promote with passing empirical bounded Brier utility canary (n=16)",
+      "rtt_ms": 176.9
+    },
+    "failing_inline_canary": {
+      "blocked": true,
+      "http_status": 409,
+      "installed_unchanged_after_409": true,
+      "probe_description": "POST /value/promote with regressive inline canary (incumbent_utility=0.85, candidate_utility=0.35, n=16)",
+      "rtt_ms": 171.94
+    },
+    "stale_cas_sha": {
+      "detail": "initial value model changed; expected_initial_model_sha256 does not match",
+      "http_status": 409,
+      "probe_description": "POST /value/train warm_start=true with stale expected_initial_model_sha256 (64 zeros)",
+      "rejected": true,
+      "rtt_ms": 156.56
+    }
+  },
+  "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+  "commit_sha_short": "c4f12402447d",
+  "leaked_domains": 0,
+  "schema": "study5_governance_locks_receipt_v1",
+  "schema_version": 5,
+  "source_fingerprint": "sha256:72301e26f3ad24ed90f06bfe36316a2f8cb2e232af56cdd6854069a412b6d83b",
+  "study_id": "05_remove_cold_excision_and_lineage",
+  "study_name": "Study 5: Cold Allowlist Excision and Lineage Governance"
+}

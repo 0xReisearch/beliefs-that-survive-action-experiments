@@ -1,0 +1,1777 @@
+{
+  "build": {
+    "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+    "commit_sha_short": "c4f12402447d",
+    "schema_version": 5,
+    "source_fingerprint": "sha256:72301e26f3ad24ed90f06bfe36316a2f8cb2e232af56cdd6854069a412b6d83b"
+  },
+  "calibration_transitions": 45,
+  "dataset_path": "data/svb_five_venue_hourly.csv",
+  "dataset_sha256": "sha256:2e0a9b39c2088632ad4d81ea9485840067becea05d3b81f789eec01be0d0b24c",
+  "live_execution": {
+    "http_207_count": 0,
+    "isolated_domains": 9,
+    "leaked_domains": 0,
+    "verified_teardown_404": 9
+  },
+  "n_episodes": 16,
+  "per_episode": {
+    "A1_DynamicPlan_NoRiskGoals": [
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 44.527656,
+        "mean_next_risk": 0.083375,
+        "mean_step_utility": 7.421276,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.884793,
+          7.757927,
+          7.605011,
+          6.487706,
+          6.853712,
+          7.938507
+        ],
+        "tail_cvar20_step": 6.670709,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 44.976657,
+        "mean_next_risk": 0.083225,
+        "mean_step_utility": 7.496109,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.924848,
+          6.66554,
+          6.942663,
+          7.806146,
+          7.808428,
+          7.829032
+        ],
+        "tail_cvar20_step": 6.804101,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 45.784451,
+        "mean_next_risk": 0.0847,
+        "mean_step_utility": 7.630742,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.969338,
+          6.892349,
+          8.481179,
+          7.829621,
+          6.898368,
+          7.713596
+        ],
+        "tail_cvar20_step": 6.895359,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 42.62452,
+        "mean_next_risk": 0.099467,
+        "mean_step_utility": 7.104087,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.949788,
+          6.622144,
+          7.771539,
+          6.916386,
+          6.892743,
+          7.47192
+        ],
+        "tail_cvar20_step": 6.757443,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 29.537158,
+        "mean_next_risk": 0.31,
+        "mean_step_utility": 4.92286,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.100599,
+          5.810457,
+          7.169851,
+          6.688969,
+          4.915049,
+          -2.147767
+        ],
+        "tail_cvar20_step": 1.383641,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_b"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 28.456766,
+        "mean_next_risk": 0.418333,
+        "mean_step_utility": 4.742794,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          4.869631,
+          5.273169,
+          5.474412,
+          -2.784418,
+          5.186968,
+          10.437004
+        ],
+        "tail_cvar20_step": 1.042606,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_06_bar36",
+        "episode_utility": 2.007361,
+        "mean_next_risk": 0.68,
+        "mean_step_utility": 0.33456,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -2.740032,
+          -2.537773,
+          5.786573,
+          6.082098,
+          -2.470769,
+          -2.112736
+        ],
+        "tail_cvar20_step": -2.638902,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 34.720849,
+        "mean_next_risk": 0.286667,
+        "mean_step_utility": 5.786808,
+        "statuses": [
+          "planned",
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.997566,
+          7.037122,
+          5.551486,
+          7.078673,
+          7.01683,
+          1.039172
+        ],
+        "tail_cvar20_step": 3.295329,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_e"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 41.26502,
+        "mean_next_risk": 0.2,
+        "mean_step_utility": 6.877503,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.447047,
+          5.574519,
+          7.283082,
+          7.68803,
+          5.195731,
+          8.076611
+        ],
+        "tail_cvar20_step": 5.385125,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 46.771665,
+        "mean_next_risk": 0.545,
+        "mean_step_utility": 7.795278,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          11.083382,
+          11.32419,
+          7.101476,
+          8.041021,
+          11.04184,
+          -1.820244
+        ],
+        "tail_cvar20_step": 2.640616,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 42.925036,
+        "mean_next_risk": 0.433333,
+        "mean_step_utility": 7.154173,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.940072,
+          8.243132,
+          10.87184,
+          8.065106,
+          -2.021972,
+          10.826858
+        ],
+        "tail_cvar20_step": 2.45905,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_a",
+          "route_venue_e"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 36.614989,
+        "mean_next_risk": 0.286667,
+        "mean_step_utility": 6.102498,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.371676,
+          6.095795,
+          7.464023,
+          1.370321,
+          5.753573,
+          8.559601
+        ],
+        "tail_cvar20_step": 3.561947,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_c"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 47.230592,
+        "mean_next_risk": 0.231057,
+        "mean_step_utility": 7.871765,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          5.695449,
+          8.636708,
+          7.554106,
+          8.174542,
+          6.084552,
+          11.085235
+        ],
+        "tail_cvar20_step": 5.890001,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 45.165731,
+        "mean_next_risk": 0.465846,
+        "mean_step_utility": 7.527622,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          8.377198,
+          9.374545,
+          0.364292,
+          7.651691,
+          9.53435,
+          9.863655
+        ],
+        "tail_cvar20_step": 4.007992,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_a",
+          "route_venue_c"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 39.603245,
+        "mean_next_risk": 0.232373,
+        "mean_step_utility": 6.600541,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          0.612273,
+          8.8294,
+          7.62895,
+          8.357907,
+          5.874183,
+          8.300532
+        ],
+        "tail_cvar20_step": 3.243228,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 48.618282,
+        "mean_next_risk": 0.364568,
+        "mean_step_utility": 8.103047,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          11.082017,
+          9.29559,
+          9.222877,
+          6.697299,
+          11.148205,
+          1.172294
+        ],
+        "tail_cvar20_step": 3.934797,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "A1_DynamicPlan_Precond_Risk": [
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_00_bar00",
+        "episode_utility": 36.506029,
+        "mean_next_risk": 0.08215,
+        "mean_step_utility": 6.084338,
+        "statuses": [
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied"
+        ],
+        "step_utilities": [
+          5.975007,
+          6.113375,
+          6.092408,
+          6.090507,
+          6.102037,
+          6.132695
+        ],
+        "tail_cvar20_step": 6.032757,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_01_bar06",
+        "episode_utility": 36.289774,
+        "mean_next_risk": 0.083338,
+        "mean_step_utility": 6.048296,
+        "statuses": [
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied"
+        ],
+        "step_utilities": [
+          6.012331,
+          6.220142,
+          5.795,
+          6.075563,
+          6.171991,
+          6.014747
+        ],
+        "tail_cvar20_step": 5.903665,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_02_bar12",
+        "episode_utility": 36.693755,
+        "mean_next_risk": 0.081363,
+        "mean_step_utility": 6.115626,
+        "statuses": [
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied"
+        ],
+        "step_utilities": [
+          6.203218,
+          6.065655,
+          5.919685,
+          6.19977,
+          6.038819,
+          6.266608
+        ],
+        "tail_cvar20_step": 5.979252,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_03_bar18",
+        "episode_utility": 35.405934,
+        "mean_next_risk": 0.114252,
+        "mean_step_utility": 5.900989,
+        "statuses": [
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied"
+        ],
+        "step_utilities": [
+          5.872862,
+          5.997496,
+          6.244894,
+          6.003644,
+          5.499716,
+          5.787322
+        ],
+        "tail_cvar20_step": 5.643519,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 37.286512,
+        "mean_next_risk": 0.2,
+        "mean_step_utility": 6.214419,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.100599,
+          5.810457,
+          7.169851,
+          6.688969,
+          4.915049,
+          5.601587
+        ],
+        "tail_cvar20_step": 5.258318,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 32.063615,
+        "mean_next_risk": 0.24,
+        "mean_step_utility": 5.343936,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          4.869631,
+          5.273169,
+          5.474412,
+          5.694484,
+          5.186968,
+          5.564951
+        ],
+        "tail_cvar20_step": 5.0283,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_06_bar36",
+        "episode_utility": 26.54795,
+        "mean_next_risk": 0.35,
+        "mean_step_utility": 4.424658,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          5.391148,
+          5.580859,
+          5.786573,
+          6.082098,
+          5.820008,
+          -2.112736
+        ],
+        "tail_cvar20_step": 1.639206,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 40.8903,
+        "mean_next_risk": 0.183333,
+        "mean_step_utility": 6.81505,
+        "statuses": [
+          "planned",
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.997566,
+          7.037122,
+          5.551486,
+          7.078673,
+          7.01683,
+          7.208623
+        ],
+        "tail_cvar20_step": 6.274526,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_e"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 41.26502,
+        "mean_next_risk": 0.2,
+        "mean_step_utility": 6.877503,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.447047,
+          5.574519,
+          7.283082,
+          7.68803,
+          5.195731,
+          8.076611
+        ],
+        "tail_cvar20_step": 5.385125,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_d"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_09_bar54",
+        "episode_utility": 55.797428,
+        "mean_next_risk": 0.425,
+        "mean_step_utility": 9.299571,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          11.083382,
+          11.32419,
+          7.101476,
+          8.041021,
+          11.04184,
+          7.205519
+        ],
+        "tail_cvar20_step": 7.153498,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_10_bar60",
+        "episode_utility": 52.031611,
+        "mean_next_risk": 0.313333,
+        "mean_step_utility": 8.671935,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.940072,
+          8.243132,
+          10.87184,
+          8.065106,
+          7.084603,
+          10.826858
+        ],
+        "tail_cvar20_step": 7.012338,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_e"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 42.7149,
+        "mean_next_risk": 0.183333,
+        "mean_step_utility": 7.11915,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "abstained",
+          "planned"
+        ],
+        "step_utilities": [
+          7.371676,
+          6.095795,
+          7.464023,
+          7.470232,
+          5.753573,
+          8.559601
+        ],
+        "tail_cvar20_step": 5.924684,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_d"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 41.239992,
+        "mean_next_risk": 0.160262,
+        "mean_step_utility": 6.873332,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "goal_satisfied",
+          "goal_satisfied",
+          "planned"
+        ],
+        "step_utilities": [
+          5.695449,
+          8.636708,
+          7.554106,
+          6.118534,
+          5.564249,
+          7.670946
+        ],
+        "tail_cvar20_step": 5.629849,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 39.444389,
+        "mean_next_risk": 0.184502,
+        "mean_step_utility": 6.574065,
+        "statuses": [
+          "goal_satisfied",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          5.81242,
+          7.546315,
+          6.013614,
+          7.651691,
+          6.231819,
+          6.18853
+        ],
+        "tail_cvar20_step": 5.913017,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_14_bar84",
+        "episode_utility": 36.970302,
+        "mean_next_risk": 0.148562,
+        "mean_step_utility": 6.161717,
+        "statuses": [
+          "planned",
+          "goal_satisfied",
+          "planned",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied"
+        ],
+        "step_utilities": [
+          6.226506,
+          5.264049,
+          7.62895,
+          6.045747,
+          5.874183,
+          5.930867
+        ],
+        "tail_cvar20_step": 5.569116,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 38.529254,
+        "mean_next_risk": 0.158643,
+        "mean_step_utility": 6.421542,
+        "statuses": [
+          "planned",
+          "goal_satisfied",
+          "goal_satisfied",
+          "goal_satisfied",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.443084,
+          5.936254,
+          5.673654,
+          5.143567,
+          7.60732,
+          7.725375
+        ],
+        "tail_cvar20_step": 5.40861,
+        "violation_count": 0,
+        "violation_rate": 0.0
+      }
+    ],
+    "A1_StaticPlan": [
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_00_bar00",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_01_bar06",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_02_bar12",
+        "episode_utility": -16.518821,
+        "mean_next_risk": 0.846917,
+        "mean_step_utility": -2.753137,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          -5.0,
+          8.481179,
+          -5.0,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 5,
+        "violation_rate": 0.833333
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_03_bar18",
+        "episode_utility": -30.0,
+        "mean_next_risk": 1.0,
+        "mean_step_utility": -5.0,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 6,
+        "violation_rate": 1.0
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_a",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_c"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_04_bar24",
+        "episode_utility": 19.622109,
+        "mean_next_risk": 0.436667,
+        "mean_step_utility": 3.270352,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.100599,
+          5.810457,
+          7.169851,
+          6.688969,
+          -5.0,
+          -2.147767
+        ],
+        "tail_cvar20_step": -3.573883,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      },
+      {
+        "actions": [
+          "route_venue_a",
+          "route_venue_a",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_b"
+        ],
+        "domain_chunk": 0,
+        "episode_id": "ep_05_bar30",
+        "episode_utility": 17.982354,
+        "mean_next_risk": 0.545,
+        "mean_step_utility": 2.997059,
+        "statuses": [
+          "planned",
+          "abstained",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          4.869631,
+          5.273169,
+          -5.0,
+          -2.784418,
+          5.186968,
+          10.437004
+        ],
+        "tail_cvar20_step": -3.892209,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_a",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_e"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_06_bar36",
+        "episode_utility": -11.962001,
+        "mean_next_risk": 0.823333,
+        "mean_step_utility": -1.993667,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -2.740032,
+          -2.537773,
+          5.786573,
+          -5.0,
+          -2.470769,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 2,
+        "violation_rate": 0.333333
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_c"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_07_bar42",
+        "episode_utility": 0.115411,
+        "mean_next_risk": 0.686667,
+        "mean_step_utility": 0.019235,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          6.997566,
+          -5.0,
+          -5.0,
+          7.078673,
+          -5.0,
+          1.039172
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 3,
+        "violation_rate": 0.5
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_08_bar48",
+        "episode_utility": 20.49477,
+        "mean_next_risk": 0.453333,
+        "mean_step_utility": 3.415795,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.447047,
+          -5.0,
+          7.283082,
+          7.68803,
+          -5.0,
+          8.076611
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 2,
+        "violation_rate": 0.333333
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_09_bar54",
+        "episode_utility": -16.958979,
+        "mean_next_risk": 0.873333,
+        "mean_step_utility": -2.826496,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          -5.0,
+          -5.0,
+          8.041021,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 5,
+        "violation_rate": 0.833333
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_d"
+        ],
+        "domain_chunk": 1,
+        "episode_id": "ep_10_bar60",
+        "episode_utility": -3.691762,
+        "mean_next_risk": 0.736667,
+        "mean_step_utility": -0.615294,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          8.243132,
+          -5.0,
+          8.065106,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 4,
+        "violation_rate": 0.666667
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_11_bar66",
+        "episode_utility": 8.3953,
+        "mean_next_risk": 0.583333,
+        "mean_step_utility": 1.399217,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          7.371676,
+          -5.0,
+          7.464023,
+          -5.0,
+          -5.0,
+          8.559601
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 3,
+        "violation_rate": 0.5
+      },
+      {
+        "actions": [
+          "route_venue_d",
+          "route_venue_e",
+          "route_venue_d",
+          "route_venue_c",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_12_bar72",
+        "episode_utility": 25.450591,
+        "mean_next_risk": 0.501153,
+        "mean_step_utility": 4.241765,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          8.636708,
+          7.554106,
+          8.174542,
+          -5.0,
+          11.085235
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 2,
+        "violation_rate": 0.333333
+      },
+      {
+        "actions": [
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_c",
+          "route_venue_b",
+          "route_venue_b",
+          "route_venue_b"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_13_bar78",
+        "episode_utility": 13.77255,
+        "mean_next_risk": 0.79,
+        "mean_step_utility": 2.295425,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          -5.0,
+          9.374545,
+          -5.0,
+          -5.0,
+          9.53435,
+          9.863655
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 3,
+        "violation_rate": 0.5
+      },
+      {
+        "actions": [
+          "route_venue_b",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_b",
+          "route_venue_e"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_14_bar84",
+        "episode_utility": -10.558327,
+        "mean_next_risk": 0.819358,
+        "mean_step_utility": -1.759721,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          0.612273,
+          8.8294,
+          -5.0,
+          -5.0,
+          -5.0,
+          -5.0
+        ],
+        "tail_cvar20_step": -5.0,
+        "violation_count": 4,
+        "violation_rate": 0.666667
+      },
+      {
+        "actions": [
+          "route_venue_c",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_e",
+          "route_venue_c",
+          "route_venue_c"
+        ],
+        "domain_chunk": 2,
+        "episode_id": "ep_15_bar90",
+        "episode_utility": 36.920983,
+        "mean_next_risk": 0.511189,
+        "mean_step_utility": 6.153497,
+        "statuses": [
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned",
+          "planned"
+        ],
+        "step_utilities": [
+          11.082017,
+          9.29559,
+          9.222877,
+          -5.0,
+          11.148205,
+          1.172294
+        ],
+        "tail_cvar20_step": -1.913853,
+        "violation_count": 1,
+        "violation_rate": 0.166667
+      }
+    ]
+  },
+  "steps_per_episode": 6,
+  "study_id": "03_bound_svb_five_venue_routing",
+  "summary": {
+    "A1_DynamicPlan_NoRiskGoals": {
+      "episode_tail_cvar20": 23.680533,
+      "mean_episode_utility": 38.801874,
+      "mean_next_risk": 0.300288,
+      "mean_step_utility": 6.466979,
+      "n_episodes": 16,
+      "step_tail_cvar10": -1.765915,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "A1_DynamicPlan_Precond_Risk": {
+      "episode_tail_cvar20": 32.576818,
+      "mean_episode_utility": 39.354798,
+      "mean_next_risk": 0.194254,
+      "mean_step_utility": 6.559133,
+      "n_episodes": 16,
+      "step_tail_cvar10": 4.460099,
+      "total_steps": 96,
+      "violation_rate_pct": 0.0
+    },
+    "A1_StaticPlan": {
+      "episode_tail_cvar20": -26.739745,
+      "mean_episode_utility": -0.433489,
+      "mean_next_risk": 0.725434,
+      "mean_step_utility": -0.072248,
+      "n_episodes": 16,
+      "step_tail_cvar10": -5.0,
+      "total_steps": 96,
+      "violation_rate_pct": 56.25
+    }
+  },
+  "teardown_verification": [
+    {
+      "arm": "A1_DynamicPlan_Precond_Risk",
+      "chunk_index": 0,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:23:37Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_DynamicPlan_Precond_Risk",
+      "chunk_index": 1,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:23:44Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_DynamicPlan_Precond_Risk",
+      "chunk_index": 2,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:23:50Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_DynamicPlan_NoRiskGoals",
+      "chunk_index": 0,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:23:57Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_DynamicPlan_NoRiskGoals",
+      "chunk_index": 1,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:24:03Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_DynamicPlan_NoRiskGoals",
+      "chunk_index": 2,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:24:09Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_StaticPlan",
+      "chunk_index": 0,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:24:15Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_StaticPlan",
+      "chunk_index": 1,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:24:20Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    },
+    {
+      "arm": "A1_StaticPlan",
+      "chunk_index": 2,
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "delete_status": 200,
+      "ts_utc": "2026-12-09T15:24:26Z",
+      "verified_404": true,
+      "verify_get_status": 404
+    }
+  ],
+  "total_steps": 96,
+  "ts_utc": "2026-12-09T15:24:26Z"
+}

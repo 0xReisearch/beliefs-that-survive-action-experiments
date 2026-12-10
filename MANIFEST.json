@@ -1,0 +1,571 @@
+{
+  "file_count": 100,
+  "files": [
+    {
+      "bytes": 217,
+      "path": ".env.example",
+      "sha256": "sha256:be5562fe08d6276912d030c2fac9dec62d3897872105a25012bc70bd1c3bfe23"
+    },
+    {
+      "bytes": 302,
+      "path": ".gitignore",
+      "sha256": "sha256:55e79b2cc1510f301a273affb58f788ad695e2e5e2a65b66876cd3cc3d8e0b9f"
+    },
+    {
+      "bytes": 6986,
+      "path": "01_admit_causal_discovery_and_actuation/README.md",
+      "sha256": "sha256:a54366481b8f07a9f4b3bc7d5252aedb398106d41b86f9d7f6a839d5ea1be2d0"
+    },
+    {
+      "bytes": 523552,
+      "path": "01_admit_causal_discovery_and_actuation/data/azure_llm_serving_1min_panel.csv.gz",
+      "sha256": "sha256:0d7f4e62c9ee9a2ac6427509cbc6319b6e50d1ede5b7f9c81ffc1f37b005c9e5"
+    },
+    {
+      "bytes": 1576411,
+      "path": "01_admit_causal_discovery_and_actuation/data/binance_klines_1h.csv",
+      "sha256": "sha256:fd2937ee93fda70ebb473581ef43b35b94d455503086770f5795a69271649946"
+    },
+    {
+      "bytes": 1806662,
+      "path": "01_admit_causal_discovery_and_actuation/data/cloud_autoscale_re1ob_panel.csv.gz",
+      "sha256": "sha256:a84fadab12c0fd0397a7edb98fff6dac550dbe2f4dea5af28de92e47283e1dc7"
+    },
+    {
+      "bytes": 452997,
+      "path": "01_admit_causal_discovery_and_actuation/data/misspec_exogenous_pools.npz",
+      "sha256": "sha256:3e7df15d05eb26aa29009eff84f74f88a8309d65bbbab7baacf4fba89e903008"
+    },
+    {
+      "bytes": 3528,
+      "path": "01_admit_causal_discovery_and_actuation/data/panel_provenance.json",
+      "sha256": "sha256:fa6950067b066c3a366fc4c5faccfac71b40e9d53e752b6c391696f14035e600"
+    },
+    {
+      "bytes": 941467,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1a_misspec_live_receipt.json",
+      "sha256": "sha256:2dd9661f235a6190db529cc75b6c05e9ba537abac6464b1862498c36f437355b"
+    },
+    {
+      "bytes": 240905,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1a_misspec_scorecard.json",
+      "sha256": "sha256:9f1a6e1393457013147125372150f7ea738b8ef01931c255de9a17f4ddd46d60"
+    },
+    {
+      "bytes": 1518965,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1a_passive_live_receipt.json",
+      "sha256": "sha256:dc9a6ac7a24a8840730d85d7adf366be18d3aa50043662d648a6df731edb8496"
+    },
+    {
+      "bytes": 208416,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1a_passive_scorecard.json",
+      "sha256": "sha256:410a69d790913b3c5a61f382dff4997ee25181353dbd1157123a12955d8aad97"
+    },
+    {
+      "bytes": 797028,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1b_active_sla_live_receipt.json",
+      "sha256": "sha256:eb5c6c684478a34f274100d631f1ba22c3b9bda132fc2e704272ba25efe88689"
+    },
+    {
+      "bytes": 179519,
+      "path": "01_admit_causal_discovery_and_actuation/results/study_1b_active_sla_scorecard.json",
+      "sha256": "sha256:352fadecb296c9c5d298206f26861af7df353063a69989ddd992e907b997d753"
+    },
+    {
+      "bytes": 26251,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/causal_baselines_lib.py",
+      "sha256": "sha256:7938a0fe1ca09d5af777285d14df08c75965f2ec30712e344694604bb165713d"
+    },
+    {
+      "bytes": 7657,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_active_sla_baselines.py",
+      "sha256": "sha256:722a9c94018509c803630c2dd971414e29ef7f52ba5b6608ae08ae5abee7d528"
+    },
+    {
+      "bytes": 16219,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_active_sla_live.py",
+      "sha256": "sha256:8b69a0c69f74343b887cb968e854834d4454e8e086dee9486d71ebc1255a0a77"
+    },
+    {
+      "bytes": 8374,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_misspec_baselines.py",
+      "sha256": "sha256:535b0a07ff7e83dfef08f6ce0f8e4bff5e067c69e7a8de566a672aa6f3d565b0"
+    },
+    {
+      "bytes": 17127,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_misspec_live.py",
+      "sha256": "sha256:62056f1923a2af5bad75c52e390ac378799d65e0e55256987a13331f5a91103b"
+    },
+    {
+      "bytes": 13921,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_passive_baselines.py",
+      "sha256": "sha256:4946e916038e0589e29ebac5540f33eacec06804045f7fe93e4bd1255076c169"
+    },
+    {
+      "bytes": 11294,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/run_passive_live.py",
+      "sha256": "sha256:ae512f66fb954039ccd81317de48bb18d41a6a379f1063b84fc000f07b9ddbe1"
+    },
+    {
+      "bytes": 81891,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/scm_domains.py",
+      "sha256": "sha256:f8d6dc04f44db55e18a89c591b92ec8f3fbb17c337a4502a2f021823cbfd6fc4"
+    },
+    {
+      "bytes": 13292,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/score_active_sla.py",
+      "sha256": "sha256:d3129a33cbfba8471c03d95309f2a7d28c757d9a6a0b9eb728f51c0860adb3ed"
+    },
+    {
+      "bytes": 11844,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/score_misspec.py",
+      "sha256": "sha256:a996a3a5fd218133635ab03a1e10c3bf491106fecd2257e545e4de54f53deda7"
+    },
+    {
+      "bytes": 11425,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/score_passive.py",
+      "sha256": "sha256:04d6c32f0706964f519b44af680f96cedcd93252c9eb2fec7c2155aeb09ecaa4"
+    },
+    {
+      "bytes": 8328,
+      "path": "01_admit_causal_discovery_and_actuation/scripts/stats_utils.py",
+      "sha256": "sha256:a2dc01886b554c8025e270443f5969a2bdce47818d6f0be66e14291a364fba95"
+    },
+    {
+      "bytes": 7925,
+      "path": "02_question_probing_and_topology_transfer/README.md",
+      "sha256": "sha256:b703e84f290b961debdc5f31be18ca22056aaaf7c01152e2684fde0cd3c91fa1"
+    },
+    {
+      "bytes": 360,
+      "path": "02_question_probing_and_topology_transfer/data/rcaeval_ob_calibration.json",
+      "sha256": "sha256:56cc61ee4b71422266ff29bfb467221b90ba8c3d9cc2e04d1d0e7424ff03ada5"
+    },
+    {
+      "bytes": 378,
+      "path": "02_question_probing_and_topology_transfer/data/rcaeval_tt_calibration.json",
+      "sha256": "sha256:6adc1706a1fcd8f52cfd30306af786b7c537ef3ba945e238197d1d312ee42d87"
+    },
+    {
+      "bytes": 57747,
+      "path": "02_question_probing_and_topology_transfer/data/study2a_cross_domain_topologies.json",
+      "sha256": "sha256:1eb363c092e63803973914d9e39baa7c23cb9d3afc6c5e3f51e6ad6dd790ef9e"
+    },
+    {
+      "bytes": 36935,
+      "path": "02_question_probing_and_topology_transfer/data/study2a_rpc_topologies.json",
+      "sha256": "sha256:b431f3e21d2ce457220de8ba9b9c0cafe5e436a280b0cce1fe88e65051ec0e0f"
+    },
+    {
+      "bytes": 25322,
+      "path": "02_question_probing_and_topology_transfer/data/study2b_probing_topologies.json",
+      "sha256": "sha256:f567f583606a2052bfd52603e3ad0e20fe7d09c84a8fec322d3a878484bd6bbd"
+    },
+    {
+      "bytes": 667682,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_cross_domain_baselines.json",
+      "sha256": "sha256:467dc475bdd2699c5a6a083c0d252a056e2e58b4750df4e1fc45f5f04bcfe24a"
+    },
+    {
+      "bytes": 204962,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_cross_domain_live_qmdp.json",
+      "sha256": "sha256:fce7ee312991ba3a5d4181d7441729c77c48d3a9a4706a38ed1297380c16fa72"
+    },
+    {
+      "bytes": 256275,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_cross_domain_live_safegate.json",
+      "sha256": "sha256:3dca8dd802f2d3b01d56dfd7aa7f1635db5ab1dcd3d39a8b5c4d341e3225d512"
+    },
+    {
+      "bytes": 82763,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_cross_domain_scorecard.json",
+      "sha256": "sha256:a280a52d9e49e306bd951dcc4625765f24ee7131bfd5963fa099f023e4bcda56"
+    },
+    {
+      "bytes": 766855,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_rpc_baselines.json",
+      "sha256": "sha256:8aa965ab6a8ffce727ae1d5b469753734901635b85f41167e90fe9c1fa555508"
+    },
+    {
+      "bytes": 155638,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_rpc_live_episodes.json",
+      "sha256": "sha256:4b9dd2f2b99f795d6c90d953031ca39c76bc8590d4d8e0bd89171505d7ff77f9"
+    },
+    {
+      "bytes": 78570,
+      "path": "02_question_probing_and_topology_transfer/results/study2a_rpc_scorecard.json",
+      "sha256": "sha256:d1d0c7281b74b01fbc8a5cfa9f9dbb66e7c7c33ca005eca1cbd340aa874f58c0"
+    },
+    {
+      "bytes": 263000,
+      "path": "02_question_probing_and_topology_transfer/results/study2b_probing_baselines.json",
+      "sha256": "sha256:d26382b1ffb7b52d8b7760b477a67f63f2eeeea633b384fe3157f8fee7400e30"
+    },
+    {
+      "bytes": 282617,
+      "path": "02_question_probing_and_topology_transfer/results/study2b_probing_live_episodes.json",
+      "sha256": "sha256:f8298ff68a38c8ff50094492bd3be3acd7562d491c65c86cc98837c624a82177"
+    },
+    {
+      "bytes": 78785,
+      "path": "02_question_probing_and_topology_transfer/results/study2b_probing_scorecard.json",
+      "sha256": "sha256:7838ec58534d4e98a92b62ef355d6157cba18ecc37442eb191a960597ce73729"
+    },
+    {
+      "bytes": 3877,
+      "path": "02_question_probing_and_topology_transfer/results/study2b_stage0_world_grid_receipt.json",
+      "sha256": "sha256:fbb2b4f63123effa49ee0906a8ad16f1bc2943489f8522a72c9daff634a09444"
+    },
+    {
+      "bytes": 76,
+      "path": "02_question_probing_and_topology_transfer/scripts/__init__.py",
+      "sha256": "sha256:b6208c9d25cd7e11aa1e02bdd5ba1d86fdeb2cce3b6e54ffa10ef21807a404f1"
+    },
+    {
+      "bytes": 12963,
+      "path": "02_question_probing_and_topology_transfer/scripts/runtime_utils.py",
+      "sha256": "sha256:bcd7347e966ce535afad698ce33c34405053830527b7b05c6b7df3903a100cb5"
+    },
+    {
+      "bytes": 25129,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_cross_domain_baselines.py",
+      "sha256": "sha256:545250499a37637037047c9c58261931b003e132af11bf436b7080a38ea1065e"
+    },
+    {
+      "bytes": 43315,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_cross_domain_env.py",
+      "sha256": "sha256:f60bf586ec859ab85ca87cfb701f1f318e8b685de4effca0564657ab2bc07ad7"
+    },
+    {
+      "bytes": 25072,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_cross_domain_live.py",
+      "sha256": "sha256:a4afb29336b0de6dcaff3459ac4c9dce93f9e5bd82212782393d2e601101a304"
+    },
+    {
+      "bytes": 12427,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_cross_domain_score.py",
+      "sha256": "sha256:09e2699a408d01feaa47986860a38c4dc0baa7ad05eb4fbf1d8a30415cab8343"
+    },
+    {
+      "bytes": 22867,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_rpc_baselines.py",
+      "sha256": "sha256:47be36ca1a2d70e8d75b81c1eb3a686ddbd89519d3134452d9562871b30bbd0c"
+    },
+    {
+      "bytes": 31705,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_rpc_env.py",
+      "sha256": "sha256:224c15c3797add1248b895299f6acf3f5d1b1b9107bbc8ca8686c273fe16ba2a"
+    },
+    {
+      "bytes": 12440,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_rpc_live.py",
+      "sha256": "sha256:12b17bbc6365f1341ad7568e524a2983243fc86dc679b4ced9036177dfba5d0e"
+    },
+    {
+      "bytes": 9171,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2a_rpc_score.py",
+      "sha256": "sha256:10c402970bb42db3d2403ea202870439ee632dceeaa3212aaf4f2c28ff1a4569"
+    },
+    {
+      "bytes": 18250,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2b_probing_baselines.py",
+      "sha256": "sha256:525e3ec1fab7e9ec49875c476b486d3495e6be5a4743b72222c6ec24f7b452e3"
+    },
+    {
+      "bytes": 29040,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2b_probing_env.py",
+      "sha256": "sha256:54e6d9e1d4edebbe2f55e8a273b30eeb3595a42f3f34dfb91402868300ef7b44"
+    },
+    {
+      "bytes": 27577,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2b_probing_live.py",
+      "sha256": "sha256:d16ff9882d2417b81154bcc24e98d33bdb1dab5d537cde6a8ecaae012d22667b"
+    },
+    {
+      "bytes": 12380,
+      "path": "02_question_probing_and_topology_transfer/scripts/study2b_probing_score.py",
+      "sha256": "sha256:2e0c6cc192a44a86042f7cea0ae8632fbeac9dacf2fabbc44cd7fa7ac96cfdde"
+    },
+    {
+      "bytes": 6403,
+      "path": "03_bound_svb_five_venue_routing/README.md",
+      "sha256": "sha256:75f16415273c2087b8d4b8ba0ebe363774358096a6df2e59bf0df31d0199ddff"
+    },
+    {
+      "bytes": 55086,
+      "path": "03_bound_svb_five_venue_routing/data/svb_five_venue_hourly.csv",
+      "sha256": "sha256:2e0a9b39c2088632ad4d81ea9485840067becea05d3b81f789eec01be0d0b24c"
+    },
+    {
+      "bytes": 42644,
+      "path": "03_bound_svb_five_venue_routing/results/adapt1_live_episodes.json",
+      "sha256": "sha256:17f68fb88c3bcfb6c0a827de41fab7f1370d86e6933e3585e588a6b6c0198ac0"
+    },
+    {
+      "bytes": 38631,
+      "path": "03_bound_svb_five_venue_routing/results/baseline_episodes.json",
+      "sha256": "sha256:45642f01b2d8b489638463caa3e9a1053b7fb2d11f695bd61f99b5e93825c2d6"
+    },
+    {
+      "bytes": 12158,
+      "path": "03_bound_svb_five_venue_routing/results/statistical_comparisons.json",
+      "sha256": "sha256:203388c8134a8b27061489a91e568c517de001b3776d1d8725b065e8849d9558"
+    },
+    {
+      "bytes": 4879,
+      "path": "03_bound_svb_five_venue_routing/results/svb_routing_leaderboard.json",
+      "sha256": "sha256:7e4404ada1e2cd2206246b46074572e31a9946e5249a913888a0ef4b54a00a31"
+    },
+    {
+      "bytes": 20699,
+      "path": "03_bound_svb_five_venue_routing/scripts/run_adapt1_live.py",
+      "sha256": "sha256:af81ea9f52b675e9a81105a3313a0b0359dc009642926a8133abccefb61ec385"
+    },
+    {
+      "bytes": 10178,
+      "path": "03_bound_svb_five_venue_routing/scripts/run_baselines.py",
+      "sha256": "sha256:d53da4740e30a92186bff1a73d0eade73c650c834262947c45641bfdf30a17d1"
+    },
+    {
+      "bytes": 10438,
+      "path": "03_bound_svb_five_venue_routing/scripts/score_results.py",
+      "sha256": "sha256:b7ba77a04a2a601ed936d0d0f1c7e7a77ade25a98f703ef6ee09b9ba8fa19a0e"
+    },
+    {
+      "bytes": 15144,
+      "path": "03_bound_svb_five_venue_routing/scripts/svb_dataset.py",
+      "sha256": "sha256:418e9b6e4d750e69c4fe3a0d717e452dfc464fc34e3d0b8cc134fe73c2891734"
+    },
+    {
+      "bytes": 4793,
+      "path": "04_promote_shadow_minimax_gate/README.md",
+      "sha256": "sha256:a1e200cc2780a729fa62dff577fc7a8b2339bc72997fb4331e149e8b060a0139"
+    },
+    {
+      "bytes": 3722,
+      "path": "04_promote_shadow_minimax_gate/data/scenario_config.json",
+      "sha256": "sha256:8ba0ad92bbd3bd1fb5a241ee6fd57c97fd1c162cd9e414a9767b4b464da6d8eb"
+    },
+    {
+      "bytes": 537043,
+      "path": "04_promote_shadow_minimax_gate/results/per_seed_adapt1_live.json",
+      "sha256": "sha256:d775148396a1f29d2b85b870721d015e159541c25f4f2df0cf3d406af09047ff"
+    },
+    {
+      "bytes": 180377,
+      "path": "04_promote_shadow_minimax_gate/results/per_seed_baselines.json",
+      "sha256": "sha256:2ba8c848a20eebbd2ed928a5dd20c4d6d55709d311d4c01d7f4bed23acaf2e00"
+    },
+    {
+      "bytes": 29316,
+      "path": "04_promote_shadow_minimax_gate/results/study4_scorecard.json",
+      "sha256": "sha256:64f0e1fc0f0ffefa0059147f5153b2bd18fddce7404308be838631ff4a45f61e"
+    },
+    {
+      "bytes": 23532,
+      "path": "04_promote_shadow_minimax_gate/scripts/analyze_study4.py",
+      "sha256": "sha256:9b4200f753de5694a3edbf6bc6e3dac70c58e038d8da9f46c36055fe85e070b0"
+    },
+    {
+      "bytes": 43674,
+      "path": "04_promote_shadow_minimax_gate/scripts/run_adapt1_shadow_minimax.py",
+      "sha256": "sha256:dc3577308d330f85f9a96781d6f8b93b7e588dedf4946c911553cd093da578f2"
+    },
+    {
+      "bytes": 21045,
+      "path": "04_promote_shadow_minimax_gate/scripts/run_baselines.py",
+      "sha256": "sha256:168402e870092964ed14fd92ff0e9f2b5c17784c0636ee3510e73e2e3684775f"
+    },
+    {
+      "bytes": 29859,
+      "path": "04_promote_shadow_minimax_gate/scripts/scenarios.py",
+      "sha256": "sha256:1587d75671a09081153bb6fa806814dfe0ed3bf1b6a62933fcda8cbe878105bc"
+    },
+    {
+      "bytes": 4840,
+      "path": "05_remove_cold_excision_and_lineage/README.md",
+      "sha256": "sha256:f396cf5eed813248d33956912c30770e37f3b120c9928c7ffa67ce574135bada"
+    },
+    {
+      "bytes": 335240,
+      "path": "05_remove_cold_excision_and_lineage/data/btc_hourly_spot.csv",
+      "sha256": "sha256:3dbdfd5ad3595848f4c69533120710f16b7ae758b7a44eba3ea6a00b686e935f"
+    },
+    {
+      "bytes": 316468,
+      "path": "05_remove_cold_excision_and_lineage/data/eth_hourly_spot.csv",
+      "sha256": "sha256:6cda647225430a2bee18c1a8b2a43c74fa40c353122f55658267dd642f7af939"
+    },
+    {
+      "bytes": 2840870,
+      "path": "05_remove_cold_excision_and_lineage/data/rewardbench2_panel.npz",
+      "sha256": "sha256:ff13b1db1d9eb243e246f398680356d50a70774e3706c198770a5b5c43850b16"
+    },
+    {
+      "bytes": 385885,
+      "path": "05_remove_cold_excision_and_lineage/data/weaver_math500_panel.npz",
+      "sha256": "sha256:d5e568492635ae65001826dfc4733eabd9755f8def89f9f301272616f2307037"
+    },
+    {
+      "bytes": 13320,
+      "path": "05_remove_cold_excision_and_lineage/results/ai_judge_excision_receipt.json",
+      "sha256": "sha256:50c2ae0a2b0900bc2965305774dc392e10eaac16ca6cb738970c53b546e5d77a"
+    },
+    {
+      "bytes": 77973,
+      "path": "05_remove_cold_excision_and_lineage/results/finance_volatility_excision_receipt.json",
+      "sha256": "sha256:479da6a62c300d21d8dd739d36bc446b1fbac186761c1748fc30802f5314ca01"
+    },
+    {
+      "bytes": 1735,
+      "path": "05_remove_cold_excision_and_lineage/results/governance_locks_receipt.json",
+      "sha256": "sha256:d161968d12b1d50c55fac3c8ebe1bd8cafa94cb901a9dd699e77786a194639d4"
+    },
+    {
+      "bytes": 32693,
+      "path": "05_remove_cold_excision_and_lineage/results/study5_scorecard.json",
+      "sha256": "sha256:5e8d31cca1d05da028b7bc880c6e4f600451fde7d22aca7fdb501b48af535109"
+    },
+    {
+      "bytes": 22017,
+      "path": "05_remove_cold_excision_and_lineage/scripts/finance_data.py",
+      "sha256": "sha256:305fd61703984dd21c63c9f7a86a896dd3ef9ff01333723bcc87fd2bcf5d5979"
+    },
+    {
+      "bytes": 10459,
+      "path": "05_remove_cold_excision_and_lineage/scripts/judge_data.py",
+      "sha256": "sha256:a76d1e10e1c26fabe4a30b5a4f019fb7cf79c79bbc6bad29af2ab06202477e51"
+    },
+    {
+      "bytes": 32595,
+      "path": "05_remove_cold_excision_and_lineage/scripts/run_finance_excision.py",
+      "sha256": "sha256:a081a275aafddc75a1887bd32f1ffb0ae4bd5eede2ee610ff85217a2e274792f"
+    },
+    {
+      "bytes": 6198,
+      "path": "05_remove_cold_excision_and_lineage/scripts/run_governance_locks.py",
+      "sha256": "sha256:dd5c7ec75376e868eb4fc143d557c123d8e09ac0f63ecc081dd523184a7d9380"
+    },
+    {
+      "bytes": 19810,
+      "path": "05_remove_cold_excision_and_lineage/scripts/run_judge_excision.py",
+      "sha256": "sha256:e4bea83e2f81bcd3e415726f4c5f5a1e0fcfbed24e7b58352cc77af91aa56639"
+    },
+    {
+      "bytes": 3704,
+      "path": "README.md",
+      "sha256": "sha256:97b4e975a426dc32fc9afc9e8217ca192af21d1e33cf2d6098caf67970e229d4"
+    },
+    {
+      "bytes": 4493,
+      "path": "common/__init__.py",
+      "sha256": "sha256:ad9497cf04ad274156ad120877082ca6235abf223b34e42786a804c8972355f3"
+    },
+    {
+      "bytes": 39758,
+      "path": "common/adapt1_client.py",
+      "sha256": "sha256:55f7097cc6ec52ace29bf591815c50b8afbebc4c66643776fd779582826be8d6"
+    },
+    {
+      "bytes": 58181,
+      "path": "common/adapt1_harness.py",
+      "sha256": "sha256:dd4df8fea55001a6864203e7e02530ff5ae5be46deb55dee69f74819371be3c7"
+    },
+    {
+      "bytes": 27358,
+      "path": "common/adapt1_recipes.py",
+      "sha256": "sha256:982debba561c3f599de42476d1dbf750935339e8f54918d979b40c88fbea5243"
+    },
+    {
+      "bytes": 5207,
+      "path": "common/env.py",
+      "sha256": "sha256:d96d7ffde1451cd0c9e80c30bba9b516271a9c32fb9f03361f34f80917f5e574"
+    },
+    {
+      "bytes": 8900,
+      "path": "common/stats.py",
+      "sha256": "sha256:1c18e1375b736cc7b395631a0601711c8e0d55fa9d6bafc991bc4817bdd7735f"
+    },
+    {
+      "bytes": 986,
+      "path": "pyproject.toml",
+      "sha256": "sha256:fb0d904c5fde7e52d55286b216dbbca28c2f006f0899347bf982e65d40105f68"
+    },
+    {
+      "bytes": 309,
+      "path": "requirements.txt",
+      "sha256": "sha256:a26bfeacea39ab4c8e572762d75887579feecb0b1c37035438f5b2b71f60e1e9"
+    },
+    {
+      "bytes": 10410,
+      "path": "scripts/verify_repo.py",
+      "sha256": "sha256:b722b4a2abda5b0ef1c062e4410519781f1e806e5321423845254d3e0748064a"
+    }
+  ],
+  "repository": "beliefs-that-survive-action-experiments",
+  "schema_version": 5,
+  "studies": [
+    {
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "commit_sha_short": "c4f12402447d",
+      "denominators": {
+        "study_1a_causal_discovery": 23,
+        "study_1b_sla_actuation": 20
+      },
+      "directory": "01_admit_causal_discovery_and_actuation",
+      "id": "01_admit",
+      "live_domains": 606,
+      "schema_version": 5
+    },
+    {
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "commit_sha_short": "c4f12402447d",
+      "denominators": {
+        "study_2a_cross_domain_transfer": 18,
+        "study_2a_rpc_transfer": 15,
+        "study_2b_active_probing": 18
+      },
+      "directory": "02_question_probing_and_topology_transfer",
+      "id": "02_question",
+      "live_domains": 386,
+      "schema_version": 5
+    },
+    {
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "commit_sha_short": "c4f12402447d",
+      "denominators": {
+        "study_3_svb_five_venue_routing": 8
+      },
+      "directory": "03_bound_svb_five_venue_routing",
+      "id": "03_bound",
+      "live_domains": 9,
+      "schema_version": 5
+    },
+    {
+      "commit_sha": "0bdee5c2c8c10f1ff63d15804f18eba3d6e631ae",
+      "commit_sha_short": "0bdee5c2c8c1",
+      "denominators": {
+        "study_4_shadow_minimax_gate": 13
+      },
+      "directory": "04_promote_shadow_minimax_gate",
+      "id": "04_promote",
+      "live_domains": 16,
+      "schema_version": 5
+    },
+    {
+      "commit_sha": "c4f12402447dbd2404aec76fce44bbc275352a8e",
+      "commit_sha_short": "c4f12402447d",
+      "denominators": {
+        "study_5_ai_judge_models": 3,
+        "study_5_governance_locks": 4,
+        "study_5_volatility_cells": 15
+      },
+      "directory": "05_remove_cold_excision_and_lineage",
+      "id": "05_remove",
+      "live_domains": 48,
+      "schema_version": 5
+    }
+  ],
+  "total_bytes": 17085711,
+  "version": "1.0.0"
+}
